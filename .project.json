@@ -7,9 +7,11 @@
     "type": "plane",
     "workspace": "33god",
     "identifier": "LASE",
-    "board_id": "",
-    "identifier_source": "proposed",
-    "state": "planned"
+    "board_id": "469b341c-6faa-45b2-9f69-887c16fa1d05",
+    "identifier_source": "provider",
+    "state": "linked",
+    "identifier_fetched_at": "2026-11-28T17:57:07.685Z",
+    "board_confirmed_at": "2026-11-28T17:57:07.685Z"
   },
   "agents": {},
   "status": "active",
@@ -26,6 +28,14 @@
     "binding": {
       "state": "planned",
       "notebook_name": "Lasertoast Studios"
+    }
+  },
+  "bmad": {
+    "companion": {
+      "adapter": {
+        "module": "./.agents/skills/g33-33god-integration/scripts/g33_pjangler_bridge.mjs",
+        "exportName": "g33Companion"
+      }
     }
   }
 }
