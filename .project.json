@@ -1,0 +1,31 @@
+{
+  "project_name": "Lasertoast Studios",
+  "project_description": "",
+  "project_id": "lasertoast-studios",
+  "repo_path": "/home/delorenj/code/lasertoast-studios",
+  "ticket_provider": {
+    "type": "plane",
+    "workspace": "33god",
+    "identifier": "LASE",
+    "board_id": "",
+    "identifier_source": "proposed",
+    "state": "planned"
+  },
+  "agents": {},
+  "status": "active",
+  "source_artifacts": [],
+  "template": {
+    "commonproject": {
+      "enabled": true,
+      "primary_language": "python"
+    }
+  },
+  "created_at": "2026-11-28T16:58:00.018Z",
+  "updated_at": "2026-11-28T16:58:00.018Z",
+  "notebook": {
+    "binding": {
+      "state": "planned",
+      "notebook_name": "Lasertoast Studios"
+    }
+  }
+}
