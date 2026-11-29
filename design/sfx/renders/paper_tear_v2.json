@@ -1,0 +1,347 @@
+{
+ "spec": {
+  "name": "paper_tear_v2",
+  "noise_sample": "Analog/BrightWhite.wav",
+  "route": {
+   "noise": "filter"
+  },
+  "params": {
+   "a_enable": true,
+   "a_level": "-18 dB",
+   "b_enable": false,
+   "b_level": 0,
+   "sub_enable": false,
+   "sub_level": 0,
+   "noise_enable": true,
+   "noise_level": 1.0,
+   "a_wt_pos": 7,
+   "filter_1_on": true,
+   "filter_1_type": "Band 12",
+   "filter_1_res": 30,
+   "filter_1_freq_hz": "1.2 kHz",
+   "env_1_attack": "2 ms",
+   "env_1_decay": "150 ms",
+   "env_1_sustain": 0,
+   "env_1_release": "40 ms",
+   "env_2_attack": "0 ms",
+   "env_2_decay": "140 ms",
+   "env_2_sustain": 0
+  },
+  "lfos": {
+   "LFO1": {
+    "type": "RandomSH",
+    "rate_hz": 55,
+    "smooth": 0,
+    "mode": "Trig"
+   },
+   "LFO2": {
+    "type": "RandomSH",
+    "rate_hz": 20,
+    "smooth": 100,
+    "mode": "Trig"
+   }
+  },
+  "mods": [
+   {
+    "source": "Env2",
+    "dest": "VoiceFilter.kParamFreq",
+    "amount": 25,
+    "slot": 0
+   },
+   {
+    "source": "LFO1",
+    "dest": "Oscillator.kParamVolume",
+    "dest_index": 3,
+    "amount": -60,
+    "slot": 1
+   },
+   {
+    "source": "LFO2",
+    "dest": "VoiceFilter.kParamFreq",
+    "amount": 7,
+    "slot": 2
+   },
+   {
+    "source": "Velocity",
+    "dest": "VoiceFilter.kParamFreq",
+    "amount": 5,
+    "slot": 3
+   }
+  ],
+  "fx": [
+   {
+    "type": "Distortion",
+    "params": {
+     "kParamMode": "kSoftClip",
+     "kParamDrive": 35.0,
+     "kParamWet": 60.0
+    }
+   },
+   {
+    "type": "EQ",
+    "params": {
+     "kParamType1": 2.0,
+     "kParamFreq1": 400.0,
+     "kParamReso1": 40.0,
+     "kParamType2": 1.0,
+     "kParamFreq2": 5000.0,
+     "kParamGain2": 3.0,
+     "kParamReso2": 40.0
+    }
+   },
+   {
+    "type": "Reverb",
+    "params": {
+     "kParamType": "kHall",
+     "kParamSize": 15.0,
+     "kParamWet": 8.0
+    }
+   }
+  ],
+  "notes": [
+   {
+    "pitch": "C4",
+    "start": 0.0,
+    "length": 0.18,
+    "vel": 110
+   }
+  ],
+  "duration": 2.0,
+  "tail": 0.5,
+  "decisions": [
+   "Noise = Analog/BrightWhite.wav, RoutingSlot3 -> filter (init noise sample is AC hum and bypasses the filter).",
+   "Included the optional osc A pulse buzz: Default Shapes frame 7 (narrow pulse) at -18 dB.",
+   "Filter 'bandpass 12 dB' -> type 'Band 12'.",
+   "LFO1 random S&H -> kParamType RandomSH, BeatSync off, 55 Hz, mode Trig (Serum default; retriggers per note). 'free' read as free-running Hz rate, not tempo sync.",
+   "LFO2 smooth random -> RandomSH with kParamSmooth 100 (as factory 'BR - Brass Wall' does), 20 Hz.",
+   "LFO1 -> 'amp' mapped to the noise osc volume (Oscillator.kParamVolume, dest_index 3), so osc A buzz isn't stuttered.",
+   "Distortion 'soft clip/tube' -> kSoftClip (kTapeSat also exists).",
+   "EQ: band1 type 2 = high-pass (low cut) at 400 Hz; band2 type 1 = peak +3 dB at 5 kHz. Type map verified on white noise: band1 0=low shelf, 1=peak, 2/3=HP; band2 0=high shelf, 1=peak, 2/3=LP.",
+   "Reverb has no 'room' type (kHall/kVintage/kAbyss/kSpace) -> kHall, size 15, wet 8.",
+   "FX placed in FXRack0 (main chain).",
+   "Cutoff mod amounts rescaled x0.36: Serum kParamAmount is % of the full 8 Hz-22 kHz log range (~11.4 oct). Measured: Env2 +70 swept 1.2k->19.5k; +25 gives the intended 1.2k->~7k. Same factor applied to LFO2 (+20->+7) and Velocity (+15->+5)."
+  ]
+ },
+ "state_edits": {
+  "noise_sample": "Analog/BrightWhite.wav",
+  "route.noise": "kRoutingDestFilter",
+  "LFO0 (LFO1)": {
+   "kParamBeatSync": 0.0,
+   "kParamType": "RandomSH",
+   "kParamRate": 55.0,
+   "kParamSmooth": 0.0
+  },
+  "LFO1 (LFO2)": {
+   "kParamBeatSync": 0.0,
+   "kParamType": "RandomSH",
+   "kParamRate": 20.0,
+   "kParamSmooth": 100.0
+  },
+  "FXRack0": [
+   {
+    "type": 0,
+    "FXDistortion": {
+     "plainParams": {
+      "kParamMode": "kSoftClip",
+      "kParamDrive": 35.0,
+      "kParamWet": 60.0
+     }
+    }
+   },
+   {
+    "type": 7,
+    "FXEQ": {
+     "plainParams": {
+      "kParamType1": 2.0,
+      "kParamFreq1": 400.0,
+      "kParamReso1": 40.0,
+      "kParamType2": 1.0,
+      "kParamFreq2": 5000.0,
+      "kParamGain2": 3.0,
+      "kParamReso2": 40.0
+     }
+    }
+   },
+   {
+    "type": 6,
+    "FXReverb": {
+     "plainParams": {
+      "kParamType": "kHall",
+      "kParamSize": 15.0,
+      "kParamWet": 8.0
+     }
+    }
+   }
+  ],
+  "ModSlot0": {
+   "source": [
+    3,
+    0
+   ],
+   "destModuleTypeString": "VoiceFilter",
+   "destModuleID": 0,
+   "destModuleParamID": 3,
+   "destModuleParamName": "kParamFreq",
+   "plainParams": {
+    "kParamAmount": 25.0
+   }
+  },
+  "ModSlot1": {
+   "source": [
+    6,
+    0
+   ],
+   "destModuleTypeString": "Oscillator",
+   "destModuleID": 3,
+   "destModuleParamID": 1,
+   "destModuleParamName": "kParamVolume",
+   "plainParams": {
+    "kParamAmount": -60.0
+   }
+  },
+  "ModSlot2": {
+   "source": [
+    7,
+    0
+   ],
+   "destModuleTypeString": "VoiceFilter",
+   "destModuleID": 0,
+   "destModuleParamID": 3,
+   "destModuleParamName": "kParamFreq",
+   "plainParams": {
+    "kParamAmount": 7.0
+   }
+  },
+  "ModSlot3": {
+   "source": [
+    16,
+    0
+   ],
+   "destModuleTypeString": "VoiceFilter",
+   "destModuleID": 0,
+   "destModuleParamID": 3,
+   "destModuleParamName": "kParamFreq",
+   "plainParams": {
+    "kParamAmount": 5.0
+   }
+  },
+  "LFO1_readback": {
+   "rate": "55.0 Hz",
+   "smooth": "0.0"
+  },
+  "LFO2_readback": {
+   "rate": "20.0 Hz",
+   "smooth": "100.0"
+  }
+ },
+ "resolved_params": {
+  "a_enable": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "a_level": {
+   "requested": "-18 dB",
+   "text": "35% [-18.0 dB]",
+   "raw": 0.354
+  },
+  "b_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "b_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "sub_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "sub_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "noise_enable": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "noise_level": {
+   "requested": 1.0,
+   "text": "100% [-0.1 dB]",
+   "raw": 0.995
+  },
+  "a_wt_pos": {
+   "requested": 7,
+   "text": "7.0",
+   "raw": 0.75
+  },
+  "filter_1_on": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "filter_1_type": {
+   "requested": "Band 12",
+   "text": "Band 12",
+   "raw": 0.11215
+  },
+  "filter_1_res": {
+   "requested": 30,
+   "text": "30.0",
+   "raw": 0.3
+  },
+  "filter_1_freq_hz": {
+   "requested": "1.2 kHz",
+   "text": "1197.0",
+   "raw": 0.631039
+  },
+  "env_1_attack": {
+   "requested": "2 ms",
+   "text": "2.0 ms",
+   "raw": 0.14427
+  },
+  "env_1_decay": {
+   "requested": "150 ms",
+   "text": "150 ms",
+   "raw": 0.342128
+  },
+  "env_1_sustain": {
+   "requested": 0,
+   "text": "-∞ dB",
+   "raw": 0.0
+  },
+  "env_1_release": {
+   "requested": "40 ms",
+   "text": "40 ms",
+   "raw": 0.262653
+  },
+  "env_2_attack": {
+   "requested": "0 ms",
+   "text": "0.0 ms",
+   "raw": 0.0
+  },
+  "env_2_decay": {
+   "requested": "140 ms",
+   "text": "141 ms",
+   "raw": 0.338
+  },
+  "env_2_sustain": {
+   "requested": 0,
+   "text": "0%",
+   "raw": 0.001
+  }
+ },
+ "duration": 2.0,
+ "peak_dbfs": -12.77,
+ "rms_dbfs": -42.87,
+ "lufs_integrated": -29.57,
+ "silent": false,
+ "clipped": false,
+ "problems": {},
+ "render_seconds": 25.82
+}

@@ -5,7 +5,12 @@ The tear and the sizzle are driven by the beam tip's measured motion
 density, level and brightness; direction reversals during the scribble fire
 spit clusters; the tip's x position sets the pan.
 
-usage: python mix.py <beam.json> <out.wav>
+usage: python mix.py <beam.json> <out.wav> [v2b]
+
+v2b uses tom's second Serum pass (paper_tear_v2, sizzle_v2_fry,
+sizzle_v2_crackle). Those renders already move, so v2b fits the tear gesture
+to each letter crossing instead of building it from grains, and lets the
+crackle stem carry the sizzle instead of synthetic Poisson crackles.
 """
 import json, sys, pathlib
 import numpy as np
@@ -19,6 +24,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 R = HERE.parent / "renders"
 rng = np.random.default_rng(7)
 beam = json.loads(pathlib.Path(sys.argv[1]).read_text())
+V2B = len(sys.argv) > 3 and sys.argv[3] == "v2b"
 out = np.zeros((int(SR * DUR), 2))
 
 
@@ -31,6 +37,8 @@ def load(name):
 
 
 S = {n: load(n) for n in ["laser_zap", "laser_hum", "ching", "paper_tear", "sizzle_fry", "sizzle_crackle", "sizzle_crackle_s2"]}
+if V2B:
+    S.update({n: load(n) for n in ["paper_tear_v2", "sizzle_v2_fry", "sizzle_v2_crackle"]})
 db = lambda d: 10 ** (d / 20)
 
 
@@ -160,8 +168,32 @@ def tear(t0, t1, gain):
     place(filt(grain(tear_src, 0.02, 0.025), "highpass", 2500), t1 - 0.004, gain + 1, pan_of(tipx[int(t1 * SR)]))
 
 
-tear(1.083, 1.167, 13)      # L
-tear(1.233, 1.317, 12)      # A (faster beam: denser, brighter)
+def tear_v2b(t0, t1, gain):
+    """One Serum rip gesture per letter, fitted to the crossing and shaped by tip speed."""
+    seg = (ts >= t0) & (ts < t1)
+    vn = np.clip(spd[seg] / 1400, 0.25, 1.6)
+    src = S["paper_tear_v2"][: int(0.17 * SR)]
+    rate = 0.13 / (t1 - t0) * (0.85 + 0.15 * vn.mean())            # faster beam: shorter, brighter rip
+    body = resample(src, rate)
+    vb = np.interp(np.linspace(0, 1, len(body)), np.linspace(0, 1, len(vn)), vn)
+    body = body * (0.55 + 0.45 * vb / vn.max())[:, None]
+    place(body, t0, gain, pan_of(tipx[seg].mean()))
+    # a light dusting of fibre grains only; the render already crackles
+    t = t0
+    while t < t1:
+        i = int(t * SR)
+        g = grain(crk, pops[rng.integers(len(pops))], rng.uniform(0.003, 0.006))
+        place(resample(g, rng.uniform(1.2, 1.8)), t, gain - 14 + rng.uniform(-4, 2), pan_of(tipx[i]))
+        t += rng.exponential(1 / (60 + 120 * np.clip(spd[i] / 1400, 0, 1.6)))
+    place(filt(grain(S["paper_tear_v2"], 0.0, 0.025), "highpass", 2500), t1 - 0.004, gain - 3, pan_of(tipx[int(t1 * SR)]))
+
+
+if V2B:
+    tear_v2b(1.083, 1.167, TEAR_DB := 14.5)
+    tear_v2b(1.233, 1.317, TEAR_DB - 1)
+else:
+    tear(1.083, 1.167, 13)      # L
+    tear(1.233, 1.317, 12)      # A (faster beam: denser, brighter)
 
 # =========================================================================
 # 4. sizzle on the bread, 1.333-2.533, driven by the scribble
@@ -170,7 +202,8 @@ seg = (ts >= t0) & (ts < t1)
 v = spd[seg]
 vn = np.clip(v / 1800, 0, 1.4)
 vn = np.convolve(vn, np.ones(480) / 480, mode="same")                # 10 ms smoothing
-fry = S["sizzle_fry"][int(0.25 * SR): int(0.25 * SR) + seg.sum()]
+fry = (S["sizzle_v2_fry"][int(0.1 * SR): int(0.1 * SR) + seg.sum()] if V2B
+       else S["sizzle_fry"][int(0.25 * SR): int(0.25 * SR) + seg.sum()])
 bright = filt(fry, "highpass", 6000)
 env = 0.45 + 0.55 * vn
 a, rel = int(0.01 * SR), int(0.04 * SR)
@@ -178,11 +211,20 @@ env[:a] *= np.linspace(0, 1, a); env[-rel:] *= np.linspace(1, 0, rel)
 # the bread chars: the bed darkens over the last 0.6 s
 dark = np.clip((ts[seg] - 1.9) / 0.6, 0, 1)[:, None]
 bed = (fry * (1 - 0.5 * dark) + bright * (0.6 * vn[:, None]) * (1 - dark)) * env[:, None]
-place(bed, t0, -9, 0)
-s2 = S["sizzle_crackle_s2"][int(0.3 * SR): int(0.3 * SR) + seg.sum()] * env[:, None]
-place(s2, t0, 22, 0.1)
-# crackles: Poisson, rate follows speed; pan follows the tip
-t = t0
+if V2B:
+    place(bed, t0, -2, 0)
+    ck = S["sizzle_v2_crackle"][int(0.03 * SR): int(0.03 * SR) + seg.sum()]
+    ck = ck * ((0.6 + 0.4 * vn) * env / env.max())[:, None]
+    # pan the stem with the tip so its own bursts track the scribble
+    pan = np.clip((tipx[seg] - 960) / 960, -1, 1) * 0.7
+    l, r = np.cos((pan + 1) * np.pi / 4) * np.sqrt(2), np.sin((pan + 1) * np.pi / 4) * np.sqrt(2)
+    place(ck * np.stack([l, r], 1), t0, 19, 0)
+else:
+    place(bed, t0, -9, 0)
+    s2 = S["sizzle_crackle_s2"][int(0.3 * SR): int(0.3 * SR) + seg.sum()] * env[:, None]
+    place(s2, t0, 22, 0.1)
+# crackles: Poisson, rate follows speed; pan follows the tip (v2 only)
+t = t1 if V2B else t0
 while t < t1:
     i = int(t * SR)
     rate = 22 + 70 * np.clip(spd[i] / 1800, 0, 1.4)
@@ -200,12 +242,12 @@ for f in range(81, 151):
 for f in spits:
     for k in range(rng.integers(3, 6)):
         g = grain(crk, pops[rng.integers(len(pops))], rng.uniform(0.006, 0.014))
-        place(resample(g, rng.uniform(0.5, 0.9)), f / FPS + k * rng.uniform(0.006, 0.02), 15 + rng.uniform(-3, 2), pan_of(tips[f, 0]))
+        place(resample(g, rng.uniform(0.5, 0.9)), f / FPS + k * rng.uniform(0.006, 0.02), (11 if V2B else 15) + rng.uniform(-3, 2), pan_of(tips[f, 0]))
 # embers after the beam: sparse, fading
 t = 2.55
 while t < 2.95:
     g = grain(crk, pops[rng.integers(len(pops))], rng.uniform(0.003, 0.008))
-    place(resample(g, rng.uniform(0.8, 1.3)), t, 4 - 30 * (t - 2.55), 0)
+    place(resample(g, rng.uniform(0.8, 1.3)), t, (0 if V2B else 4) - 30 * (t - 2.55), 0)
     t += rng.exponential(1 / 18)
 
 # =========================================================================
