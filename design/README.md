@@ -63,3 +63,6 @@ No icon set yet either. When one is made: thick strokes (2px at 24px), rounded c
 - Icons and illustration style
 - Components (button, card, tag, dialog)
 - A light theme, if one is ever wanted
+## Logo bumper for Godot titles
+
+The 4 s logo bumper (Tom's Serum v2 tear and sizzle, `design/sfx/bumper-sfx-v2b.mp4`) has a Godot-ready export: `design/bumper/lasertoast-bumper.ogv`, Ogg Theora plus Vorbis, 1280x720 at 30 fps, about 1.3 MB. Godot plays only Ogg Theora, so the mp4 cannot be used directly. To vendor it, copy that one file into the title's project (Green In Between keeps it at `native/godot/ui/assets/bumper/lasertoast-bumper.ogv`), never a symlink, and play it once at cold launch with a skip and a fall-through to the title. Re-render with `design/bumper/render-ogv.sh` when the bumper changes. The frame ground is `crumb` (#15110b), so fill the screen with it behind the video.
