@@ -1,0 +1,73 @@
+/* Lasertoast Studios — generated from tokens.json */
+:root, [data-theme="party"] {
+  --crumb: #17120e; /* Page ground. Near-black with a burnt-toast warmth; the room the party happens in. Every text color below passes 4.5:1 on it. */
+  --crust: #2a201a; /* Raised surfaces: cards, sheets, input wells on crumb. Ink 14.8:1, ink-muted 7:1 on it. */
+  --ink: #fff6e0; /* Primary text and icons on crumb and crust (17.3:1 on crumb). */
+  --ink-muted: #b8a99a; /* Secondary text, captions, metadata on crumb (8.1:1) and crust (7:1). */
+  --butter: #ffd23f; /* THE brand color. Primary buttons, the wordmark highlight, big hero fields. Text on butter is crumb (12.9:1). */
+  --laser: #ff2e88; /* Second identity hue: hard offset shadows, highlights, 'something is happening' moments. As text on crumb 5.3:1 (ok for body); crumb on laser 5.3:1. */
+  --slime: #7cff4f; /* Success, unlocks, 'you're in' states, and the occasional out-of-nowhere accent. Crumb text on slime 14.4:1. */
+  --toast: #e8a85c; /* Warm relief tint: illustration fills, tags, secondary chips. Crumb text on toast 9:1. */
+  --zap: #2ee6ff; /* Cool counterpoint, used sparingly: links, focus rings (12.3:1 on crumb), the rare cold flash next to butter. */
+  --shadow-pop: 5px 5px 0 #ff2e88; /* Hard, offset, no blur. Primary buttons and hero cards. Never soft drop shadows. */
+}
+:root {
+  --space-2: 8px; /* Gap inside controls; icon to label. */
+  --space-4: 16px; /* Card padding, gap between related items. */
+  --space-6: 24px; /* Screen gutters on mobile; gap between groups. */
+  --space-10: 40px; /* Section breaks; breathing room around shout type. */
+  --radius-sm: 4px; /* Tags, inputs: nearly square, a little chewed. */
+  --radius-lg: 20px; /* Cards, sheets, the toast-slice corners. */
+  --radius-pill: 999px; /* Buttons and chips. Big, squishy, pressable. */
+  --font-display: Anton, Impact, "Arial Narrow", sans-serif;
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+  --text-shout: 400 72px/0.92 var(--font-display); /* Hero lines, splash screens, store art. One per screen. */
+  --text-yell: 400 40px/1 var(--font-display); /* Section headers and game-over screens. */
+  --text-heading: 700 22px/28px var(--font-sans); /* Card titles, dialog titles. */
+  --text-body: 400 16px/24px var(--font-sans); /* Default reading text. */
+  --text-caption: 500 13px/18px var(--font-sans); /* Metadata, helper text, fine print. Use ink-muted. */
+  --text-label: 700 12px/16px var(--font-mono); /* Buttons, tags, HUD readouts. Always uppercase. */
+}
+.shout {
+  font-family: var(--font-display);
+  font-size: 72px;
+  line-height: 0.92;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+.yell {
+  font-family: var(--font-display);
+  font-size: 40px;
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.heading {
+  font-family: var(--font-sans);
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.caption {
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 500;
+  letter-spacing: 0;
+}
+.label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}

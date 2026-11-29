@@ -1,0 +1,119 @@
+{
+ "spec": {
+  "name": "sizzle_fry",
+  "params": {
+   "a_enable": false,
+   "a_level": 0,
+   "b_enable": false,
+   "b_level": 0,
+   "sub_enable": false,
+   "sub_level": 0,
+   "noise_enable": true,
+   "noise_level": 1.0,
+   "env_1_attack": "80 ms",
+   "env_1_sustain": 1.0,
+   "env_1_release": "300 ms",
+   "filter_1_on": true,
+   "filter_1_type": "High 12",
+   "filter_1_freq_hz": "2.5 kHz"
+  },
+  "notes": [
+   {
+    "pitch": "C4",
+    "start": 0.0,
+    "length": 2.0,
+    "vel": 100
+   }
+  ],
+  "duration": 2.0,
+  "tail": 0.5,
+  "noise_sample": "Analog/BrightWhite.wav",
+  "route": {
+   "noise": "filter"
+  }
+ },
+ "state_edits": {
+  "noise_sample": "Analog/BrightWhite.wav",
+  "route.noise": "kRoutingDestFilter"
+ },
+ "resolved_params": {
+  "a_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "a_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "b_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "b_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "sub_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "sub_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "noise_enable": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "noise_level": {
+   "requested": 1.0,
+   "text": "100% [-0.1 dB]",
+   "raw": 0.995
+  },
+  "env_1_attack": {
+   "requested": "80 ms",
+   "text": "80 ms",
+   "raw": 0.302
+  },
+  "env_1_sustain": {
+   "requested": 1.0,
+   "text": "0.0 dB",
+   "raw": 1.0
+  },
+  "env_1_release": {
+   "requested": "300 ms",
+   "text": "300 ms",
+   "raw": 0.393002
+  },
+  "filter_1_on": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "filter_1_type": {
+   "requested": "High 12",
+   "text": "High 12",
+   "raw": 0.084112
+  },
+  "filter_1_freq_hz": {
+   "requested": "2.5 kHz",
+   "text": "2495.0",
+   "raw": 0.724
+  }
+ },
+ "duration": 2.5,
+ "peak_dbfs": -6.42,
+ "rms_dbfs": -19.17,
+ "lufs_integrated": -12.4,
+ "silent": false,
+ "clipped": false,
+ "problems": {},
+ "render_seconds": 23.74
+}

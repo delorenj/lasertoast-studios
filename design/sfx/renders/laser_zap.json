@@ -1,0 +1,148 @@
+{
+ "spec": {
+  "name": "laser_zap",
+  "params": {
+   "b_enable": false,
+   "b_level": 0,
+   "sub_enable": false,
+   "sub_level": 0,
+   "noise_enable": false,
+   "noise_level": 0,
+   "a_wt_pos": 1,
+   "a_unison": 3,
+   "mono_toggle": true,
+   "legato": true,
+   "porta_time": "110 ms",
+   "env_1_attack": "0 ms",
+   "env_1_decay": "160 ms",
+   "env_1_sustain": 0,
+   "env_1_release": "15 ms",
+   "filter_1_on": true,
+   "filter_1_type": "Low 24",
+   "filter_1_freq_hz": "8 kHz",
+   "filter_1_drive": 30
+  },
+  "notes": [
+   {
+    "pitch": "C7",
+    "start": 0.0,
+    "length": 0.04,
+    "vel": 110
+   },
+   {
+    "pitch": "C4",
+    "start": 0.03,
+    "length": 0.15,
+    "vel": 110
+   }
+  ],
+  "duration": 2.0,
+  "tail": 0.5
+ },
+ "state_edits": null,
+ "resolved_params": {
+  "b_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "b_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "sub_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "sub_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "noise_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "noise_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "a_wt_pos": {
+   "requested": 1,
+   "text": "1.0",
+   "raw": 0.0
+  },
+  "a_unison": {
+   "requested": 3,
+   "text": "3.0",
+   "raw": 0.133333
+  },
+  "mono_toggle": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "legato": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "porta_time": {
+   "requested": "110 ms",
+   "text": "110 ms",
+   "raw": 0.424288
+  },
+  "env_1_attack": {
+   "requested": "0 ms",
+   "text": "0.0 ms",
+   "raw": 0.0
+  },
+  "env_1_decay": {
+   "requested": "160 ms",
+   "text": "159 ms",
+   "raw": 0.346138
+  },
+  "env_1_sustain": {
+   "requested": 0,
+   "text": "-∞ dB",
+   "raw": 0.0
+  },
+  "env_1_release": {
+   "requested": "15 ms",
+   "text": "15 ms",
+   "raw": 0.215868
+  },
+  "filter_1_on": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "filter_1_type": {
+   "requested": "Low 24",
+   "text": "Low 24",
+   "raw": 0.065421
+  },
+  "filter_1_freq_hz": {
+   "requested": "8 kHz",
+   "text": "7972.0",
+   "raw": 0.871
+  },
+  "filter_1_drive": {
+   "requested": 30,
+   "text": "30.0",
+   "raw": 0.3
+  }
+ },
+ "duration": 2.0,
+ "peak_dbfs": -8.41,
+ "rms_dbfs": -36.19,
+ "lufs_integrated": -23.61,
+ "silent": false,
+ "clipped": false,
+ "problems": {},
+ "render_seconds": 25.86
+}

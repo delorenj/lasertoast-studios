@@ -1,0 +1,10486 @@
+{
+ "main_vol": {
+  "value": " 50% [-9.0 dB]",
+  "raw": 0.5
+ },
+ "main_tuning": {
+  "value": "0.5",
+  "raw": 0.5
+ },
+ "amp": {
+  "value": "0.5",
+  "raw": 0.5
+ },
+ "porta_time": {
+  "value": "0.0 ms",
+  "raw": 0.0
+ },
+ "porta_curve": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "bend_up_semitones": {
+  "value": "2.0",
+  "raw": 0.5416666865348816
+ },
+ "bend_down_semitones": {
+  "value": "-2.0",
+  "raw": 0.4583333432674408
+ },
+ "pitch_bend": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "mod_wheel": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "mono_toggle": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "legato": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "porta_always": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "porta_scaled": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "swing": {
+  "value": "OFF",
+  "raw": 0.5
+ },
+ "swing_div": {
+  "value": "1/16",
+  "raw": 0.5
+ },
+ "transpose_semitones": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "bypass": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "direct_vol": {
+  "value": " 50% [0.0 dB]",
+  "raw": 0.5
+ },
+ "bus_1_vol": {
+  "value": " 50% [0.0 dB]",
+  "raw": 0.5
+ },
+ "bus_2_vol": {
+  "value": " 50% [0.0 dB]",
+  "raw": 0.5
+ },
+ "a_enable": {
+  "value": "True",
+  "raw": 1.0
+ },
+ "a_level": {
+  "value": " 75% [-5.0 dB]",
+  "raw": 0.75
+ },
+ "a_pan": {
+  "value": " 0",
+  "raw": 0.5
+ },
+ "a_octave_oct": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "a_semi_semitones": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "a_fine_cents": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "a_ratio": {
+  "value": "1.0",
+  "raw": 0.03076923079788685
+ },
+ "a_hz_offset_hz": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "a_coarse_pitch": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "a_pitch_track": {
+  "value": "True",
+  "raw": 1.0
+ },
+ "a_start": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_end": {
+  "value": "100.0",
+  "raw": 1.0
+ },
+ "a_reverse": {
+  "value": "Forward",
+  "raw": 0.0
+ },
+ "a_scan_rate": {
+  "value": "100.0",
+  "raw": 0.75
+ },
+ "a_scan_bpm_rate": {
+  "value": "bar",
+  "raw": 0.5
+ },
+ "a_scan_key_track": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "a_position": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_loop_start": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_loop_end": {
+  "value": "100.0",
+  "raw": 1.0
+ },
+ "a_loop_x_fade": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_loop_mode": {
+  "value": "One-shot",
+  "raw": 0.0
+ },
+ "a_relative_loop": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "a_single_slice": {
+  "value": "1.0",
+  "raw": 0.0
+ },
+ "a_slice_play_mode": {
+  "value": "To Next Marker",
+  "raw": 0.0
+ },
+ "a_unison": {
+  "value": "1.0",
+  "raw": 0.0
+ },
+ "a_uni_stack": {
+  "value": " off   ",
+  "raw": 0.0
+ },
+ "a_uni_detune": {
+  "value": "0.25",
+  "raw": 0.5
+ },
+ "a_uni_blend": {
+  "value": "75.0",
+  "raw": 0.75
+ },
+ "a_uni_width": {
+  "value": "100.0",
+  "raw": 1.0
+ },
+ "a_uni_span": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "a_uni_rand_start": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_uni_warp": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "a_uni_warp_2": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "a_warp": {
+  "value": "No Warp Type",
+  "raw": 0.0
+ },
+ "a_warp_var": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_warp_mode": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "a_warp_2": {
+  "value": "No Warp Type",
+  "raw": 0.0
+ },
+ "a_warp_2_var": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_warp_2_mode": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "a_wt_pos": {
+  "value": "1.0",
+  "raw": 0.0
+ },
+ "a_uni_wt_pos": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "a_phase": {
+  "value": "180\u00b0",
+  "raw": 0.5
+ },
+ "a_rand_phase": {
+  "value": "100.0",
+  "raw": 1.0
+ },
+ "a_param44": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_param45": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_param46": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_param47": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_param48": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_param49": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_param50": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_param51": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_param52": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_param53": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_param54": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_param55": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_enable": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "b_level": {
+  "value": " 75% [-5.0 dB]",
+  "raw": 0.75
+ },
+ "b_pan": {
+  "value": " 0",
+  "raw": 0.5
+ },
+ "b_octave_oct": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "b_semi_semitones": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "b_fine_cents": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "b_ratio": {
+  "value": "1.0",
+  "raw": 0.03076923079788685
+ },
+ "b_hz_offset_hz": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "b_coarse_pitch": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "b_pitch_track": {
+  "value": "True",
+  "raw": 1.0
+ },
+ "b_start": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_end": {
+  "value": "100.0",
+  "raw": 1.0
+ },
+ "b_reverse": {
+  "value": "Forward",
+  "raw": 0.0
+ },
+ "b_scan_rate": {
+  "value": "100.0",
+  "raw": 0.75
+ },
+ "b_scan_bpm_rate": {
+  "value": "bar",
+  "raw": 0.5
+ },
+ "b_scan_key_track": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "b_position": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_loop_start": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_loop_end": {
+  "value": "100.0",
+  "raw": 1.0
+ },
+ "b_loop_x_fade": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_loop_mode": {
+  "value": "One-shot",
+  "raw": 0.0
+ },
+ "b_relative_loop": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "b_single_slice": {
+  "value": "1.0",
+  "raw": 0.0
+ },
+ "b_slice_play_mode": {
+  "value": "To Next Marker",
+  "raw": 0.0
+ },
+ "b_unison": {
+  "value": "1.0",
+  "raw": 0.0
+ },
+ "b_uni_stack": {
+  "value": " off   ",
+  "raw": 0.0
+ },
+ "b_uni_detune": {
+  "value": "0.25",
+  "raw": 0.5
+ },
+ "b_uni_blend": {
+  "value": "75.0",
+  "raw": 0.75
+ },
+ "b_uni_width": {
+  "value": "100.0",
+  "raw": 1.0
+ },
+ "b_uni_span": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "b_uni_rand_start": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_uni_warp": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "b_uni_warp_2": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "b_warp": {
+  "value": "No Warp Type",
+  "raw": 0.0
+ },
+ "b_warp_var": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_warp_mode": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "b_warp_2": {
+  "value": "No Warp Type",
+  "raw": 0.0
+ },
+ "b_warp_2_var": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_warp_2_mode": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "b_wt_pos": {
+  "value": "1.0",
+  "raw": 0.0
+ },
+ "b_uni_wt_pos": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "b_phase": {
+  "value": "180\u00b0",
+  "raw": 0.5
+ },
+ "b_rand_phase": {
+  "value": "100.0",
+  "raw": 1.0
+ },
+ "b_param44": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_param45": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_param46": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_param47": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_param48": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_param49": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_param50": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_param51": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_param52": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_param53": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_param54": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "b_param55": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_enable": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "c_level": {
+  "value": " 75% [-5.0 dB]",
+  "raw": 0.75
+ },
+ "c_pan": {
+  "value": " 0",
+  "raw": 0.5
+ },
+ "c_octave_oct": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "c_semi_semitones": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "c_fine_cents": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "c_ratio": {
+  "value": "1.0",
+  "raw": 0.03076923079788685
+ },
+ "c_hz_offset_hz": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "c_coarse_pitch": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "c_pitch_track": {
+  "value": "True",
+  "raw": 1.0
+ },
+ "c_start": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_end": {
+  "value": "100.0",
+  "raw": 1.0
+ },
+ "c_reverse": {
+  "value": "Forward",
+  "raw": 0.0
+ },
+ "c_scan_rate": {
+  "value": "100.0",
+  "raw": 0.75
+ },
+ "c_scan_bpm_rate": {
+  "value": "bar",
+  "raw": 0.5
+ },
+ "c_scan_key_track": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "c_position": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_loop_start": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_loop_end": {
+  "value": "100.0",
+  "raw": 1.0
+ },
+ "c_loop_x_fade": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_loop_mode": {
+  "value": "One-shot",
+  "raw": 0.0
+ },
+ "c_relative_loop": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "c_single_slice": {
+  "value": "1.0",
+  "raw": 0.0
+ },
+ "c_slice_play_mode": {
+  "value": "To Next Marker",
+  "raw": 0.0
+ },
+ "c_unison": {
+  "value": "1.0",
+  "raw": 0.0
+ },
+ "c_uni_stack": {
+  "value": " off   ",
+  "raw": 0.0
+ },
+ "c_uni_detune": {
+  "value": "0.25",
+  "raw": 0.5
+ },
+ "c_uni_blend": {
+  "value": "75.0",
+  "raw": 0.75
+ },
+ "c_uni_width": {
+  "value": "100.0",
+  "raw": 1.0
+ },
+ "c_uni_span": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "c_uni_rand_start": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_uni_warp": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "c_uni_warp_2": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "c_warp": {
+  "value": "No Warp Type",
+  "raw": 0.0
+ },
+ "c_warp_var": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_warp_mode": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "c_warp_2": {
+  "value": "No Warp Type",
+  "raw": 0.0
+ },
+ "c_warp_2_var": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_warp_2_mode": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "c_wt_pos": {
+  "value": "1.0",
+  "raw": 0.0
+ },
+ "c_uni_wt_pos": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "c_phase": {
+  "value": "180\u00b0",
+  "raw": 0.5
+ },
+ "c_rand_phase": {
+  "value": "100.0",
+  "raw": 1.0
+ },
+ "c_param44": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_param45": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_param46": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_param47": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_param48": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_param49": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_param50": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_param51": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_param52": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_param53": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_param54": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "c_param55": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "noise_enable": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "noise_level": {
+  "value": " 25% [-24.1 dB]",
+  "raw": 0.25
+ },
+ "noise_pan": {
+  "value": " 0",
+  "raw": 0.5
+ },
+ "noise_pitch_track": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "noise_pitch": {
+  "value": "50.0",
+  "raw": 0.5
+ },
+ "noise_fine": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "noise_phase": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "noise_rand_phase": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "sub_enable": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "sub_level": {
+  "value": " 75% [-5.0 dB]",
+  "raw": 0.75
+ },
+ "sub_pan": {
+  "value": " 0",
+  "raw": 0.5
+ },
+ "sub_octave_oct": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "sub_coarse_pitch": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "sub_pitch_track": {
+  "value": "True",
+  "raw": 1.0
+ },
+ "sub_shape": {
+  "value": "Sine",
+  "raw": 0.0
+ },
+ "sub_phase": {
+  "value": "  0\u00b0",
+  "raw": 0.0
+ },
+ "sub_cont_phase": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "filter_1_level": {
+  "value": "0.0 dB",
+  "raw": 0.5
+ },
+ "filter_1_on": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "filter_1_type": {
+  "value": "MG Low 12",
+  "raw": 0.009345794096589088
+ },
+ "filter_1_freq_hz": {
+  "value": "425.0",
+  "raw": 0.5
+ },
+ "filter_1_res": {
+  "value": "10.0",
+  "raw": 0.10000000149011612
+ },
+ "filter_1_drive": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "filter_1_var": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "filter_1_wet": {
+  "value": "100.0",
+  "raw": 1.0
+ },
+ "filter_1_stereo": {
+  "value": "50.0",
+  "raw": 0.5
+ },
+ "filter_1_x": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "filter_1_y": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "filter_2_level": {
+  "value": "0.0 dB",
+  "raw": 0.5
+ },
+ "filter_2_on": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "filter_2_type": {
+  "value": "MG Low 12",
+  "raw": 0.009345794096589088
+ },
+ "filter_2_freq_hz": {
+  "value": "425.0",
+  "raw": 0.5
+ },
+ "filter_2_res": {
+  "value": "10.0",
+  "raw": 0.10000000149011612
+ },
+ "filter_2_drive": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "filter_2_var": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "filter_2_wet": {
+  "value": "100.0",
+  "raw": 1.0
+ },
+ "filter_2_stereo": {
+  "value": "50.0",
+  "raw": 0.5
+ },
+ "filter_2_x": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "filter_2_y": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "env_1_attack": {
+  "value": "1.0 ms",
+  "raw": 0.12559431791305542
+ },
+ "env_1_hold": {
+  "value": "0.0 ms",
+  "raw": 0.0
+ },
+ "env_1_decay": {
+  "value": "1.00 s",
+  "raw": 0.5
+ },
+ "env_1_sustain": {
+  "value": "0.0 dB",
+  "raw": 1.0
+ },
+ "env_1_release": {
+  "value": "15 ms",
+  "raw": 0.2150000035762787
+ },
+ "env_1_atk_curve": {
+  "value": "50.0",
+  "raw": 0.5
+ },
+ "env_1_dec_curve": {
+  "value": "67.0",
+  "raw": 0.6660000085830688
+ },
+ "env_1_rel_curve": {
+  "value": "67.0",
+  "raw": 0.6660000085830688
+ },
+ "env_2_attack": {
+  "value": "0.5 ms",
+  "raw": 0.10999999940395355
+ },
+ "env_2_hold": {
+  "value": "0.0 ms",
+  "raw": 0.0
+ },
+ "env_2_decay": {
+  "value": "1.00 s",
+  "raw": 0.5
+ },
+ "env_2_sustain": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "env_2_release": {
+  "value": "15 ms",
+  "raw": 0.2150000035762787
+ },
+ "env_2_atk_curve": {
+  "value": "50.0",
+  "raw": 0.5
+ },
+ "env_2_dec_curve": {
+  "value": "67.0",
+  "raw": 0.6660000085830688
+ },
+ "env_2_rel_curve": {
+  "value": "67.0",
+  "raw": 0.6660000085830688
+ },
+ "env_2_start": {
+  "value": "-\u221e dB",
+  "raw": 0.0
+ },
+ "env_2_end": {
+  "value": "-\u221e dB",
+  "raw": 0.0
+ },
+ "env_3_attack": {
+  "value": "0.5 ms",
+  "raw": 0.10999999940395355
+ },
+ "env_3_hold": {
+  "value": "0.0 ms",
+  "raw": 0.0
+ },
+ "env_3_decay": {
+  "value": "1.00 s",
+  "raw": 0.5
+ },
+ "env_3_sustain": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "env_3_release": {
+  "value": "15 ms",
+  "raw": 0.2150000035762787
+ },
+ "env_3_atk_curve": {
+  "value": "50.0",
+  "raw": 0.5
+ },
+ "env_3_dec_curve": {
+  "value": "67.0",
+  "raw": 0.6660000085830688
+ },
+ "env_3_rel_curve": {
+  "value": "67.0",
+  "raw": 0.6660000085830688
+ },
+ "env_3_start": {
+  "value": "-\u221e dB",
+  "raw": 0.0
+ },
+ "env_3_end": {
+  "value": "-\u221e dB",
+  "raw": 0.0
+ },
+ "env_4_attack": {
+  "value": "0.5 ms",
+  "raw": 0.10999999940395355
+ },
+ "env_4_hold": {
+  "value": "0.0 ms",
+  "raw": 0.0
+ },
+ "env_4_decay": {
+  "value": "1.00 s",
+  "raw": 0.5
+ },
+ "env_4_sustain": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "env_4_release": {
+  "value": "15 ms",
+  "raw": 0.2150000035762787
+ },
+ "env_4_atk_curve": {
+  "value": "50.0",
+  "raw": 0.5
+ },
+ "env_4_dec_curve": {
+  "value": "67.0",
+  "raw": 0.6660000085830688
+ },
+ "env_4_rel_curve": {
+  "value": "67.0",
+  "raw": 0.6660000085830688
+ },
+ "env_4_start": {
+  "value": "-\u221e dB",
+  "raw": 0.0
+ },
+ "env_4_end": {
+  "value": "-\u221e dB",
+  "raw": 0.0
+ },
+ "lfo_1_rate": {
+  "value": "1/4",
+  "raw": 0.5
+ },
+ "lfo_1_smooth": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "lfo_1_rise": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_1_delay": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_1_phase": {
+  "value": "  0\u00b0",
+  "raw": 0.0
+ },
+ "lfo_2_rate": {
+  "value": "1/4",
+  "raw": 0.5
+ },
+ "lfo_2_smooth": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "lfo_2_rise": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_2_delay": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_2_phase": {
+  "value": "  0\u00b0",
+  "raw": 0.0
+ },
+ "lfo_3_rate": {
+  "value": "1/4",
+  "raw": 0.5
+ },
+ "lfo_3_smooth": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "lfo_3_rise": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_3_delay": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_3_phase": {
+  "value": "  0\u00b0",
+  "raw": 0.0
+ },
+ "lfo_4_rate": {
+  "value": "1/4",
+  "raw": 0.5
+ },
+ "lfo_4_smooth": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "lfo_4_rise": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_4_delay": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_4_phase": {
+  "value": "  0\u00b0",
+  "raw": 0.0
+ },
+ "lfo_5_rate": {
+  "value": "1/4",
+  "raw": 0.5
+ },
+ "lfo_5_smooth": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "lfo_5_rise": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_5_delay": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_5_phase": {
+  "value": "  0\u00b0",
+  "raw": 0.0
+ },
+ "lfo_6_rate": {
+  "value": "1/4",
+  "raw": 0.5
+ },
+ "lfo_6_smooth": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "lfo_6_rise": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_6_delay": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_6_phase": {
+  "value": "  0\u00b0",
+  "raw": 0.0
+ },
+ "lfo_7_rate": {
+  "value": "1/4",
+  "raw": 0.5
+ },
+ "lfo_7_smooth": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "lfo_7_rise": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_7_delay": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_7_phase": {
+  "value": "  0\u00b0",
+  "raw": 0.0
+ },
+ "lfo_8_rate": {
+  "value": "1/4",
+  "raw": 0.5
+ },
+ "lfo_8_smooth": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "lfo_8_rise": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_8_delay": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_8_phase": {
+  "value": "  0\u00b0",
+  "raw": 0.0
+ },
+ "lfo_9_rate": {
+  "value": "1/4",
+  "raw": 0.5
+ },
+ "lfo_9_smooth": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "lfo_9_rise": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_9_delay": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_9_phase": {
+  "value": "  0\u00b0",
+  "raw": 0.0
+ },
+ "lfo_10_rate": {
+  "value": "1/4",
+  "raw": 0.5
+ },
+ "lfo_10_smooth": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "lfo_10_rise": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_10_delay": {
+  "value": "Off",
+  "raw": 0.0
+ },
+ "lfo_10_phase": {
+  "value": "  0\u00b0",
+  "raw": 0.0
+ },
+ "mod_1_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_1_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_2_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_2_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_3_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_3_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_4_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_4_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_5_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_5_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_6_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_6_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_7_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_7_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_8_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_8_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_9_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_9_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_10_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_10_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_11_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_11_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_12_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_12_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_13_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_13_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_14_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_14_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_15_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_15_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_16_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_16_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_17_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_17_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_18_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_18_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_19_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_19_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_20_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_20_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_21_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_21_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_22_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_22_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_23_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_23_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_24_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_24_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_25_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_25_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_26_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_26_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_27_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_27_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_28_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_28_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_29_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_29_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_30_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_30_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_31_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_31_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_32_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_32_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_33_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_33_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_34_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_34_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_35_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_35_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_36_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_36_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_37_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_37_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_38_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_38_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_39_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_39_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_40_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_40_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_41_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_41_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_42_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_42_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_43_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_43_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_44_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_44_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_45_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_45_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_46_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_46_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_47_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_47_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_48_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_48_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_49_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_49_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_50_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_50_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_51_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_51_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_52_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_52_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_53_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_53_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_54_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_54_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_55_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_55_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_56_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_56_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_57_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_57_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_58_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_58_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_59_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_59_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_60_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_60_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_61_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_61_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_62_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_62_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_63_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_63_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "mod_64_amount": {
+  "value": "--",
+  "raw": 0.5
+ },
+ "mod_64_out": {
+  "value": "100%",
+  "raw": 1.0
+ },
+ "macro_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "macro_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "macro_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "macro_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "macro_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "macro_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "macro_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "macro_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "a_filter_balance": {
+  "value": "-100.0",
+  "raw": 0.0
+ },
+ "a_bus1": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "a_bus2": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "b_filter_balance": {
+  "value": "-100.0",
+  "raw": 0.0
+ },
+ "b_bus1": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "b_bus2": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "c_filter_balance": {
+  "value": "-100.0",
+  "raw": 0.0
+ },
+ "c_bus1": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "c_bus2": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "noise_filter_balance": {
+  "value": "-100.0",
+  "raw": 0.0
+ },
+ "noise_bus1": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "noise_bus2": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "sub_osc_filter_balance": {
+  "value": "-100.0",
+  "raw": 0.0
+ },
+ "sub_osc_bus1": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "sub_osc_bus2": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "filter_1_bus1": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "filter_1_bus2": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "filter_2_bus1": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "filter_2_bus2": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "osc_detune_rnd_cents": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "osc_pan_rand": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "env_rand": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "cutoff_rand": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "fx_main_param_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_main_param_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_1_param_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "fx_bus_2_param_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "clip_player_enable": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "clip_player_transpose": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "clip_player_rate": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "clip_player_offset": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "arp_enable": {
+  "value": "False",
+  "raw": 0.0
+ },
+ "arp_rate": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "arp_shift": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "arp_range": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "arp_offset": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "arp_repeats": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "arp_gate": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "arp_chance": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "arp_retrig_rate": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "arp_velo_decay": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "arp_velo_target": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "arp_transpose": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "arp_wrap_transpose": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "arp_wrap_range": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "arp_wrap_phantom_note": {
+  "value": "0.0",
+  "raw": 0.5
+ },
+ "key": {
+  "value": "--",
+  "raw": 0.0
+ },
+ "scale": {
+  "value": "Major",
+  "raw": 0.0
+ },
+ "bank": {
+  "value": "Prog 1",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_1": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_2": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_3": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_4": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_5": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_6": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_7": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_8": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_9": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_10": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_11": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_12": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_13": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_14": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_15": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "pitch_bend_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "aftertouch_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc0_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc1_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc2_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc3_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc4_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc5_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc6_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc7_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc8_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc9_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc10_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc11_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc12_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc13_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc14_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc15_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc16_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc17_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc18_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc19_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc20_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc21_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc22_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc23_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc24_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc25_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc26_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc27_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc28_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc29_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc30_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc31_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc32_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc33_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc34_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc35_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc36_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc37_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc38_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc39_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc40_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc41_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc42_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc43_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc44_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc45_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc46_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc47_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc48_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc49_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc50_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc51_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc52_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc53_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc54_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc55_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc56_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc57_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc58_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc59_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc60_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc61_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc62_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc63_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc64_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc65_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc66_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc67_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc68_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc69_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc70_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc71_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc72_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc73_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc74_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc75_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc76_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc77_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc78_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc79_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc80_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc81_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc82_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc83_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc84_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc85_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc86_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc87_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc88_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc89_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc90_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc91_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc92_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc93_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc94_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc95_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc96_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc97_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc98_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc99_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc100_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc101_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc102_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc103_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc104_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc105_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc106_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc107_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc108_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc109_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc110_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc111_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc112_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc113_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc114_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc115_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc116_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc117_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc118_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc119_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc120_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc121_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc122_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc123_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc124_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc125_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc126_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ },
+ "cc127_chan_16": {
+  "value": "0.0",
+  "raw": 0.0
+ }
+}

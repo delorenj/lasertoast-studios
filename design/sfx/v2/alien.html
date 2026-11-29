@@ -1,0 +1,221 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Alien overlay</title>
+<style>
+  html,body{margin:0;padding:0;background:transparent;overflow:hidden}
+  svg{display:block}
+</style></head>
+<body>
+<svg id="s" width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <g id="smoke"></g>
+  <g id="beam1"></g>
+  <g id="gun"></g>
+  <g id="arm"></g>
+  <g id="head"></g>
+  <g id="pupils"></g>
+</svg>
+<script>
+// Brand tokens (design/tokens.css)
+const C = { crumb:'#17120e', crust:'#2a201a', ink:'#fff6e0', muted:'#b8a99a', butter:'#ffd23f',
+            laser:'#ff2e88', slime:'#7cff4f', toast:'#e8a85c', zap:'#2ee6ff' };
+const FPS = 60, DT = 1/FPS;
+const NS = 'http://www.w3.org/2000/svg';
+const $ = id => document.getElementById(id);
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+const clamp = (x,a,b) => Math.max(a, Math.min(b, x));
+const lerp = (a,b,u) => a + (b-a)*u;
+const smooth = u => { u = clamp(u,0,1); return u*u*(3-2*u); };
+const easeOutBack = u => { u = clamp(u,0,1); const s = 2.2; return 1 + (s+1)*Math.pow(u-1,3) + s*Math.pow(u-1,2); };
+const easeInBack = u => { u = clamp(u,0,1); const s = 1.9; return (s+1)*u*u*u - s*u*u; };
+
+let BEAM = null;
+window.setBeam = b => { BEAM = b; };
+
+// ---- shot geometry -------------------------------------------------------
+const MISS_TIP = [293, 919];
+const P1 = { c: 300, m: (MISS_TIP[0]-300)/MISS_TIP[1] };          // aims at the miss
+const MUZZLE_Y = 125;                                               // muzzle sits on the beam at this y
+const SHOT1 = [23, 35];                                             // frames (inclusive) of the miss beam
+const S2_FIRST = 53, S2_LAST = 151;
+
+function shot2Pose(f) { const r = BEAM[f]; return (r && r.shot === 2) ? { c: r.c, m: r.m } : null; }
+
+// gun line (x = m*y + c), alien vertical offset, recoil
+function pose(f) {
+  const t = f / FPS;
+  let c, m, off = 0, recoil = 0;
+  const p2 = shot2Pose(f);
+  const P2 = shot2Pose(56);
+  if (p2 && f >= S2_FIRST && f <= S2_LAST) { c = p2.c; m = p2.m; }
+  else if (t < 0.36) {           // peeking in, waving the gun around
+    const w = smooth((0.36 - t) / 0.2);
+    c = P1.c + 14*Math.sin(t*7.3)*w; m = P1.m + 0.10*Math.sin(t*9.1+0.6)*w;
+  }
+  else if (f < 37) { c = P1.c; m = P1.m; }
+  else if (t < 0.875) {          // derpy swing from the miss to the logo, with overshoot
+    const u = clamp((t - 0.62) / 0.24, 0, 1);
+    const e = u <= 0 ? 0 : 1 - Math.exp(-6*u) * Math.cos(11*u);
+    const hold = t < 0.62 ? 0 : e;
+    c = lerp(P1.c, P2.c, hold); m = lerp(P1.m, P2.m, hold);
+    if (t > 0.84) { const k = smooth((t-0.84)/0.035); c = lerp(c, P2.c, k); m = lerp(m, P2.m, k); }
+  }
+  else if (f < S2_FIRST) { c = P2.c; m = P2.m; }
+  else {                          // after cutoff: gun goes limp, then it bails
+    const last = shot2Pose(S2_LAST);
+    const u = clamp((t - 2.52) / 0.5, 0, 1);
+    const sp = 1 - Math.exp(-5*u) * Math.cos(9*u);
+    c = lerp(last.c, last.c - 30, sp); m = lerp(last.m, -0.28, sp);
+  }
+  // recoil kick on each beam start
+  for (const [fs, amp] of [[23, 16], [53, 16]]) {
+    const k = (f - fs) / 6; if (k >= 0 && k < 1) recoil = Math.max(recoil, amp * Math.sin(Math.PI*k) * (1-k));
+  }
+  // peek in / zip out
+  if (t < 0.06) off = -300;
+  else if (t < 0.32) off = lerp(-300, 0, easeOutBack((t-0.06)/0.26));
+  else if (t > 3.32) off = lerp(0, -340, easeInBack((t-3.32)/0.16));
+  return { c, m, off, recoil, t };
+}
+
+// ---- persistent sim state -----------------------------------------------
+const head = { x: null, vx: 0, y: null, prev: [] };
+const eyes = [
+  { lx: -19, ly: -8,  R: 19, r: 8.5, q: [0, 6], v: [0, 0] },
+  { lx:  21, ly: -13, R: 14, r: 6.5, q: [0, 4], v: [0, 0] },
+];
+const ant = { a: 0, va: 0 };
+let lastFrame = -1;
+
+function headTransform(hx, hy, rot) {
+  const a = (180 + rot) * Math.PI/180, ca = Math.cos(a), sa = Math.sin(a);
+  return (lx, ly) => [hx + ca*lx - sa*ly, hy + sa*lx + ca*ly];
+}
+
+function draw(f) {
+  const P = pose(f), t = P.t;
+  const n = Math.hypot(P.m, 1), d = [P.m/n, 1/n];
+  // muzzle position, pulled back along the beam by the recoil
+  const my = MUZZLE_Y;
+  const M = [P.m*my + P.c - d[0]*P.recoil, my - d[1]*P.recoil + P.off];
+  const ang = Math.atan2(d[1], d[0]) * 180/Math.PI;
+
+  // ---- head follows the top of the gun with a bouncy spring
+  const topX = P.c;
+  const target = topX - 112;
+  if (head.x === null) { head.x = target; }
+  const k = 260, damp = 2*Math.sqrt(k)*0.32;
+  let ax = 0;
+  for (let i = 0; i < 4; i++) { const h = DT/4; const a = k*(target - head.x) - damp*head.vx; head.vx += a*h; head.x += head.vx*h; ax = a; }
+  const hy = 36 + P.off - 0.35*P.recoil;
+  let rot = clamp(-head.vx*0.03, -20, 20);
+  if (t > 0.60 && t < 0.86) rot += 13*Math.sin((t-0.60)*46) * (1 - (t-0.60)/0.26);     // "huh?" head shake
+  if (t > 2.62 && t < 3.25) rot += 10*smooth((t-2.62)/0.25) * (1 - smooth((t-3.05)/0.2)); // proud tilt at the toast
+  const HT = headTransform(head.x, hy, rot);
+
+  // ---- clear groups
+  for (const g of ['smoke','beam1','gun','arm','head','pupils']) $(g).innerHTML = '';
+
+  // ---- muzzle smoke (after the miss, after cutoff)
+  const puffs = [];
+  const addPuffs = (t0, t1, n, seed, base) => { if (t < t0 || t > t1 + 0.6) return;
+    for (let i = 0; i < n; i++) { const ti = t0 + i*0.07; const age = t - ti; if (age < 0 || age > 0.7) continue;
+      const u = age/0.7; puffs.push({ x: base[0] + Math.sin(seed+i*2.1)*10 + u*18*(i%2?1:-1), y: base[1] - 8 - u*70, r: 6 + 16*u, a: 0.55*(1-u) }); } };
+  addPuffs(0.585, 0.75, 3, 1.3, [P1.m*MUZZLE_Y + P1.c, MUZZLE_Y]);
+  if (t > 2.53) addPuffs(2.535, 2.85, 5, 4.2, M);
+  for (const p of puffs) el('circle', { cx: p.x, cy: p.y, r: p.r, fill: C.muted, 'fill-opacity': p.a }, $('smoke'));
+
+  // ---- shot 1: the miss, redrawn from the muzzle
+  if (f >= SHOT1[0] && f <= SHOT1[1]) {
+    const tip = (BEAM[f] && BEAM[f].shot === 1) ? BEAM[f].tip : MISS_TIP;
+    const vx = tip[0]-M[0], vy = tip[1]-M[1], L = Math.hypot(vx, vy);
+    const end = [M[0] + vx/L*(L-14), M[1] + vy/L*(L-14)];
+    const fade = f === SHOT1[1] ? 0.45 : 1;
+    el('line', { x1: M[0], y1: M[1], x2: end[0], y2: end[1], stroke: C.laser, 'stroke-width': 9*fade+0.5, 'stroke-linecap': 'round', 'stroke-opacity': fade }, $('beam1'));
+    el('line', { x1: M[0], y1: M[1], x2: end[0], y2: end[1], stroke: C.ink, 'stroke-width': 3*fade, 'stroke-linecap': 'round', 'stroke-opacity': fade }, $('beam1'));
+  }
+
+  // ---- the gun: tiny alien, enormous gun
+  const G = el('g', { transform: `translate(${M[0]},${M[1]}) rotate(${ang})` }, $('gun'));
+  const firing = (f >= SHOT1[0] && f <= SHOT1[1]) || (f >= S2_FIRST && f <= S2_LAST);
+  const blink = i => ((Math.floor(t*9) + i) % 3 === 0);
+  el('polygon', { points: '-232,-22 -262,-48 -250,-20', fill: C.laser, stroke: C.crumb, 'stroke-width': 3, 'stroke-linejoin': 'round' }, G); // fin
+  el('polygon', { points: '-232,22 -262,48 -250,20', fill: C.laser, stroke: C.crumb, 'stroke-width': 3, 'stroke-linejoin': 'round' }, G);
+  el('rect', { x: -250, y: -23, width: 180, height: 46, rx: 10, fill: C.ink, stroke: C.crumb, 'stroke-width': 4 }, G);      // body
+  el('rect', { x: -238, y: -9, width: 120, height: 18, rx: 4, fill: C.crust }, G);                                          // vent
+  for (let i = 0; i < 3; i++) el('circle', { cx: -224 + i*16, cy: 0, r: 4.5, fill: blink(i) ? [C.butter, C.slime, C.laser][i] : C.muted }, G); // LEDs
+  el('line', { x1: -150, y1: -23, x2: -160, y2: -44, stroke: C.crumb, 'stroke-width': 4, 'stroke-linecap': 'round' }, G);   // dish stalk
+  el('path', { d: 'M -178 -48 Q -160 -30 -140 -48 Z', fill: C.zap, stroke: C.crumb, 'stroke-width': 3, 'stroke-linejoin': 'round',
+               transform: `rotate(${Math.sin(t*14)*25} -160 -44)` }, G);                                                         // tiny spinning dish
+  el('rect', { x: -78, y: -14, width: 82, height: 28, rx: 5, fill: C.muted, stroke: C.crumb, 'stroke-width': 3 }, G);          // barrel
+  for (let i = 0; i < 3; i++) {                                                                                                // coils
+    const glow = firing ? 1 : 0.55 + 0.45*Math.sin(t*20 + i);
+    el('rect', { x: -70 + i*20, y: -18, width: 9, height: 36, rx: 3, fill: C.zap, 'fill-opacity': glow, stroke: C.crumb, 'stroke-width': 2.5 }, G);
+  }
+  el('rect', { x: -6, y: -18, width: 12, height: 36, rx: 3, fill: C.laser, stroke: C.crumb, 'stroke-width': 3 }, G);           // muzzle cap
+  // charge-up glow just before each shot
+  for (const fs of [23, 53]) { const u = (f - (fs - 5)) / 5; if (u >= 0 && u < 1) el('circle', { cx: 10, cy: 0, r: 4 + 14*u, fill: C.zap, 'fill-opacity': 0.35 + 0.5*u }, G); }
+  if (firing) { el('circle', { cx: 6, cy: 0, r: 12 + 2*Math.sin(t*90), fill: C.laser }, G); el('circle', { cx: 6, cy: 0, r: 5, fill: C.ink }, G); }
+
+  // grip point on the gun's underside, in world coords
+  const g = (lx, ly) => { const a = ang*Math.PI/180; return [M[0] + Math.cos(a)*lx - Math.sin(a)*ly, M[1] + Math.sin(a)*lx + Math.cos(a)*ly]; };
+  const grip = g(-92, 24);
+
+  // ---- arm: a noodle from the neck to the grip
+  const sh = HT(-34, 18);
+  const mid = [(sh[0]+grip[0])/2 - 6, Math.max(sh[1], grip[1]) + 34];
+  const armD = `M ${sh[0]} ${sh[1]} Q ${mid[0]} ${mid[1]} ${grip[0]} ${grip[1]}`;
+  el('path', { d: armD, stroke: C.crumb, 'stroke-width': 15, fill: 'none', 'stroke-linecap': 'round' }, $('arm'));
+  el('path', { d: armD, stroke: C.slime, 'stroke-width': 9, fill: 'none', 'stroke-linecap': 'round' }, $('arm'));
+  el('circle', { cx: grip[0], cy: grip[1], r: 9, fill: C.slime, stroke: C.crumb, 'stroke-width': 3.5 }, $('arm'));
+
+  // ---- head (drawn upright in local coords, then flipped 180 degrees)
+  const H = el('g', { transform: `translate(${head.x},${hy}) rotate(${180 + rot})` }, $('head'));
+  // antenna (local "up" = world down once flipped), springy
+  const aTarget = clamp(head.vx*0.004, -0.9, 0.9);
+  for (let i = 0; i < 4; i++) { const h = DT/4; const aa = 120*(aTarget - ant.a) - 4*ant.va; ant.va += aa*h; ant.a += ant.va*h; }
+  const ab = [Math.sin(ant.a)*38 + 6, -44 - Math.cos(ant.a)*38];
+  const antD = `M 4 -40 Q ${ab[0]*0.5 + 10} ${(-40 + ab[1])/2} ${ab[0]} ${ab[1]}`;
+  el('path', { d: antD, stroke: C.crumb, 'stroke-width': 8, fill: 'none', 'stroke-linecap': 'round' }, H);
+  el('path', { d: antD, stroke: C.slime, 'stroke-width': 3.5, fill: 'none', 'stroke-linecap': 'round' }, H);
+  el('circle', { cx: ab[0], cy: ab[1], r: 7, fill: C.butter, stroke: C.crumb, 'stroke-width': 3 }, H);
+  el('rect', { x: -17, y: 30, width: 34, height: 80, fill: C.slime, stroke: C.crumb, 'stroke-width': 4 }, H);                 // neck, goes off the top
+  el('path', { d: 'M -50 2 C -52 -34 -22 -47 4 -46 C 34 -45 54 -28 51 4 C 49 32 28 44 0 44 C -28 44 -48 30 -50 2 Z',
+               fill: C.slime, stroke: C.crumb, 'stroke-width': 4.5 }, H);                                                     // lopsided head
+  // derpy mouth: one buck tooth, tongue out the side
+  el('path', { d: 'M -20 18 Q 2 38 26 16 Q 4 26 -20 18 Z', fill: C.crumb, stroke: C.crumb, 'stroke-width': 3, 'stroke-linejoin': 'round' }, H);
+  el('rect', { x: -2, y: 19, width: 9, height: 9, rx: 1.5, fill: C.ink, stroke: C.crumb, 'stroke-width': 2 }, H);
+  el('path', { d: 'M 14 24 Q 22 40 30 34 Q 32 26 24 21 Z', fill: C.laser, stroke: C.crumb, 'stroke-width': 2.5, 'stroke-linejoin': 'round' }, H);
+  // eye whites
+  for (const e of eyes) el('circle', { cx: e.lx, cy: e.ly, r: e.R, fill: C.ink, stroke: C.crumb, 'stroke-width': 3.5 }, H);
+
+  // ---- googly pupils: free-rolling under gravity, shaken by the head
+  const eyeWorld = eyes.map(e => HT(e.lx, e.ly));
+  head.prev.push(eyeWorld); if (head.prev.length > 3) head.prev.shift();
+  let acc = [[0,0],[0,0]];
+  if (head.prev.length === 3) acc = eyeWorld.map((_, i) => [0,1].map(j => (head.prev[2][i][j] - 2*head.prev[1][i][j] + head.prev[0][i][j]) / (DT*DT)));
+  eyes.forEach((e, i) => {
+    const lim = e.R - e.r - 2.5;
+    for (let s = 0; s < 10; s++) {
+      const h = DT/10;
+      const a = [-acc[i][0]*0.6, 1900 - acc[i][1]*0.6];
+      e.v[0] += a[0]*h; e.v[1] += a[1]*h; e.v[0] *= 0.997; e.v[1] *= 0.997;
+      e.q[0] += e.v[0]*h; e.q[1] += e.v[1]*h;
+      const L = Math.hypot(e.q[0], e.q[1]);
+      if (L > lim) { const nx = e.q[0]/L, ny = e.q[1]/L; e.q[0] = nx*lim; e.q[1] = ny*lim;
+        const vn = e.v[0]*nx + e.v[1]*ny; if (vn > 0) { e.v[0] -= 1.5*vn*nx; e.v[1] -= 1.5*vn*ny; } e.v[0] *= 0.96; e.v[1] *= 0.96; }
+    }
+    // the shots rattle the eyeballs
+    if (f === 23 || f === 53 || f === 152) { e.v[0] += (i ? -1 : 1) * 260; e.v[1] -= 380; }
+    const p = [eyeWorld[i][0] + e.q[0], eyeWorld[i][1] + e.q[1]];
+    el('circle', { cx: p[0], cy: p[1], r: e.r, fill: C.crumb }, $('pupils'));
+    el('circle', { cx: p[0] - e.r*0.35, cy: p[1] - e.r*0.35, r: e.r*0.28, fill: C.ink }, $('pupils'));
+  });
+  // one slow, dumb blink while admiring the toast
+  const bl = (t > 2.95 && t < 3.12) ? Math.sin(Math.PI*(t-2.95)/0.17) : 0;
+  if (bl > 0) eyes.forEach((e, i) => { const c = eyeWorld[i];
+    el('rect', { x: c[0] - e.R - 2, y: c[1] - e.R - 2, width: 2*e.R + 4, height: (2*e.R + 4)*bl, fill: C.slime, stroke: C.crumb, 'stroke-width': 3 }, $('pupils')); });
+}
+
+window.renderFrame = f => { if (f !== lastFrame + 1) throw new Error('frames must be rendered in order'); lastFrame = f; draw(f); return true; };
+</script>
+</body></html>

@@ -1,0 +1,11 @@
+{
+  "manifestVersion": 3,
+  "name": "Lasertoast Studios",
+  "namespace": "Lasertoast",
+  "files": [
+    "tokens.css"
+  ],
+  "libraries": [],
+  "components": [],
+  "assetGroups": []
+}

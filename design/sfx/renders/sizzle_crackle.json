@@ -1,0 +1,353 @@
+{
+ "spec": {
+  "name": "sizzle_crackle",
+  "params": {
+   "a_enable": false,
+   "a_level": 0,
+   "b_enable": false,
+   "b_level": 0,
+   "sub_enable": false,
+   "sub_level": 0,
+   "noise_enable": true,
+   "noise_level": 1.0,
+   "env_1_attack": "0 ms",
+   "env_1_decay": "6 ms",
+   "env_1_sustain": 0,
+   "filter_1_on": true,
+   "filter_1_type": "Band 12",
+   "filter_1_freq_hz": "4 kHz"
+  },
+  "notes": [
+   {
+    "pitch": 75,
+    "start": 0.1068,
+    "length": 0.0082,
+    "vel": 103
+   },
+   {
+    "pitch": 93,
+    "start": 0.3067,
+    "length": 0.0051,
+    "vel": 89
+   },
+   {
+    "pitch": 91,
+    "start": 0.3942,
+    "length": 0.006,
+    "vel": 53
+   },
+   {
+    "pitch": 77,
+    "start": 0.4466,
+    "length": 0.0077,
+    "vel": 100
+   },
+   {
+    "pitch": 93,
+    "start": 0.4808,
+    "length": 0.0079,
+    "vel": 85
+   },
+   {
+    "pitch": 61,
+    "start": 0.5761,
+    "length": 0.0035,
+    "vel": 122
+   },
+   {
+    "pitch": 45,
+    "start": 0.5936,
+    "length": 0.0043,
+    "vel": 65
+   },
+   {
+    "pitch": 88,
+    "start": 0.6305,
+    "length": 0.0073,
+    "vel": 84
+   },
+   {
+    "pitch": 67,
+    "start": 0.792,
+    "length": 0.006,
+    "vel": 102
+   },
+   {
+    "pitch": 80,
+    "start": 0.8741,
+    "length": 0.0096,
+    "vel": 107
+   },
+   {
+    "pitch": 70,
+    "start": 0.9649,
+    "length": 0.0109,
+    "vel": 50
+   },
+   {
+    "pitch": 62,
+    "start": 0.9724,
+    "length": 0.0104,
+    "vel": 103
+   },
+   {
+    "pitch": 88,
+    "start": 0.9841,
+    "length": 0.0099,
+    "vel": 48
+   },
+   {
+    "pitch": 68,
+    "start": 1.1058,
+    "length": 0.0095,
+    "vel": 40
+   },
+   {
+    "pitch": 92,
+    "start": 1.205,
+    "length": 0.0047,
+    "vel": 107
+   },
+   {
+    "pitch": 67,
+    "start": 1.2202,
+    "length": 0.0118,
+    "vel": 92
+   },
+   {
+    "pitch": 65,
+    "start": 1.2273,
+    "length": 0.0043,
+    "vel": 111
+   },
+   {
+    "pitch": 45,
+    "start": 1.2891,
+    "length": 0.0058,
+    "vel": 86
+   },
+   {
+    "pitch": 64,
+    "start": 1.3114,
+    "length": 0.0051,
+    "vel": 122
+   },
+   {
+    "pitch": 69,
+    "start": 1.3351,
+    "length": 0.0081,
+    "vel": 82
+   },
+   {
+    "pitch": 64,
+    "start": 1.3531,
+    "length": 0.0062,
+    "vel": 101
+   },
+   {
+    "pitch": 52,
+    "start": 1.4271,
+    "length": 0.0079,
+    "vel": 106
+   },
+   {
+    "pitch": 83,
+    "start": 1.4531,
+    "length": 0.0084,
+    "vel": 65
+   },
+   {
+    "pitch": 48,
+    "start": 1.5009,
+    "length": 0.0073,
+    "vel": 110
+   },
+   {
+    "pitch": 60,
+    "start": 1.5267,
+    "length": 0.0043,
+    "vel": 73
+   },
+   {
+    "pitch": 55,
+    "start": 1.5294,
+    "length": 0.0118,
+    "vel": 55
+   },
+   {
+    "pitch": 45,
+    "start": 1.5317,
+    "length": 0.0073,
+    "vel": 111
+   },
+   {
+    "pitch": 94,
+    "start": 1.5359,
+    "length": 0.01,
+    "vel": 70
+   },
+   {
+    "pitch": 64,
+    "start": 1.5514,
+    "length": 0.0093,
+    "vel": 46
+   },
+   {
+    "pitch": 54,
+    "start": 1.6861,
+    "length": 0.006,
+    "vel": 64
+   },
+   {
+    "pitch": 85,
+    "start": 1.719,
+    "length": 0.0098,
+    "vel": 67
+   },
+   {
+    "pitch": 87,
+    "start": 1.7402,
+    "length": 0.0039,
+    "vel": 121
+   },
+   {
+    "pitch": 95,
+    "start": 1.7677,
+    "length": 0.0077,
+    "vel": 114
+   },
+   {
+    "pitch": 57,
+    "start": 1.7965,
+    "length": 0.0069,
+    "vel": 126
+   },
+   {
+    "pitch": 45,
+    "start": 1.8073,
+    "length": 0.0062,
+    "vel": 100
+   },
+   {
+    "pitch": 65,
+    "start": 1.8173,
+    "length": 0.0069,
+    "vel": 94
+   },
+   {
+    "pitch": 54,
+    "start": 1.8589,
+    "length": 0.0072,
+    "vel": 78
+   },
+   {
+    "pitch": 54,
+    "start": 1.9143,
+    "length": 0.0046,
+    "vel": 122
+   },
+   {
+    "pitch": 66,
+    "start": 1.9556,
+    "length": 0.0055,
+    "vel": 99
+   },
+   {
+    "pitch": 65,
+    "start": 1.9793,
+    "length": 0.0095,
+    "vel": 101
+   }
+  ],
+  "duration": 2.0,
+  "tail": 0.5,
+  "noise_sample": "Analog/BrightWhite.wav",
+  "route": {
+   "noise": "filter"
+  }
+ },
+ "state_edits": {
+  "noise_sample": "Analog/BrightWhite.wav",
+  "route.noise": "kRoutingDestFilter"
+ },
+ "resolved_params": {
+  "a_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "a_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "b_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "b_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "sub_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "sub_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "noise_enable": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "noise_level": {
+   "requested": 1.0,
+   "text": "100% [-0.1 dB]",
+   "raw": 0.995
+  },
+  "env_1_attack": {
+   "requested": "0 ms",
+   "text": "0.0 ms",
+   "raw": 0.0
+  },
+  "env_1_decay": {
+   "requested": "6 ms",
+   "text": "6.0 ms",
+   "raw": 0.18
+  },
+  "env_1_sustain": {
+   "requested": 0,
+   "text": "-∞ dB",
+   "raw": 0.0
+  },
+  "filter_1_on": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "filter_1_type": {
+   "requested": "Band 12",
+   "text": "Band 12",
+   "raw": 0.11215
+  },
+  "filter_1_freq_hz": {
+   "requested": "4 kHz",
+   "text": "4009.0",
+   "raw": 0.784006
+  }
+ },
+ "duration": 2.4888000000000003,
+ "peak_dbfs": -17.76,
+ "rms_dbfs": -42.44,
+ "lufs_integrated": -35.27,
+ "silent": false,
+ "clipped": false,
+ "problems": {},
+ "render_seconds": 23.26
+}

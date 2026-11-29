@@ -1,0 +1,54 @@
+<!-- @dsCard height=320 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@700&display=swap">
+<style>
+  html, body { margin: 0; background: var(--crumb); }
+  .cover { position: relative; width: 960px; height: 320px; overflow: hidden; background: var(--crumb); }
+  .cover svg { position: absolute; inset: 0; }
+  .butter { fill: var(--butter); }
+  .laser { fill: var(--laser); }
+  .slime { fill: var(--slime); }
+  .toast { fill: var(--toast); }
+  .burn { fill: var(--crumb); }
+  .tile { rx: var(--radius-lg); ry: var(--radius-lg); }
+  .pill { rx: 24px; ry: 24px; }
+  .mark { rx: var(--radius-sm); ry: var(--radius-sm); }
+  .text { position: absolute; left: 40px; bottom: 40px; max-width: 440px; }
+  .name { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 72px; line-height: 0.95; color: var(--ink); letter-spacing: 0.01em; }
+  .tag { margin: 16px 0 0; font-family: var(--font-sans); font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+</style>
+<div class="cover">
+  <svg width="960" height="320" viewBox="0 0 960 320" aria-hidden="true">
+    <!--
+      blocks: butter toast slice 232x(radius-lg crown + 240) · laser slab 136x184 · slime pill 136x48 · toast disc r32; ground crumb
+      arrangement: one tall butter slab with satellites; laser bleeds off the top-right, toast slice bleeds off the bottom
+      pattern: literal motif (toast) -> a slice silhouette from radius-lg + two crown discs, burned with diagonal grill marks cut out in crumb,
+               because the brand is literally "laser toast": the shape is the bread, the stripes are the laser burns
+      scales: stripe width space-2 (8), pitch space-10 (40), gutters space-4 (16); radii radius-lg, radius-sm, pill = half short side
+    -->
+    <defs>
+      <clipPath id="slice">
+        <rect x="560" y="112" width="232" height="260" rx="20"/>
+        <circle cx="628" cy="112" r="68"/>
+        <circle cx="724" cy="112" r="68"/>
+      </clipPath>
+    </defs>
+    <circle class="toast" cx="512" cy="72" r="32"/>
+    <g clip-path="url(#slice)">
+      <rect class="butter" x="540" y="30" width="280" height="320"/>
+      <g transform="rotate(-35 676 200)">
+        <rect class="burn mark" x="456" y="96"  width="440" height="8"/>
+        <rect class="burn mark" x="456" y="136" width="440" height="8"/>
+        <rect class="burn mark" x="456" y="176" width="440" height="8"/>
+        <rect class="burn mark" x="456" y="216" width="440" height="8"/>
+        <rect class="burn mark" x="456" y="256" width="440" height="8"/>
+        <rect class="burn mark" x="456" y="296" width="440" height="8"/>
+      </g>
+    </g>
+    <rect class="laser tile" x="808" y="-24" width="176" height="200"/>
+    <rect class="slime pill" x="808" y="192" width="136" height="48"/>
+  </svg>
+  <div class="text">
+    <h1 class="name">Lasertoast<br>Studios</h1>
+    <p class="tag">Apps and games from a party you weren't invited to. Yet.</p>
+  </div>
+</div>

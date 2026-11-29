@@ -1,0 +1,130 @@
+{
+ "spec": {
+  "name": "ching",
+  "params": {
+   "b_enable": true,
+   "b_level": 0.4,
+   "sub_enable": false,
+   "sub_level": 0,
+   "noise_enable": false,
+   "noise_level": 0,
+   "a_wt_pos": 2,
+   "b_wt_pos": 2,
+   "b_octave_oct": 1,
+   "b_semi_semitones": 7,
+   "env_1_attack": "0 ms",
+   "env_1_decay": "800 ms",
+   "env_1_sustain": 0,
+   "env_1_release": "300 ms",
+   "filter_1_on": true,
+   "filter_1_type": "High 12",
+   "filter_1_freq_hz": "600 Hz"
+  },
+  "notes": [
+   {
+    "pitch": "A6",
+    "start": 0.0,
+    "length": 1.2,
+    "vel": 110
+   }
+  ],
+  "duration": 2.0,
+  "tail": 0.5
+ },
+ "state_edits": null,
+ "resolved_params": {
+  "b_enable": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "b_level": {
+   "requested": 0.4,
+   "text": "40% [-16.1 dB]",
+   "raw": 0.395
+  },
+  "sub_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "sub_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "noise_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "noise_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "a_wt_pos": {
+   "requested": 2,
+   "text": "2.0",
+   "raw": 0.125
+  },
+  "b_wt_pos": {
+   "requested": 2,
+   "text": "2.0",
+   "raw": 0.125
+  },
+  "b_octave_oct": {
+   "requested": 1,
+   "text": "1.0",
+   "raw": 0.625
+  },
+  "b_semi_semitones": {
+   "requested": 7,
+   "text": "7.0",
+   "raw": 0.791667
+  },
+  "env_1_attack": {
+   "requested": "0 ms",
+   "text": "0.0 ms",
+   "raw": 0.0
+  },
+  "env_1_decay": {
+   "requested": "800 ms",
+   "text": "799 ms",
+   "raw": 0.478057
+  },
+  "env_1_sustain": {
+   "requested": 0,
+   "text": "-∞ dB",
+   "raw": 0.0
+  },
+  "env_1_release": {
+   "requested": "300 ms",
+   "text": "300 ms",
+   "raw": 0.393002
+  },
+  "filter_1_on": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "filter_1_type": {
+   "requested": "High 12",
+   "text": "High 12",
+   "raw": 0.084112
+  },
+  "filter_1_freq_hz": {
+   "requested": "600 Hz",
+   "text": "602.0",
+   "raw": 0.544062
+  }
+ },
+ "duration": 2.0,
+ "peak_dbfs": -13.16,
+ "rms_dbfs": -31.41,
+ "lufs_integrated": -23.4,
+ "silent": false,
+ "clipped": false,
+ "problems": {},
+ "render_seconds": 23.52
+}

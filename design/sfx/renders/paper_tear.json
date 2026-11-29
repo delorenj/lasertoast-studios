@@ -1,0 +1,239 @@
+{
+ "spec": {
+  "name": "paper_tear",
+  "params": {
+   "a_enable": false,
+   "a_level": 0,
+   "b_enable": false,
+   "b_level": 0,
+   "sub_enable": false,
+   "sub_level": 0,
+   "noise_enable": true,
+   "noise_level": 1.0,
+   "noise_pitch_track": true,
+   "env_1_attack": "0 ms",
+   "env_1_decay": "15 ms",
+   "env_1_sustain": 0,
+   "env_1_release": "10 ms",
+   "filter_1_on": true,
+   "filter_1_type": "Band 12",
+   "filter_1_freq_hz": "3.5 kHz",
+   "filter_1_res": 25
+  },
+  "notes": [
+   {
+    "pitch": 48,
+    "start": 0.0,
+    "length": 0.0196,
+    "vel": 116
+   },
+   {
+    "pitch": 50,
+    "start": 0.0258,
+    "length": 0.0091,
+    "vel": 64
+   },
+   {
+    "pitch": 52,
+    "start": 0.0466,
+    "length": 0.009,
+    "vel": 105
+   },
+   {
+    "pitch": 54,
+    "start": 0.0629,
+    "length": 0.0084,
+    "vel": 62
+   },
+   {
+    "pitch": 56,
+    "start": 0.0798,
+    "length": 0.0155,
+    "vel": 119
+   },
+   {
+    "pitch": 59,
+    "start": 0.1017,
+    "length": 0.0102,
+    "vel": 74
+   },
+   {
+    "pitch": 61,
+    "start": 0.1254,
+    "length": 0.014,
+    "vel": 91
+   },
+   {
+    "pitch": 63,
+    "start": 0.1451,
+    "length": 0.0145,
+    "vel": 119
+   },
+   {
+    "pitch": 65,
+    "start": 0.1653,
+    "length": 0.0161,
+    "vel": 125
+   },
+   {
+    "pitch": 67,
+    "start": 0.1921,
+    "length": 0.0112,
+    "vel": 68
+   },
+   {
+    "pitch": 69,
+    "start": 0.2148,
+    "length": 0.0138,
+    "vel": 105
+   },
+   {
+    "pitch": 71,
+    "start": 0.2363,
+    "length": 0.0159,
+    "vel": 85
+   },
+   {
+    "pitch": 73,
+    "start": 0.2617,
+    "length": 0.0144,
+    "vel": 62
+   },
+   {
+    "pitch": 76,
+    "start": 0.2904,
+    "length": 0.0088,
+    "vel": 102
+   },
+   {
+    "pitch": 78,
+    "start": 0.3057,
+    "length": 0.0137,
+    "vel": 108
+   },
+   {
+    "pitch": 80,
+    "start": 0.3261,
+    "length": 0.0089,
+    "vel": 123
+   },
+   {
+    "pitch": 82,
+    "start": 0.3416,
+    "length": 0.0147,
+    "vel": 78
+   },
+   {
+    "pitch": 84,
+    "start": 0.3616,
+    "length": 0.0122,
+    "vel": 74
+   }
+  ],
+  "duration": 2.0,
+  "tail": 0.5,
+  "noise_sample": "Analog/BrightWhite.wav",
+  "route": {
+   "noise": "filter"
+  }
+ },
+ "state_edits": {
+  "noise_sample": "Analog/BrightWhite.wav",
+  "route.noise": "kRoutingDestFilter"
+ },
+ "resolved_params": {
+  "a_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "a_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "b_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "b_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "sub_enable": {
+   "requested": false,
+   "text": "False",
+   "raw": 0.0
+  },
+  "sub_level": {
+   "requested": 0,
+   "text": "0% [-∞ dB]",
+   "raw": 0.0
+  },
+  "noise_enable": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "noise_level": {
+   "requested": 1.0,
+   "text": "100% [-0.1 dB]",
+   "raw": 0.995
+  },
+  "noise_pitch_track": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "env_1_attack": {
+   "requested": "0 ms",
+   "text": "0.0 ms",
+   "raw": 0.0
+  },
+  "env_1_decay": {
+   "requested": "15 ms",
+   "text": "15 ms",
+   "raw": 0.215868
+  },
+  "env_1_sustain": {
+   "requested": 0,
+   "text": "-∞ dB",
+   "raw": 0.0
+  },
+  "env_1_release": {
+   "requested": "10 ms",
+   "text": "10 ms",
+   "raw": 0.199054
+  },
+  "filter_1_on": {
+   "requested": true,
+   "text": "True",
+   "raw": 1.0
+  },
+  "filter_1_type": {
+   "requested": "Band 12",
+   "text": "Band 12",
+   "raw": 0.11215
+  },
+  "filter_1_freq_hz": {
+   "requested": "3.5 kHz",
+   "text": "3505.0",
+   "raw": 0.767001
+  },
+  "filter_1_res": {
+   "requested": 25,
+   "text": "25.0",
+   "raw": 0.25
+  }
+ },
+ "duration": 2.0,
+ "peak_dbfs": -14.72,
+ "rms_dbfs": -41.27,
+ "lufs_integrated": -31.41,
+ "silent": false,
+ "clipped": false,
+ "problems": {},
+ "render_seconds": 24.61
+}
