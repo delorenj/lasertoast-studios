@@ -10,10 +10,16 @@
     "board_id": "469b341c-6faa-45b2-9f69-887c16fa1d05",
     "identifier_source": "provider",
     "state": "linked",
-    "identifier_fetched_at": "2026-11-28T17:57:07.685Z",
-    "board_confirmed_at": "2026-11-28T17:57:07.685Z"
+    "identifier_fetched_at": "2026-11-29T00:16:50.144Z",
+    "board_confirmed_at": "2026-11-29T00:16:50.144Z"
   },
-  "agents": {},
+  "agents": {
+    "lasertoast-studios-pm": {
+      "role": "pm",
+      "role_dir": "agents/hermes/pm",
+      "provisioning_state": "provisioned"
+    }
+  },
   "status": "active",
   "source_artifacts": [],
   "template": {
