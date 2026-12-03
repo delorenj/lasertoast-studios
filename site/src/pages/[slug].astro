@@ -1,0 +1,70 @@
+---
+import { getCollection } from 'astro:content';
+import type { CollectionEntry } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Channel from '../components/Channel.astro';
+import Teaser from '../components/Teaser.astro';
+import Footer from '../components/Footer.astro';
+
+export async function getStaticPaths() {
+  const titles = (await getCollection('titles')).sort((a, b) => a.data.channel - b.data.channel);
+  return titles.map((entry, i) => ({
+    params: { slug: entry.id },
+    props: {
+      entry,
+      titles,
+      prev: titles[(i - 1 + titles.length) % titles.length],
+      next: titles[(i + 1) % titles.length],
+    },
+  }));
+}
+
+interface Props {
+  entry: CollectionEntry<'titles'>;
+  titles: CollectionEntry<'titles'>[];
+  prev: CollectionEntry<'titles'>;
+  next: CollectionEntry<'titles'>;
+}
+const { entry, titles, prev, next } = Astro.props;
+const t = entry.data;
+const teaser = t.status === 'teaser';
+const description = `${t.tagline} ${t.logline}`;
+---
+
+<Base title={`${t.name} · Lasertoast Studios`} description={description}>
+  <nav class="remote wrap" aria-label="Channel remote">
+    <a class="hud remote-home" href="/#guide">&larr; Lasertoast guide</a>
+    <span class="remote-keys">
+      <a class="btn btn--ghost" href={`/${prev.id}/`} aria-label={`Previous channel: ${prev.data.name}`}>CH &minus;</a>
+      <a class="btn btn--ghost" href={`/${next.id}/`} aria-label={`Next channel: ${next.data.name}`}>CH +</a>
+    </span>
+  </nav>
+  <main>
+    {teaser ? <Teaser entry={entry} mode="page" /> : <Channel entry={entry} mode="page" />}
+  </main>
+  <Footer titles={titles} />
+</Base>
+
+<style>
+  .remote {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-4);
+    padding-block: var(--space-4);
+  }
+  .remote-home {
+    color: var(--ink);
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .remote-keys {
+    display: flex;
+    gap: var(--space-2);
+  }
+  .remote-keys .btn {
+    min-height: 44px;
+    padding: 8px 16px;
+  }
+</style>

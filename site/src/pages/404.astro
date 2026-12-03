@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="No signal · Lasertoast Studios">
+  <main class="nosignal wrap">
+    <p class="hud">CH ?? · No signal</p>
+    <h1 class="shout">Uh oh.<br />Sh*t&rsquo;s cooked.</h1>
+    <p>This channel doesn&rsquo;t exist. Or it got lasered.</p>
+    <a class="btn" href="/">Back to the broadcast</a>
+  </main>
+</Base>
+
+<style>
+  .nosignal {
+    min-height: 100svh;
+    display: grid;
+    align-content: center;
+    justify-items: start;
+    gap: var(--space-6);
+  }
+  .nosignal .hud {
+    color: var(--laser);
+    margin: 0;
+  }
+  .nosignal h1 {
+    font-size: clamp(72px, 14vw, 200px);
+    color: var(--butter);
+  }
+  .nosignal p:not(.hud) {
+    margin: 0;
+    font-size: 20px;
+  }
+</style>

@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Static site on Workers static assets. No Worker code: Astro builds to dist/.
+  "name": "lasertoast-io",
+  "compatibility_date": "2026-11-01",
+  "account_id": "f68a196c5c84014bb85f8ab97b386994",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  },
+  "routes": [
+    { "pattern": "lasertoast.io", "custom_domain": true },
+    { "pattern": "www.lasertoast.io", "custom_domain": true }
+  ],
+  "workers_dev": true
+}

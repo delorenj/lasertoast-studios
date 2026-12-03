@@ -1,0 +1,417 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { render } from 'astro:content';
+
+interface Props {
+  entry: CollectionEntry<'titles'>;
+  mode?: 'band' | 'page';
+}
+const { entry, mode = 'band' } = Astro.props;
+const t = entry.data;
+const { Content } = await render(entry);
+const ch = `CH ${String(t.channel).padStart(2, '0')}`;
+const HeadingTag = mode === 'page' ? 'h1' : 'h2';
+---
+
+<section
+  class="jam"
+  id={entry.id}
+  data-channel
+  data-ch={ch}
+  data-name="Signal pending"
+  aria-labelledby={`${entry.id}-name`}
+>
+  <div class="jam-tape" aria-hidden="true">
+    <div class="crawl-track">
+      {Array.from({ length: 8 }, () => <span>We interrupt this broadcast</span>)}
+    </div>
+  </div>
+
+  <div class="wrap jam-grid">
+    <p class="hud jam-hud"><span>{ch}</span><span>{t.timeslot}</span><span>{t.statusLabel}</span></p>
+
+    <HeadingTag class="shout jam-name" id={`${entry.id}-name`} data-text={t.name}>{t.name}</HeadingTag>
+    <p class="yell jam-tag">{t.tagline}</p>
+
+    <div class="jam-board" data-board>
+      <div class="dossier">
+        <p class="hud dossier-head">Classified · Codename BOMBOUT</p>
+        <div class="dossier-body"><Content /></div>
+        <ul class="dossier-facts">
+          {t.facts.map((f) => <li>{f}</li>)}
+        </ul>
+        <p class="hud dossier-foot">Status: {t.statusLabel}</p>
+      </div>
+      <div class="crates" data-crates aria-hidden="true"></div>
+    </div>
+
+    <div class="jam-hud-row">
+      <p class="hud jam-howto" data-howto>Click a crate to drop thermite. Three-second fuse. Range two.</p>
+      <p class="hud jam-score" aria-live="polite" data-score></p>
+      <button type="button" class="btn" data-nuke>Skip the fuse. Blow it all.</button>
+    </div>
+  </div>
+</section>
+
+<style>
+  .jam {
+    position: relative;
+    background: var(--crumb);
+    color: var(--ink);
+    padding-bottom: clamp(56px, 8vw, 120px);
+    border-top: 4px solid var(--butter);
+    overflow: hidden;
+  }
+  .jam-tape {
+    display: flex;
+    gap: 0;
+    overflow: hidden;
+    background: var(--butter);
+    color: var(--crumb);
+    transform: rotate(-1.2deg) scale(1.04);
+    margin-block: var(--space-6) clamp(40px, 6vw, 80px);
+    border-block: 3px solid var(--crumb);
+  }
+  .jam-tape span {
+    flex: 0 0 auto;
+    padding: 12px 24px;
+    font-family: var(--font-display);
+    font-size: clamp(22px, 3vw, 36px);
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .jam-tape :global(.crawl-track) {
+    animation-duration: 22s;
+  }
+  .jam-tape span:nth-child(even) {
+    background: var(--crumb);
+    color: var(--butter);
+  }
+  .jam-grid {
+    display: grid;
+    gap: var(--space-6);
+  }
+  .jam-hud {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin: 0;
+  }
+  .jam-hud span {
+    padding: 4px 10px;
+    border: 2px solid var(--butter);
+    color: var(--butter);
+    border-radius: var(--radius-sm);
+  }
+  .jam-name {
+    position: relative;
+    font-size: clamp(76px, 19vw, 300px);
+    color: var(--butter);
+    text-shadow: 0.035em 0.035em 0 var(--laser);
+  }
+  .jam-tag {
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+
+  .jam-board {
+    position: relative;
+    margin-top: var(--space-6);
+    border: 4px solid var(--butter);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: 10px 10px 0 var(--laser);
+    min-height: 360px;
+  }
+  .dossier {
+    display: grid;
+    gap: var(--space-6);
+    padding: clamp(24px, 4vw, 56px);
+    background: var(--crust);
+  }
+  .dossier-head,
+  .dossier-foot {
+    margin: 0;
+    color: var(--butter);
+  }
+  .dossier-body :global(p) {
+    margin: 0;
+    font: var(--text-heading);
+    font-size: clamp(20px, 2vw, 26px);
+    line-height: 1.35;
+    max-width: 40ch;
+  }
+  .dossier-facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: var(--space-4) var(--space-6);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .dossier-facts li {
+    padding-top: var(--space-2);
+    border-top: 2px solid var(--toast);
+  }
+
+  .crates {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    grid-template-columns: repeat(var(--cols, 12), 1fr);
+    grid-auto-rows: 1fr;
+  }
+  .crates :global(.crate) {
+    position: relative;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    background: var(--toast);
+    box-shadow: inset 0 0 0 3px var(--crumb);
+    cursor: pointer;
+  }
+  .crates :global(.crate::before),
+  .crates :global(.crate::after) {
+    content: '';
+    position: absolute;
+    left: 18%;
+    right: 18%;
+    top: 50%;
+    height: 4px;
+    margin-top: -2px;
+    background: #b07a3c;
+    transform: rotate(45deg);
+  }
+  .crates :global(.crate::after) {
+    transform: rotate(-45deg);
+  }
+  .crates :global(.crate:hover) {
+    background: var(--butter);
+  }
+  .crates :global(.crate.is-armed) {
+    background: var(--crumb);
+  }
+  .crates :global(.crate.is-armed::before) {
+    left: 22%;
+    right: 22%;
+    top: 22%;
+    bottom: 22%;
+    height: auto;
+    margin: 0;
+    border-radius: 50%;
+    background: var(--laser);
+    transform: none;
+    animation: fuse 0.3s steps(2) infinite;
+  }
+  .crates :global(.crate.is-armed::after) {
+    content: attr(data-fuse);
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: auto;
+    background: none;
+    transform: translateY(-50%);
+    font: 700 14px/1 var(--font-mono);
+    color: var(--crumb);
+    text-align: center;
+  }
+  .crates :global(.crate.is-blast) {
+    background: var(--butter);
+    box-shadow: none;
+  }
+  .crates :global(.crate.is-blast::before),
+  .crates :global(.crate.is-blast::after) {
+    display: none;
+  }
+  .crates :global(.crate.is-gone) {
+    visibility: hidden;
+    pointer-events: none;
+  }
+  .crates :global(.loot) {
+    position: absolute;
+    z-index: 3;
+    padding: 2px 6px;
+    background: var(--slime);
+    color: var(--crumb);
+    font: 700 12px/1.4 var(--font-mono);
+    text-transform: uppercase;
+    white-space: nowrap;
+    pointer-events: none;
+    animation: loot 900ms steps(6) forwards;
+  }
+  @keyframes loot {
+    to {
+      transform: translateY(-40px);
+      opacity: 0;
+    }
+  }
+  @keyframes fuse {
+    50% {
+      background: var(--butter);
+    }
+  }
+
+  .jam-hud-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-4) var(--space-6);
+    align-items: center;
+    justify-content: space-between;
+  }
+  .jam-howto,
+  .jam-score {
+    margin: 0;
+    color: var(--ink-muted);
+  }
+  .jam-score {
+    color: var(--slime);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .crates :global(.crate.is-armed::before),
+    .crates :global(.loot) {
+      animation: none;
+    }
+  }
+</style>
+
+<script>
+  // Thermite's own rules, at toy scale: three-second fuse, range two, chain
+  // reactions. The crates cover the dossier; the dossier is in the DOM for
+  // everyone, the crates are decoration (aria-hidden).
+  const FUSE = 3;
+  const RANGE = 2;
+  const LOOT = ['+250 CR', 'Rare', 'Blast vest', '+320 CR', 'Piercing bomb'];
+
+  document.querySelectorAll<HTMLElement>('[data-board]').forEach((board) => {
+    const section = board.closest('section')!;
+    const layer = board.querySelector<HTMLElement>('[data-crates]')!;
+    const score = section.querySelector<HTMLElement>('[data-score]')!;
+    const howto = section.querySelector<HTMLElement>('[data-howto]')!;
+    const nuke = section.querySelector<HTMLButtonElement>('[data-nuke]')!;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    let cols = 0;
+    let rows = 0;
+    let crates: HTMLButtonElement[] = [];
+    let total = 0;
+    let cleared = 0;
+    let lootLeft = new Set<number>();
+
+    const build = () => {
+      const size = board.clientWidth < 600 ? 52 : 68;
+      cols = Math.max(6, Math.round(board.clientWidth / size));
+      rows = Math.max(4, Math.ceil(board.clientHeight / (board.clientWidth / cols)));
+      layer.style.setProperty('--cols', String(cols));
+      layer.innerHTML = '';
+      crates = [];
+      for (let i = 0; i < cols * rows; i++) {
+        const c = document.createElement('button');
+        c.type = 'button';
+        c.className = 'crate';
+        c.tabIndex = -1;
+        c.dataset.i = String(i);
+        layer.appendChild(c);
+        crates.push(c);
+      }
+      total = crates.length;
+      cleared = 0;
+      // deterministic loot spots: a few crates hold something
+      lootLeft = new Set([7, 19, 33, 46, 58].map((n) => (n * 7) % total));
+      update();
+    };
+
+    const update = () => {
+      const pct = total ? Math.round((cleared / total) * 100) : 0;
+      score.textContent = `Crates cleared ${pct}%`;
+      if (pct >= 70 && !section.dataset.extracted) {
+        section.dataset.extracted = '1';
+        howto.textContent = 'Extracted. See you at 11:59.';
+      }
+    };
+
+    const popLoot = (c: HTMLButtonElement, i: number) => {
+      if (!lootLeft.has(i)) return;
+      lootLeft.delete(i);
+      const tag = document.createElement('span');
+      tag.className = 'loot';
+      tag.textContent = LOOT[lootLeft.size % LOOT.length];
+      tag.style.left = `${c.offsetLeft}px`;
+      tag.style.top = `${c.offsetTop}px`;
+      layer.appendChild(tag);
+      setTimeout(() => tag.remove(), 950);
+    };
+
+    const destroy = (i: number) => {
+      const c = crates[i];
+      if (!c || c.classList.contains('is-gone')) return;
+      if (c.classList.contains('is-armed')) {
+        detonate(i);
+        return;
+      }
+      c.classList.add('is-blast');
+      popLoot(c, i);
+      setTimeout(
+        () => {
+          c.classList.add('is-gone');
+          c.classList.remove('is-blast');
+        },
+        reduce ? 0 : 140,
+      );
+      cleared++;
+    };
+
+    const detonate = (i: number) => {
+      const c = crates[i];
+      if (!c || c.dataset.boom) return;
+      c.dataset.boom = '1';
+      clearInterval(Number(c.dataset.timer));
+      c.classList.remove('is-armed');
+      const x = i % cols;
+      const y = Math.floor(i / cols);
+      destroy(i);
+      for (let r = 1; r <= RANGE; r++) {
+        if (x + r < cols) destroy(i + r);
+        if (x - r >= 0) destroy(i - r);
+        if (y + r < rows) destroy(i + r * cols);
+        if (y - r >= 0) destroy(i - r * cols);
+      }
+      update();
+    };
+
+    const arm = (c: HTMLButtonElement) => {
+      if (c.classList.contains('is-armed') || c.classList.contains('is-gone')) return;
+      let left = FUSE;
+      c.classList.add('is-armed');
+      c.dataset.fuse = String(left);
+      const timer = window.setInterval(() => {
+        left--;
+        c.dataset.fuse = String(left);
+        if (left <= 0) detonate(Number(c.dataset.i));
+      }, 1000);
+      c.dataset.timer = String(timer);
+    };
+
+    layer.addEventListener('click', (e) => {
+      const c = (e.target as Element).closest<HTMLButtonElement>('.crate');
+      if (c) arm(c);
+    });
+
+    nuke.addEventListener('click', () => {
+      crates.forEach((c, i) => {
+        setTimeout(() => !c.classList.contains('is-gone') && (destroy(i), update()), reduce ? 0 : (i % cols) * 25 + Math.floor(i / cols) * 40);
+      });
+      nuke.disabled = true;
+      nuke.textContent = 'Nothing left to blow up';
+    });
+
+    build();
+    let w = board.clientWidth;
+    new ResizeObserver(() => {
+      if (Math.abs(board.clientWidth - w) > 40 && cleared === 0) {
+        w = board.clientWidth;
+        build();
+      }
+    }).observe(board);
+  });
+</script>

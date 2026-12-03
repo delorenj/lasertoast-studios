@@ -1,0 +1,291 @@
+/*
+ * Lasertoast Studios — lasertoast.io
+ *
+ * THESIS: Lasertoast is a late-night TV channel, not a portfolio grid. The
+ * page is a broadcast: a station ident you can play with, a TV guide, one
+ * channel per title, and a jammed channel for the thing we're not ready to
+ * show. Refuses the hero + three-card grid every studio site ships.
+ * OWN-WORLD: tokens.css (Claude Design "Party" theme). Crumb ground, flat
+ * full-strength fields that own whole bands, Anton at billboard scale, mono
+ * HUD readouts, hard offset sticker shadows, no gradients, no blur, no glow.
+ * MOTION: TV-native only. Hard cuts, the channel OSD, a marquee crawl, a
+ * laser. Everything sits still under prefers-reduced-motion.
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--crumb);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--crumb);
+  color: var(--ink);
+  font: var(--text-body);
+  overflow-x: hidden;
+}
+
+img,
+video,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--zap);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--laser);
+  color: var(--crumb);
+}
+
+.skip {
+  position: absolute;
+  left: var(--space-4);
+  top: -100px;
+  z-index: 100;
+  padding: var(--space-2) var(--space-4);
+  background: var(--butter);
+  color: var(--crumb);
+  font: var(--text-label);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: var(--radius-pill);
+}
+.skip:focus {
+  top: var(--space-4);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- type ---------- */
+
+.label,
+.hud {
+  font: var(--text-label);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.yell {
+  font: var(--text-yell);
+  font-size: clamp(32px, 5vw, 56px);
+  margin: 0;
+}
+
+.shout {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 0.88;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+}
+
+.wrap {
+  width: min(1280px, 100% - 2 * var(--space-6));
+  margin-inline: auto;
+}
+
+@media (max-width: 560px) {
+  .wrap {
+    width: calc(100% - 2 * var(--space-4));
+  }
+}
+
+/* ---------- buttons: big, squishy, pressable, stuck on ---------- */
+
+.btn {
+  --btn-bg: var(--butter);
+  --btn-fg: var(--crumb);
+  --btn-shadow: var(--laser);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 48px;
+  padding: 12px 24px;
+  border: 3px solid var(--crumb);
+  border-radius: var(--radius-pill);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font: var(--text-label);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 5px 5px 0 var(--btn-shadow);
+  transition: transform 80ms steps(2), box-shadow 80ms steps(2);
+}
+.btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 var(--btn-shadow);
+}
+.btn:active {
+  transform: translate(5px, 5px);
+  box-shadow: 0 0 0 var(--btn-shadow);
+}
+.btn--ghost {
+  --btn-bg: transparent;
+  --btn-fg: var(--ink);
+  border-color: var(--ink);
+  box-shadow: none;
+}
+.btn--ghost:hover {
+  box-shadow: 5px 5px 0 var(--laser);
+}
+/* on a colored channel field */
+.btn--crumb {
+  --btn-bg: var(--crumb);
+  --btn-fg: var(--ink);
+  --btn-shadow: var(--ink);
+}
+.btn--outline {
+  --btn-bg: transparent;
+  --btn-fg: var(--crumb);
+  box-shadow: none;
+}
+.btn--outline:hover {
+  box-shadow: 5px 5px 0 var(--crumb);
+}
+.btn .arrow {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 1;
+}
+
+/* ---------- chips ---------- */
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border: 2px solid currentColor;
+  border-radius: var(--radius-sm);
+  font: var(--text-label);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* ---------- channel OSD: the old-TV channel readout ---------- */
+
+.osd {
+  position: fixed;
+  top: var(--space-4);
+  right: var(--space-4);
+  z-index: 50;
+  display: grid;
+  justify-items: end;
+  gap: 2px;
+  pointer-events: none;
+  opacity: 0;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--slime);
+}
+.osd.is-on {
+  opacity: 1;
+}
+.osd-ch {
+  font-size: clamp(28px, 4vw, 44px);
+  line-height: 1;
+  padding: 4px 10px;
+  background: var(--crumb);
+}
+.osd-name {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  padding: 3px 8px;
+  background: var(--crumb);
+}
+
+/* ---------- crawl (marquee) ---------- */
+
+.crawl {
+  overflow: hidden;
+  background: var(--butter);
+  color: var(--crumb);
+  border-block: 3px solid var(--crumb);
+}
+.crawl-track {
+  display: flex;
+  width: max-content;
+  animation: crawl 48s linear infinite;
+}
+.crawl-track > ul {
+  display: flex;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.crawl li {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px 18px;
+  white-space: nowrap;
+  font: var(--text-label);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.crawl li::after {
+  content: '';
+  width: 10px;
+  height: 10px;
+  background: var(--laser);
+  margin-left: 18px;
+}
+@keyframes crawl {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crawl-track {
+    animation: none;
+  }
+}
+
+/* ---------- media stickers ---------- */
+
+.sticker {
+  border: 4px solid var(--crumb);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--crumb);
+  box-shadow: 10px 10px 0 var(--crumb);
+}

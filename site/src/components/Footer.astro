@@ -1,0 +1,79 @@
+---
+import type { CollectionEntry } from 'astro:content';
+interface Props {
+  titles: CollectionEntry<'titles'>[];
+}
+const { titles } = Astro.props;
+const year = new Date().getFullYear();
+---
+
+<footer class="signoff">
+  <div class="wrap signoff-grid">
+    <p class="hud signoff-kicker">End of broadcast</p>
+    <p class="shout signoff-line">More channels <span>coming.</span></p>
+    <p class="signoff-sub">We&rsquo;re not telling you when. Leave the TV on.</p>
+    <nav class="signoff-nav" aria-label="Channels">
+      <ul>
+        {
+          titles.map((t) => (
+            <li>
+              <a href={`/${t.id}/`}>
+                <span class="hud">CH {String(t.data.channel).padStart(2, '0')}</span> {t.data.name}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+    <p class="hud signoff-legal">&copy; {year} Lasertoast Studios · lasertoast.io</p>
+  </div>
+</footer>
+
+<style>
+  .signoff {
+    background: var(--butter);
+    color: var(--crumb);
+    border-top: 4px solid var(--crumb);
+    padding-block: clamp(64px, 10vw, 140px) var(--space-10);
+  }
+  .signoff-grid {
+    display: grid;
+    gap: var(--space-6);
+  }
+  .signoff-kicker,
+  .signoff-legal {
+    margin: 0;
+  }
+  .signoff-line {
+    font-size: clamp(64px, 13vw, 210px);
+  }
+  .signoff-line span {
+    color: var(--laser);
+    -webkit-text-stroke: 0.02em var(--crumb);
+    paint-order: stroke fill;
+  }
+  .signoff-sub {
+    margin: 0;
+    font: var(--text-heading);
+    font-size: clamp(20px, 2vw, 26px);
+  }
+  .signoff-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-6);
+    margin: var(--space-6) 0;
+    padding: 0;
+    list-style: none;
+  }
+  .signoff-nav a {
+    display: inline-flex;
+    gap: var(--space-2);
+    align-items: baseline;
+    min-height: 44px;
+    align-items: center;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+  }
+</style>

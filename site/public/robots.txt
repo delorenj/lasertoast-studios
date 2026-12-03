@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lasertoast.io/sitemap.xml

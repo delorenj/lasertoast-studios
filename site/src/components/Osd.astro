@@ -1,0 +1,28 @@
+<script>
+  // Old-TV channel readout: flashes "CH 02 / Tower of Lost Things" in the
+  // corner whenever a channel band takes over the screen.
+  const osd = document.getElementById('osd');
+  const chEl = osd?.querySelector<HTMLElement>('.osd-ch');
+  const nameEl = osd?.querySelector<HTMLElement>('.osd-name');
+  let hideTimer = 0;
+  let current = '';
+  if (osd && chEl && nameEl) {
+    const io = new IntersectionObserver(
+      (entries) => {
+        for (const en of entries) {
+          if (!en.isIntersecting) continue;
+          const el = en.target as HTMLElement;
+          if (el.dataset.ch === current) continue;
+          current = el.dataset.ch ?? '';
+          chEl.textContent = current;
+          nameEl.textContent = el.dataset.name ?? '';
+          osd.classList.add('is-on');
+          clearTimeout(hideTimer);
+          hideTimer = window.setTimeout(() => osd.classList.remove('is-on'), 1800);
+        }
+      },
+      { rootMargin: '-45% 0px -45% 0px' },
+    );
+    document.querySelectorAll<HTMLElement>('[data-channel]').forEach((s) => io.observe(s));
+  }
+</script>

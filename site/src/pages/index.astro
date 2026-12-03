@@ -1,0 +1,25 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Guide from '../components/Guide.astro';
+import Channel from '../components/Channel.astro';
+import Teaser from '../components/Teaser.astro';
+import Footer from '../components/Footer.astro';
+import Osd from '../components/Osd.astro';
+
+const titles = (await getCollection('titles')).sort((a, b) => a.data.channel - b.data.channel);
+const showing = titles.filter((t) => t.data.status !== 'teaser');
+const teasers = titles.filter((t) => t.data.status === 'teaser');
+---
+
+<Base>
+  <Hero />
+  <main>
+    <Guide titles={titles} />
+    {showing.map((entry, i) => <Channel entry={entry} index={i} />)}
+    {teasers.map((entry) => <Teaser entry={entry} />)}
+  </main>
+  <Footer titles={titles} />
+  <Osd />
+</Base>

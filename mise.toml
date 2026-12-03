@@ -96,3 +96,24 @@ run = "'{{config_root}}/.mise/scripts/versioning.sh' check"
 description = "Force every versioned file up to the highest version"
 run = "'{{config_root}}/.mise/scripts/versioning.sh' sync"
 # <<< mise-versioning <<<
+
+# ---- lasertoast.io (site/: Astro static build on Cloudflare Workers static assets) ----
+[tasks."site:dev"]
+description = "Run the lasertoast.io dev server"
+dir = "{{config_root}}/site"
+run = "npm install --no-audit --no-fund && npx astro dev"
+
+[tasks."site:build"]
+description = "Build lasertoast.io into site/dist"
+dir = "{{config_root}}/site"
+run = "npm install --no-audit --no-fund && npx astro build"
+
+[tasks."site:deploy"]
+description = "Build and deploy lasertoast.io to Cloudflare (Worker lasertoast-io, custom domains lasertoast.io + www)"
+dir = "{{config_root}}/site"
+depends = ["site:build"]
+run = '''
+CLOUDFLARE_EMAIL="$(op read 'op://DeLoSecrets/Cloudflare/username')" \
+CLOUDFLARE_API_KEY="$(op read 'op://DeLoSecrets/Cloudflare/globalAPIToken')" \
+wrangler deploy
+'''

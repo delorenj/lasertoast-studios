@@ -1,0 +1,301 @@
+// The station ident: laser, toast, alien, doneness. Vanilla, no framework.
+
+type Pt = { x: number; y: number };
+
+const LEVELS = ['Squishy', 'Chewy', 'Crunchy', 'Charcoal'] as const;
+const THRESHOLDS = [0, 140, 420, 880]; // scorch length, toast-svg units
+const BREAD = ['#ffd23f', '#e8a85c', '#c9772f', '#3a2618'];
+
+export function initHero() {
+  const hero = document.querySelector<HTMLElement>('[data-hero]');
+  if (!hero) return;
+  const $ = <T extends Element>(sel: string) => hero.querySelector<T>(sel)!;
+
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const beam = $<SVGSVGElement>('[data-beam]');
+  const outer = $<SVGLineElement>('[data-beam-outer]');
+  const core = $<SVGLineElement>('[data-beam-core]');
+  const hit = $<SVGCircleElement>('[data-beam-hit]');
+  const muzzle = $<SVGCircleElement>('[data-muzzle]');
+  const wordmark = $<HTMLElement>('[data-wordmark]');
+  const toastSvg = $<SVGSVGElement>('[data-toast-svg]');
+  const scorch = $<SVGPathElement>('[data-scorch]');
+  const bread = $<SVGRectElement>('[data-bread]');
+  const scale = [...hero.querySelectorAll<HTMLLIElement>('.doneness-scale li')];
+  const hint = $<HTMLElement>('[data-hint]');
+  const cooked = $<HTMLElement>('[data-cooked]');
+  const cut = $<HTMLElement>('[data-cut]');
+
+  hero.classList.add('is-live');
+
+  // ---------- clock ----------
+  const clock = hero.querySelector<HTMLElement>('[data-clock]');
+  const tick = () => {
+    if (!clock) return;
+    const d = new Date();
+    clock.textContent = `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+  };
+  tick();
+  setInterval(tick, 15_000);
+
+  // ---------- geometry ----------
+  const heroPt = (clientX: number, clientY: number): Pt => {
+    const r = hero.getBoundingClientRect();
+    return { x: clientX - r.left, y: clientY - r.top };
+  };
+  const muzzlePt = (): Pt => {
+    const r = muzzle.getBoundingClientRect();
+    return heroPt(r.left + r.width / 2, r.top + r.height / 2);
+  };
+  const toToast = (clientX: number, clientY: number): Pt | null => {
+    const m = toastSvg.getScreenCTM();
+    if (!m) return null;
+    const p = new DOMPoint(clientX, clientY).matrixTransform(m.inverse());
+    return { x: p.x, y: p.y };
+  };
+  const onToast = (p: Pt) => {
+    // inside the slice silhouette (crown circles + body)
+    const inCircle = (cx: number) => (p.x - cx) ** 2 + (p.y - 34) ** 2 <= 25 ** 2;
+    return inCircle(31) || inCircle(69) || (p.x >= 14 && p.x <= 86 && p.y >= 34 && p.y <= 106);
+  };
+
+  // ---------- beam ----------
+  let firing = false;
+  let target: Pt = { x: 0, y: 0 };
+  let targetClient: Pt = { x: 0, y: 0 };
+  let last: Pt | null = null;
+  let burnt = 0;
+  let level = 0;
+  let d = '';
+
+  const drawBeam = () => {
+    const m = muzzlePt();
+    for (const l of [outer, core]) {
+      l.setAttribute('x1', String(m.x));
+      l.setAttribute('y1', String(m.y));
+      l.setAttribute('x2', String(target.x));
+      l.setAttribute('y2', String(target.y));
+    }
+    hit.setAttribute('cx', String(target.x));
+    hit.setAttribute('cy', String(target.y));
+    hit.setAttribute('r', firing ? String(6 + Math.random() * 4) : '0');
+  };
+
+  const sparkColors = ['var(--butter)', 'var(--laser)', 'var(--ink)', 'var(--slime)'];
+  let sparkBudget = 0;
+  const spark = () => {
+    if (reduce || sparkBudget > 24) return;
+    sparkBudget++;
+    const s = document.createElement('span');
+    s.className = 'spark';
+    s.style.left = `${target.x - 4}px`;
+    s.style.top = `${target.y - 4}px`;
+    s.style.background = sparkColors[(Math.random() * sparkColors.length) | 0];
+    s.style.setProperty('--dx', `${(Math.random() - 0.5) * 80}px`);
+    s.style.setProperty('--dy', `${-Math.random() * 60 - 10}px`);
+    hero.appendChild(s);
+    setTimeout(() => {
+      s.remove();
+      sparkBudget--;
+    }, 400);
+  };
+
+  const setLevel = (n: number) => {
+    if (n === level) return;
+    level = n;
+    scale.forEach((li, i) => li.classList.toggle('is-on', i === n));
+    bread.style.fill = BREAD[n];
+    if (n === 3) {
+      cooked.hidden = false;
+      hint.textContent = 'Well. You did that.';
+    }
+  };
+
+  const burnAt = (clientX: number, clientY: number) => {
+    const p = toToast(clientX, clientY);
+    if (!p || !onToast(p)) {
+      last = null;
+      return;
+    }
+    if (last) {
+      const seg = Math.hypot(p.x - last.x, p.y - last.y);
+      if (seg < 1.2) return;
+      d += ` L${p.x.toFixed(1)} ${p.y.toFixed(1)}`;
+      burnt += seg;
+    } else {
+      d += ` M${p.x.toFixed(1)} ${p.y.toFixed(1)}`;
+    }
+    last = p;
+    scorch.setAttribute('d', d);
+    let n = 0;
+    for (let i = 0; i < THRESHOLDS.length; i++) if (burnt >= THRESHOLDS[i]) n = i;
+    setLevel(n);
+  };
+
+  let raf = 0;
+  const loop = () => {
+    drawBeam();
+    if (firing) {
+      burnAt(targetClient.x, targetClient.y);
+      spark();
+      raf = requestAnimationFrame(loop);
+    }
+  };
+
+  const fire = (on: boolean) => {
+    firing = on;
+    hero.classList.toggle('is-firing', on);
+    if (!on) last = null;
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(loop);
+  };
+
+  const aim = (clientX: number, clientY: number) => {
+    targetClient = { x: clientX, y: clientY };
+    target = heroPt(clientX, clientY);
+  };
+
+  // ---------- eyes follow the pointer ----------
+  const eyes = [...hero.querySelectorAll<SVGGElement>('[data-eye]')].map((g) => {
+    const white = g.querySelector('circle')!;
+    return {
+      pupil: g.querySelector<SVGGElement>('[data-pupil]')!,
+      lid: g.querySelector<SVGRectElement>('[data-lid]')!,
+      r: Number(white.getAttribute('r')),
+      white,
+    };
+  });
+  const look = (clientX: number, clientY: number) => {
+    for (const e of eyes) {
+      const r = e.white.getBoundingClientRect();
+      const dx = clientX - (r.left + r.width / 2);
+      const dy = clientY - (r.top + r.height / 2);
+      const mag = Math.hypot(dx, dy) || 1;
+      const lim = e.r * 0.45;
+      const k = Math.min(1, mag / 200);
+      e.pupil.setAttribute('transform', `translate(${((dx / mag) * lim * k).toFixed(2)} ${((dy / mag) * lim * k).toFixed(2)})`);
+    }
+  };
+  const blink = () => {
+    for (const e of eyes) {
+      e.lid.setAttribute('height', String(e.r * 2 + 2));
+      setTimeout(() => e.lid.setAttribute('height', '0'), 110);
+    }
+  };
+  if (!reduce) setInterval(() => Math.random() < 0.5 && blink(), 2600);
+
+  // ---------- input ----------
+  const interactive = (t: EventTarget | null) => t instanceof Element && t.closest('a, button, dialog, .crawl');
+  hero.addEventListener('pointermove', (e) => {
+    look(e.clientX, e.clientY);
+    if (firing) aim(e.clientX, e.clientY);
+  });
+  hero.addEventListener('pointerdown', (e) => {
+    if (interactive(e.target) || e.button !== 0) return;
+    // on touch, only the wordmark fires (the rest of the hero scrolls)
+    if (e.pointerType !== 'mouse' && !wordmark.contains(e.target as Node)) return;
+    demo.cancel();
+    aim(e.clientX, e.clientY);
+    look(e.clientX, e.clientY);
+    fire(true);
+    hint.textContent = level === 3 ? hint.textContent : 'Keep going.';
+  });
+  const stop = () => firing && fire(false);
+  window.addEventListener('pointerup', stop);
+  window.addEventListener('pointercancel', stop);
+  hero.addEventListener('pointerleave', (e) => e.pointerType === 'mouse' && stop());
+
+  $<HTMLButtonElement>('[data-new-slice]').addEventListener('click', () => {
+    d = '';
+    burnt = 0;
+    scorch.setAttribute('d', '');
+    setLevel(0);
+    cooked.hidden = true;
+    hint.textContent = 'Fresh slice. Go easy.';
+  });
+
+  // ---------- the scripted open: miss shot, slice, scribble ----------
+  const demo = (() => {
+    let cancelled = false;
+    const timers: number[] = [];
+    const at = (ms: number, fn: () => void) => timers.push(window.setTimeout(() => !cancelled && fn(), ms));
+    const cancel = () => {
+      if (cancelled) return;
+      cancelled = true;
+      timers.forEach(clearTimeout);
+      cut.parentElement?.classList.add('is-cut');
+      if (firing) fire(false);
+    };
+    const sweep = (from: Pt, to: Pt, ms: number, burn: boolean, done?: () => void) => {
+      const t0 = performance.now();
+      const step = (now: number) => {
+        if (cancelled) return;
+        const k = Math.min(1, (now - t0) / ms);
+        const x = from.x + (to.x - from.x) * k;
+        const y = from.y + (to.y - from.y) * k;
+        aim(x, y);
+        look(x, y);
+        if (burn) burnAt(x, y);
+        if (k < 1) requestAnimationFrame(step);
+        else done?.();
+      };
+      requestAnimationFrame(step);
+    };
+    const run = () => {
+      // miss shot through the A of LASER
+      at(850, () => {
+        const r = cut.getBoundingClientRect();
+        const a = { x: r.left + r.width * 0.0, y: r.top + r.height * 0.05 };
+        const b = { x: r.left + r.width * 0.42, y: r.top + r.height * 1.05 };
+        aim(a.x, a.y);
+        fire(true);
+        sweep(a, b, 220, false, () => {
+          fire(false);
+          cut.parentElement?.classList.add('is-cut');
+        });
+      });
+      // main beam: scribble the toast like the bumper does
+      at(1500, () => {
+        const box = toastSvg.getBoundingClientRect();
+        const pts: Pt[] = [];
+        for (let i = 0; i <= 7; i++) {
+          const y = box.top + box.height * (0.28 + i * 0.085);
+          const x = box.left + box.width * (i % 2 ? 0.8 : 0.2);
+          pts.push({ x, y });
+        }
+        aim(pts[0].x, pts[0].y);
+        fire(true);
+        let i = 0;
+        const next = () => {
+          if (i >= pts.length - 1) {
+            fire(false);
+            hint.textContent = 'Your turn. Aim at the toast. Hold to fire.';
+            cancelled = true;
+            return;
+          }
+          const a = pts[i++];
+          sweep(a, pts[i], 150, true, next);
+        };
+        next();
+      });
+    };
+    return { run, cancel };
+  })();
+
+  if (reduce) {
+    cut.parentElement?.classList.add('is-cut');
+  } else {
+    demo.run();
+  }
+
+  // ---------- station ID ----------
+  const ident = $<HTMLDialogElement>('[data-ident]');
+  const video = $<HTMLVideoElement>('[data-ident-video]');
+  $<HTMLButtonElement>('[data-play-ident]').addEventListener('click', () => {
+    ident.showModal();
+    video.currentTime = 0;
+    video.play().catch(() => {});
+  });
+  ident.addEventListener('close', () => video.pause());
+  ident.addEventListener('click', (e) => e.target === ident && ident.close());
+}
