@@ -50,9 +50,23 @@ a {
   color: inherit;
 }
 
+:root {
+  /* site-local colors the brand tokens don't name */
+  --alien: #968ab0;
+  --crust-brown: #6b4216;
+  --toast-dark: #c9772f;
+}
+
+/* two-tone so it reads on crumb and on every colored field */
 :focus-visible {
-  outline: 3px solid var(--zap);
-  outline-offset: 3px;
+  outline: 3px solid var(--crumb);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 7px var(--ink);
+}
+
+main:focus {
+  outline: none;
+  box-shadow: none;
 }
 
 ::selection {
@@ -277,7 +291,23 @@ a {
 @media (prefers-reduced-motion: reduce) {
   .crawl-track {
     animation: none;
+    width: auto;
   }
+  .crawl-track > ul {
+    flex-wrap: wrap;
+  }
+  .crawl-track > ul[aria-hidden='true'] {
+    display: none;
+  }
+}
+
+/* "Pause motion" in the hero bar: everything holds still */
+html[data-motion='off'] *,
+html[data-motion='off'] *::before,
+html[data-motion='off'] *::after {
+  animation-play-state: paused !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
 }
 
 /* ---------- media stickers ---------- */

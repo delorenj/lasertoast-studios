@@ -15,7 +15,7 @@ const teasers = titles.filter((t) => t.data.status === 'teaser');
 
 <Base>
   <Hero />
-  <main>
+  <main id="main" tabindex="-1">
     <Guide titles={titles} />
     {showing.map((entry, i) => <Channel entry={entry} index={i} />)}
     {teasers.map((entry) => <Teaser entry={entry} />)}

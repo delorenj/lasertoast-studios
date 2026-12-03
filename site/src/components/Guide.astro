@@ -12,7 +12,7 @@ const kindLabel = { game: 'Game', app: 'App', web: 'Web' } as const;
     <div class="guide-head">
       <p class="hud guide-kicker">TV guide · Tonight</p>
       <h2 class="shout guide-title" id="guide-title">What&rsquo;s on</h2>
-      <p class="guide-sub">Three channels broadcasting. One channel making a noise we can&rsquo;t explain yet.</p>
+      <p class="guide-sub">Two channels in beta. One coming soon. One making a noise we can&rsquo;t explain yet.</p>
     </div>
 
     <ol class="listing">
@@ -23,8 +23,12 @@ const kindLabel = { game: 'Game', app: 'App', web: 'Web' } as const;
               <span class="row-time">{t.data.timeslot}</span>
               <span class="row-ch hud">CH {String(t.data.channel).padStart(2, '0')}</span>
               <span class="row-main">
-                <span class="row-name">{t.data.name}</span>
-                <span class="row-log">{t.data.logline}</span>
+                <span class="row-name">{t.data.displayName ?? t.data.name}</span>
+                {t.data.status === 'teaser' ? (
+                  <span class="row-log row-redact"><span class="stamp">[ Redacted ]</span> Signal pending</span>
+                ) : (
+                  <span class="row-log">{t.data.logline}</span>
+                )}
               </span>
               <span class="row-meta">
                 <span class="chip">{kindLabel[t.data.kind]}</span>
@@ -77,7 +81,7 @@ const kindLabel = { game: 'Game', app: 'App', web: 'Web' } as const;
   .row-link {
     --hot: var(--butter);
     display: grid;
-    grid-template-columns: 7.5ch 6ch 1fr auto 40px;
+    grid-template-columns: minmax(clamp(110px, 10vw, 150px), max-content) 6ch minmax(0, 1fr) auto 40px;
     align-items: center;
     gap: var(--space-6);
     padding: var(--space-6) var(--space-4);
@@ -101,6 +105,7 @@ const kindLabel = { game: 'Game', app: 'App', web: 'Web' } as const;
   .row-link:focus-visible {
     background: var(--hot);
     color: var(--crumb);
+    box-shadow: inset 12px 0 0 var(--crumb);
   }
   .row-link:hover .row-log,
   .row-link:focus-visible .row-log,
@@ -144,16 +149,25 @@ const kindLabel = { game: 'Game', app: 'App', web: 'Web' } as const;
   .row--jammed .row-name {
     position: relative;
   }
-  .row--jammed .row-log {
-    background: var(--ink-muted);
-    color: transparent;
-    width: fit-content;
-    border-radius: 2px;
+  .row-redact {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    font: var(--text-label);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
   }
-  .row--jammed .row-link:hover .row-log,
-  .row--jammed .row-link:focus-visible .row-log {
-    background: transparent;
-    color: var(--crumb);
+  .stamp {
+    padding: 2px 8px;
+    border: 2px solid var(--laser);
+    color: var(--laser);
+    transform: rotate(-2deg);
+  }
+  .row-link:hover .stamp,
+  .row-link:focus-visible .stamp {
+    background: var(--crumb);
+    border-color: var(--crumb);
   }
 
   @media (max-width: 860px) {

@@ -17,6 +17,8 @@ const titles = defineCollection({
   schema: ({ image }) =>
     z.object({
       name: z.string(),
+      /** how the name is set in big type when the brand spelling doesn't read (GreenInBetween) */
+      displayName: z.string().optional(),
       /** channel number on the guide; order of the broadcast */
       channel: z.number().int(),
       kind: z.enum(['game', 'app', 'web']),

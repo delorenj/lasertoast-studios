@@ -3,7 +3,7 @@
 type Pt = { x: number; y: number };
 
 const LEVELS = ['Squishy', 'Chewy', 'Crunchy', 'Charcoal'] as const;
-const THRESHOLDS = [0, 140, 420, 880]; // scorch length, toast-svg units
+const THRESHOLDS = [0, 160, 560, 1150]; // scorch length, toast-svg units
 const BREAD = ['#ffd23f', '#e8a85c', '#c9772f', '#3a2618'];
 
 export function initHero() {
@@ -11,7 +11,8 @@ export function initHero() {
   if (!hero) return;
   const $ = <T extends Element>(sel: string) => hero.querySelector<T>(sel)!;
 
-  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const reduce =
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.dataset.motion === 'off';
   const beam = $<SVGSVGElement>('[data-beam]');
   const outer = $<SVGLineElement>('[data-beam-outer]');
   const core = $<SVGLineElement>('[data-beam-core]');
@@ -106,7 +107,7 @@ export function initHero() {
     scale.forEach((li, i) => li.classList.toggle('is-on', i === n));
     bread.style.fill = BREAD[n];
     if (n === 3) {
-      cooked.hidden = false;
+      cooked.classList.add('is-on');
       hint.textContent = 'Well. You did that.';
     }
   };
@@ -186,6 +187,7 @@ export function initHero() {
 
   // ---------- input ----------
   const interactive = (t: EventTarget | null) => t instanceof Element && t.closest('a, button, dialog, .crawl');
+  if (window.matchMedia('(pointer: coarse)').matches) hint.textContent = 'Touch the toast. Hold to fire.';
   hero.addEventListener('pointermove', (e) => {
     look(e.clientX, e.clientY);
     if (firing) aim(e.clientX, e.clientY);
@@ -210,7 +212,7 @@ export function initHero() {
     burnt = 0;
     scorch.setAttribute('d', '');
     setLevel(0);
-    cooked.hidden = true;
+    cooked.classList.remove('is-on');
     hint.textContent = 'Fresh slice. Go easy.';
   });
 
@@ -269,7 +271,9 @@ export function initHero() {
         const next = () => {
           if (i >= pts.length - 1) {
             fire(false);
-            hint.textContent = 'Your turn. Aim at the toast. Hold to fire.';
+            hint.textContent = window.matchMedia('(pointer: coarse)').matches
+              ? 'Your turn. Touch the toast. Hold to fire.'
+              : 'Your turn. Aim at the toast. Hold to fire.';
             cancelled = true;
             return;
           }
@@ -292,10 +296,32 @@ export function initHero() {
   const ident = $<HTMLDialogElement>('[data-ident]');
   const video = $<HTMLVideoElement>('[data-ident-video]');
   $<HTMLButtonElement>('[data-play-ident]').addEventListener('click', () => {
+    if (!video.poster && video.dataset.poster) video.poster = video.dataset.poster;
     ident.showModal();
     video.currentTime = 0;
     video.play().catch(() => {});
   });
   ident.addEventListener('close', () => video.pause());
   ident.addEventListener('click', (e) => e.target === ident && ident.close());
+}
+
+// Site-wide "Pause motion": stops CSS animation and every looping video, and
+// remembers the choice for this viewer.
+export function initMotionToggle() {
+  const root = document.documentElement;
+  const btn = document.querySelector<HTMLButtonElement>('[data-motion-toggle]');
+  const apply = (off: boolean) => {
+    root.dataset.motion = off ? 'off' : 'on';
+    btn?.setAttribute('aria-pressed', String(off));
+    if (btn) btn.textContent = off ? 'Motion paused' : 'Pause motion';
+    if (off) document.querySelectorAll<HTMLVideoElement>('video[data-autoplay]').forEach((v) => v.pause());
+  };
+  apply(root.dataset.motion === 'off');
+  btn?.addEventListener('click', () => {
+    const off = root.dataset.motion !== 'off';
+    apply(off);
+    try {
+      localStorage.setItem('lt-motion', off ? 'off' : 'on');
+    } catch {}
+  });
 }

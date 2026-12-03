@@ -27,19 +27,20 @@ interface Props {
 }
 const { entry, titles, prev, next } = Astro.props;
 const t = entry.data;
+const title = t.displayName ?? t.name;
 const teaser = t.status === 'teaser';
 const description = `${t.tagline} ${t.logline}`;
 ---
 
-<Base title={`${t.name} · Lasertoast Studios`} description={description}>
+<Base title={`${title} · Lasertoast Studios`} description={description}>
   <nav class="remote wrap" aria-label="Channel remote">
     <a class="hud remote-home" href="/#guide">&larr; Lasertoast guide</a>
     <span class="remote-keys">
-      <a class="btn btn--ghost" href={`/${prev.id}/`} aria-label={`Previous channel: ${prev.data.name}`}>CH &minus;</a>
-      <a class="btn btn--ghost" href={`/${next.id}/`} aria-label={`Next channel: ${next.data.name}`}>CH +</a>
+      <a class="btn btn--ghost" href={`/${prev.id}/`} aria-label={`Previous channel: ${prev.data.displayName ?? prev.data.name}`}>CH &minus;</a>
+      <a class="btn btn--ghost" href={`/${next.id}/`} aria-label={`Next channel: ${next.data.displayName ?? next.data.name}`}>CH +</a>
     </span>
   </nav>
-  <main>
+  <main id="main" tabindex="-1">
     {teaser ? <Teaser entry={entry} mode="page" /> : <Channel entry={entry} mode="page" />}
   </main>
   <Footer titles={titles} />

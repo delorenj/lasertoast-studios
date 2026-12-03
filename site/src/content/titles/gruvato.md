@@ -3,7 +3,7 @@ name: Gruvato
 channel: 1
 kind: app
 status: beta
-statusLabel: Android beta · US + UK
+statusLabel: Android closed beta · US + UK
 field: laser
 tagline: Play along. Mute the drums.
 logline: A drummer takes the drums out of the song. Then puts them back. Then takes them out again.
@@ -21,13 +21,12 @@ shots:
 facts:
   - "One song, three channels: Full mix, No drums, Drums only. Switch mid-bar. You don't lose your place."
   - Loop a passage, save it as a Groove, slow it to half speed.
-  - "Click sounds: Beep, Woodblock, Rim, Cowbell. Yes, cowbell."
   - "When it can't find the downbeat it says so: \"Not sure where the one is. Tap it.\""
   - Plug in a USB e-kit and teach a pad to hit play.
 links:
-  - label: Try it in your browser
+  - label: Try the demo
     href: https://gruvato.com/
     kind: primary
 ---
 
-Bring a recording you have. An AI model pulls the drums out of it, and you get the same track with a new drummer: you. The phone looks like a sampler you'd find in a studio at 2 AM.
+Bring a recording you own or are allowed to use. An AI model separates the drums from the rest, and the new drummer is you. Results vary by recording, and faint traces of drums or cymbals can remain. The phone looks like a sampler you'd find in a studio at 2 AM. iPhone is not available.

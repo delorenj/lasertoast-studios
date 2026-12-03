@@ -1,5 +1,6 @@
 ---
 name: GreenInBetween
+displayName: Green In Between
 channel: 3
 kind: game
 status: beta
@@ -10,9 +11,9 @@ logline: Pool with no aim line, no power meter and no timing bar. You will miss.
 platforms: [iOS, Android]
 timeslot: "10:00"
 icon: ../../assets/titles/green-in-between/icon.png
-hero: ../../assets/titles/green-in-between/render-corner.jpg
-heroAlt: A red 3 ball hanging on the lip of a corner pocket, cue ball beside it.
-heroCaption: A render of the target look. Real gameplay is next to it.
+hero: ../../assets/titles/green-in-between/stance.jpg
+heroAlt: A real frame from the game, standing at the table before getting down on the shot.
+heroCaption: From the game.
 clip:
   mp4: /media/green-in-between/clip-pot-540.mp4
   webm: /media/green-in-between/clip-pot-540.webm
@@ -21,7 +22,7 @@ clip:
 facts:
   - "What we took out: the aim line, the power meter, the timing bar."
   - You stroke the cue with your thumb. Drift is English. Tilt the phone for draw and follow.
-  - Spin and friction solved 1,920 times a second. If the physics drifts, the build fails.
+  - Draw, follow and throw come out of friction and spin, solved 1,920 times a second.
   - Straight pool and 8-ball, solo or Pass & Play on one phone.
   - "Never held a cue? You will miss, a lot. If you can take that, get in."
 links:
@@ -34,4 +35,4 @@ links:
     href: https://play.google.com/apps/testing/io.lasertoast.gib
 ---
 
-A nine-foot table, two thumbs, and nothing to tell you where the ball will go. Walk around the table, get down on the shot, and stroke the cue yourself. The closest thing to the real thing without a table.
+A nine-foot table, two thumbs, and nothing to tell you where the ball will go. Get down on the shot and stroke the cue yourself. The closest thing to the real thing without a table.

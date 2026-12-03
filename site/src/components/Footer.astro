@@ -18,7 +18,7 @@ const year = new Date().getFullYear();
           titles.map((t) => (
             <li>
               <a href={`/${t.id}/`}>
-                <span class="hud">CH {String(t.data.channel).padStart(2, '0')}</span> {t.data.name}
+                <span class="hud">CH {String(t.data.channel).padStart(2, '0')}</span> {t.data.displayName ?? t.data.name}
               </a>
             </li>
           ))
@@ -48,9 +48,11 @@ const year = new Date().getFullYear();
     font-size: clamp(64px, 13vw, 210px);
   }
   .signoff-line span {
-    color: var(--laser);
-    -webkit-text-stroke: 0.02em var(--crumb);
-    paint-order: stroke fill;
+    display: inline-block;
+    padding: 0 0.08em;
+    background: var(--laser);
+    color: var(--crumb);
+    transform: rotate(-1.5deg);
   }
   .signoff-sub {
     margin: 0;

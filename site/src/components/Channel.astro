@@ -11,6 +11,7 @@ interface Props {
 }
 const { entry, mode = 'band', index = 0 } = Astro.props;
 const t = entry.data;
+const title = t.displayName ?? t.name;
 const { Content } = await render(entry);
 const ch = `CH ${String(t.channel).padStart(2, '0')}`;
 const kind = { game: 'Game', app: 'App', web: 'Web' }[t.kind];
@@ -28,7 +29,7 @@ const lastWord = words.pop();
   id={entry.id}
   data-channel
   data-ch={ch}
-  data-name={t.name}
+  data-name={title}
   aria-labelledby={`${entry.id}-name`}
 >
   <div class="wrap ch-grid">
@@ -42,7 +43,7 @@ const lastWord = words.pop();
           <Image src={t.icon} alt="" width={160} height={160} class="ch-icon" loading="lazy" />
         )
       }
-      {t.name}
+      {title}
     </HeadingTag>
 
     <div class="ch-copy">
@@ -79,13 +80,14 @@ const lastWord = words.pop();
       {
         mode === 'band' && (
           <a class="ch-more hud" href={`/${entry.id}/`}>
-            Full listing for {t.name} <span aria-hidden="true">&rarr;</span>
+            Full listing for {title} <span aria-hidden="true">&rarr;</span>
           </a>
         )
       }
     </div>
 
     <div class:list={['ch-media', { 'ch-media--portrait': portrait, 'ch-media--clip': !!t.clip }]}>
+      {t.gimmick === 'mixer' && <p class="mix-badge hud" data-mix-badge aria-hidden="true">Full mix</p>}
       {
         t.hero && (
           <figure class="ch-hero">
@@ -122,7 +124,7 @@ const lastWord = words.pop();
           <ul class="ch-stickers">
             {t.stickers.map((s, i) => (
               <li style={`--i:${i}`}>
-                <button type="button" class="boing" aria-label={s.alt}>
+                <button type="button" class="boing" aria-label={`Poke: ${s.alt}`}>
                   <Image src={s.src} alt="" width={240} loading="lazy" />
                 </button>
               </li>
@@ -134,8 +136,8 @@ const lastWord = words.pop();
 
     {
       t.facts.length > 0 && (
-        <aside class="ch-facts" aria-label={`Previously on ${t.name}`}>
-          <p class="hud ch-facts-head">Previously on {t.name}</p>
+        <aside class="ch-facts" aria-label={`Previously on ${title}`}>
+          <p class="hud ch-facts-head">Previously on {title}</p>
           <ul>
             {t.facts.map((f) => (
               <li>{f}</li>
@@ -171,7 +173,8 @@ const lastWord = words.pop();
     color: var(--crumb);
     padding-block: clamp(56px, 8vw, 120px);
     border-top: 4px solid var(--crumb);
-    overflow: hidden;
+    /* clip, not hidden: hidden makes a scroll container and kills the sticky art */
+    overflow: clip;
   }
   .channel--laser {
     --field: var(--laser);
@@ -190,21 +193,25 @@ const lastWord = words.pop();
     display: grid;
     grid-template-columns: repeat(12, minmax(0, 1fr));
     grid-template-areas:
-      'hud   hud   hud   hud   hud   hud   hud   hud   hud   hud   hud   hud'
-      'name  name  name  name  name  name  name  name  name  name  name  name'
-      'copy  copy  copy  copy  copy  copy  media media media media media media'
-      'facts facts facts facts facts facts media media media media media media'
+      'hud  hud  hud  hud  hud  hud  hud  hud   hud   hud   hud   hud'
+      'name name name name name name name media media media media media'
+      'copy copy copy copy copy copy copy media media media media media'
+      'facts facts facts facts facts facts facts media media media media media'
       'shots shots shots shots shots shots shots shots shots shots shots shots';
+    grid-template-rows: auto auto auto 1fr auto;
     gap: var(--space-6) var(--space-10);
     align-items: start;
   }
   .channel--flip .ch-grid {
     grid-template-areas:
-      'hud   hud   hud   hud   hud   hud   hud   hud   hud   hud   hud   hud'
-      'name  name  name  name  name  name  name  name  name  name  name  name'
-      'media media media media media media copy  copy  copy  copy  copy  copy'
-      'media media media media media media facts facts facts facts facts facts'
+      'hud   hud   hud   hud   hud   hud  hud  hud  hud  hud  hud  hud'
+      'media media media media media name name name name name name name'
+      'media media media media media copy copy copy copy copy copy copy'
+      'media media media media media facts facts facts facts facts facts facts'
       'shots shots shots shots shots shots shots shots shots shots shots shots';
+  }
+  .ch-grid > * {
+    min-width: 0;
   }
 
   .ch-hud {
@@ -230,8 +237,8 @@ const lastWord = words.pop();
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 0 0.12em;
-    font-size: clamp(44px, 11.5vw, 190px);
+    gap: 0.1em 0.12em;
+    font-size: clamp(44px, 8.4vw, 150px);
     text-wrap: balance;
   }
   .ch-icon {
@@ -272,6 +279,9 @@ const lastWord = words.pop();
   }
   .ch-more {
     justify-self: start;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     color: var(--crumb);
     text-decoration: underline;
     text-decoration-thickness: 2px;
@@ -314,7 +324,9 @@ const lastWord = words.pop();
   /* ---------- media ---------- */
   .ch-media {
     grid-area: media;
-    position: relative;
+    align-self: start;
+    position: sticky;
+    top: 88px;
     display: grid;
     gap: var(--space-6);
     justify-items: center;
@@ -335,7 +347,24 @@ const lastWord = words.pop();
     height: auto;
   }
   .ch-media--portrait .ch-hero .sticker {
-    width: min(360px, 76%);
+    width: min(360px, 82%);
+  }
+  .ch-media--clip.ch-media--portrait .ch-hero .sticker {
+    width: 100%;
+  }
+  .mix-badge {
+    position: absolute;
+    z-index: 2;
+    top: 6%;
+    right: 4%;
+    margin: 0;
+    padding: 8px 12px;
+    background: var(--slime);
+    color: var(--crumb);
+    border: 3px solid var(--crumb);
+    border-radius: var(--radius-sm);
+    box-shadow: 4px 4px 0 var(--crumb);
+    transform: rotate(4deg);
   }
   .phone {
     border-radius: 36px;
@@ -348,14 +377,14 @@ const lastWord = words.pop();
     color: var(--ink);
   }
   .ch-media--clip {
-    grid-template-columns: 1fr minmax(150px, 34%);
-    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
   }
   .ch-clip {
     margin: 0;
     display: grid;
     gap: var(--space-2);
-    transform: rotate(3deg) translateY(16%);
+    transform: rotate(3deg) translateY(12%);
   }
   .ch-clip video {
     width: 100%;
@@ -383,7 +412,7 @@ const lastWord = words.pop();
   }
   .ch-stickers li:nth-child(2) {
     right: -4%;
-    top: -18%;
+    top: -6%;
   }
   .ch-stickers li:nth-child(3) {
     right: 6%;
@@ -395,7 +424,7 @@ const lastWord = words.pop();
   }
   .ch-stickers li:nth-child(5) {
     left: -4%;
-    top: -16%;
+    top: -6%;
   }
   .boing {
     display: block;
@@ -495,14 +524,21 @@ const lastWord = words.pop();
   @media (max-width: 860px) {
     .ch-grid,
     .channel--flip .ch-grid {
-      grid-template-columns: 1fr;
-      grid-template-areas: 'hud' 'name' 'copy' 'media' 'facts' 'shots';
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: none;
+      grid-template-areas: 'hud' 'name' 'media' 'copy' 'facts' 'shots';
+    }
+    .ch-name {
+      font-size: clamp(52px, 15vw, 120px);
     }
     .ch-media {
-      margin-block: var(--space-6) var(--space-10);
+      position: relative;
+      top: 0;
+      margin-block: var(--space-4) var(--space-10);
     }
-    .ch-media--clip {
-      grid-template-columns: 1fr 38%;
+    .ch-links .btn {
+      width: 100%;
+      justify-content: center;
     }
   }
 
@@ -527,6 +563,8 @@ const lastWord = words.pop();
         k.setAttribute('aria-pressed', String(on));
       });
       band.dataset.mixed = key.dataset.mix;
+      const badge = band.querySelector<HTMLElement>('[data-mix-badge]');
+      if (badge) badge.textContent = key.textContent ?? '';
     });
   });
 
@@ -542,6 +580,7 @@ const lastWord = words.pop();
 
   // gameplay clips only roll while on screen, and never under reduced motion
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const motionOff = () => document.documentElement.dataset.motion === 'off';
   const vids = document.querySelectorAll<HTMLVideoElement>('video[data-autoplay]');
   if (reduce) {
     vids.forEach((v) => (v.controls = true));
@@ -550,7 +589,7 @@ const lastWord = words.pop();
       (entries) =>
         entries.forEach((en) => {
           const v = en.target as HTMLVideoElement;
-          if (en.isIntersecting) v.play().catch(() => {});
+          if (en.isIntersecting && !motionOff()) v.play().catch(() => {});
           else v.pause();
         }),
       { threshold: 0.35 },

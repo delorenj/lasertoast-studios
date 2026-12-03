@@ -33,6 +33,8 @@ const HeadingTag = mode === 'page' ? 'h1' : 'h2';
     <HeadingTag class="shout jam-name" id={`${entry.id}-name`} data-text={t.name}>{t.name}</HeadingTag>
     <p class="yell jam-tag">{t.tagline}</p>
 
+    <p class="hud jam-howto" data-howto>Website toy, not the game. Click a crate. Three-second fuse. Range two.</p>
+
     <div class="jam-board" data-board>
       <div class="dossier">
         <p class="hud dossier-head">Classified · Codename BOMBOUT</p>
@@ -46,9 +48,8 @@ const HeadingTag = mode === 'page' ? 'h1' : 'h2';
     </div>
 
     <div class="jam-hud-row">
-      <p class="hud jam-howto" data-howto>Click a crate to drop thermite. Three-second fuse. Range two.</p>
-      <p class="hud jam-score" aria-live="polite" data-score></p>
-      <button type="button" class="btn" data-nuke>Skip the fuse. Blow it all.</button>
+      <p class="hud jam-score" data-score></p>
+      <button type="button" class="btn" data-nuke>Skip the fuse. Reveal the dossier.</button>
     </div>
   </div>
 </section>
@@ -159,7 +160,7 @@ const HeadingTag = mode === 'page' ? 'h1' : 'h2';
     inset: 0;
     display: grid;
     grid-template-columns: repeat(var(--cols, 12), 1fr);
-    grid-auto-rows: 1fr;
+    grid-template-rows: repeat(var(--rows, 6), 1fr);
   }
   .crates :global(.crate) {
     position: relative;
@@ -281,7 +282,7 @@ const HeadingTag = mode === 'page' ? 'h1' : 'h2';
   // everyone, the crates are decoration (aria-hidden).
   const FUSE = 3;
   const RANGE = 2;
-  const LOOT = ['+250 CR', 'Rare', 'Blast vest', '+320 CR', 'Piercing bomb'];
+  const LOOT = ['Loot TBD', 'Placeholder', '???', 'Not final', 'Redacted'];
 
   document.querySelectorAll<HTMLElement>('[data-board]').forEach((board) => {
     const section = board.closest('section')!;
@@ -297,11 +298,18 @@ const HeadingTag = mode === 'page' ? 'h1' : 'h2';
     let total = 0;
     let cleared = 0;
     let lootLeft = new Set<number>();
+    let pending: number[] = [];
+    const later = (fn: () => void, ms: number) => pending.push(window.setTimeout(fn, ms));
 
     const build = () => {
+      pending.forEach(clearTimeout);
+      crates.forEach((c) => clearInterval(Number(c.dataset.timer)));
+      pending = [];
+      delete section.dataset.extracted;
       const size = board.clientWidth < 600 ? 52 : 68;
       cols = Math.max(6, Math.round(board.clientWidth / size));
       rows = Math.max(4, Math.ceil(board.clientHeight / (board.clientWidth / cols)));
+      layer.style.setProperty('--rows', String(rows));
       layer.style.setProperty('--cols', String(cols));
       layer.innerHTML = '';
       crates = [];
@@ -316,17 +324,26 @@ const HeadingTag = mode === 'page' ? 'h1' : 'h2';
       }
       total = crates.length;
       cleared = 0;
+      nuke.disabled = false;
+      nuke.textContent = 'Skip the fuse. Reveal the dossier.';
+      howto.textContent = 'Website toy, not the game. Click a crate. Three-second fuse. Range two.';
       // deterministic loot spots: a few crates hold something
       lootLeft = new Set([7, 19, 33, 46, 58].map((n) => (n * 7) % total));
       update();
     };
 
     const update = () => {
-      const pct = total ? Math.round((cleared / total) * 100) : 0;
+      cleared = crates.filter((c) => c.classList.contains('is-gone') || c.classList.contains('is-blast')).length;
+      const pct = total ? Math.min(100, Math.round((cleared / total) * 100)) : 0;
       score.textContent = `Crates cleared ${pct}%`;
       if (pct >= 70 && !section.dataset.extracted) {
         section.dataset.extracted = '1';
-        howto.textContent = 'Extracted. See you at 11:59.';
+        howto.textContent = 'Extracted. Nothing in the bag yet. No date.';
+      }
+      if (pct >= 100) {
+        nuke.disabled = false;
+        nuke.textContent = 'Re-seal the crates';
+        nuke.dataset.reseal = '1';
       }
     };
 
@@ -339,26 +356,25 @@ const HeadingTag = mode === 'page' ? 'h1' : 'h2';
       tag.style.left = `${c.offsetLeft}px`;
       tag.style.top = `${c.offsetTop}px`;
       layer.appendChild(tag);
-      setTimeout(() => tag.remove(), 950);
+      later(() => tag.remove(), 950);
     };
 
     const destroy = (i: number) => {
       const c = crates[i];
-      if (!c || c.classList.contains('is-gone')) return;
+      if (!c || c.classList.contains('is-gone') || c.classList.contains('is-blast')) return;
       if (c.classList.contains('is-armed')) {
         detonate(i);
         return;
       }
       c.classList.add('is-blast');
       popLoot(c, i);
-      setTimeout(
+      later(
         () => {
           c.classList.add('is-gone');
           c.classList.remove('is-blast');
         },
         reduce ? 0 : 140,
       );
-      cleared++;
     };
 
     const detonate = (i: number) => {
@@ -398,11 +414,16 @@ const HeadingTag = mode === 'page' ? 'h1' : 'h2';
     });
 
     nuke.addEventListener('click', () => {
+      if (nuke.dataset.reseal) {
+        delete nuke.dataset.reseal;
+        build();
+        return;
+      }
       crates.forEach((c, i) => {
-        setTimeout(() => !c.classList.contains('is-gone') && (destroy(i), update()), reduce ? 0 : (i % cols) * 25 + Math.floor(i / cols) * 40);
+        later(() => (destroy(i), update()), reduce ? 0 : (i % cols) * 25 + Math.floor(i / cols) * 40);
       });
       nuke.disabled = true;
-      nuke.textContent = 'Nothing left to blow up';
+      nuke.textContent = 'Blowing it all';
     });
 
     build();

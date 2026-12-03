@@ -10,11 +10,10 @@ logline: "Bomb grid meets extraction raid. Loot the hot zone, secure the bag, ge
 platforms: []
 timeslot: "11:59"
 facts:
+  - Bomberman's grid. Tarkov's stakes. Loot the facility, secure the bag, extract before the timer or your rivals blow you to dust.
+  - Death is permanent. Lose your fight, lose your gear.
   - All the adrenaline of a 40-minute raid, compressed into a 5-minute blitz.
-  - "Basic bomb: range 2, three-second fuse, one hit."
-  - Lose your fight, lose your gear.
-  - A naked player can always run.
-  - Hot zone loot is worth three to five times the edge loot. The edge is where you live longer.
+  - Hit rock bottom? Scavenge the edges and rebuild a kit.
 ---
 
-Codename BOMBOUT. Grid-locked raids, permanent death, a bag full of things you'd really like to keep. That's all you get.
+Codename BOMBOUT. Early concept. Grid-locked raids, permanent death, a bag full of things you'd really like to keep. That's all you get.

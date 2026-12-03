@@ -3,7 +3,7 @@
 // an upside-down alien drops in from the top edge, slices LASER with a miss
 // shot, then scribbles the toast. Then it's your turn.
 const crawl = [
-  'Now showing: three titles. One more in the oven.',
+  'Now showing: two betas and a maybe. One more in the oven.',
   'Squishy < Chewy < Crunchy < Charcoal',
   'Liam is still a lamp',
   'Mute the drums',
@@ -18,7 +18,10 @@ const crawl = [
   <div class="hero-bar wrap">
     <a class="hero-id hud" href="/">Lasertoast Studios</a>
     <span class="hero-onair hud"><span class="rec" aria-hidden="true"></span>On air</span>
-    <span class="hero-clock hud" aria-hidden="true">CH 00 · <span data-clock>--:--</span></span>
+    <span class="hero-right">
+      <button type="button" class="motion-toggle hud" data-motion-toggle aria-pressed="false">Pause motion</button>
+      <span class="hero-clock hud" aria-hidden="true">CH 00 · <span data-clock>--:--</span></span>
+    </span>
   </div>
 
   <svg class="alien" data-alien viewBox="0 0 200 190" aria-hidden="true">
@@ -100,20 +103,20 @@ const crawl = [
     <div class="doneness" data-doneness>
       <p class="hud doneness-hint" data-hint>Aim at the toast. Hold to fire.</p>
       <p class="hud doneness-title">Doneness</p>
-      <ol class="doneness-scale" aria-live="polite">
+      <ol class="doneness-scale">
         <li class="is-on">Squishy</li>
         <li>Chewy</li>
         <li>Crunchy</li>
         <li>Charcoal</li>
       </ol>
-      <div class="cooked" data-cooked hidden>
+      <div class="cooked" data-cooked>
         <p class="cooked-line">Uh oh. Sh*t&rsquo;s cooked.</p>
         <button class="btn btn--crumb" type="button" data-new-slice>New slice</button>
       </div>
     </div>
   </div>
 
-  <div class="crawl" aria-label="Ticker">
+  <div class="crawl" role="region" aria-label="Ticker">
     <div class="crawl-track">
       <ul>{crawl.map((c) => <li>{c}</li>)}</ul>
       <ul aria-hidden="true">{crawl.map((c) => <li>{c}</li>)}</ul>
@@ -122,7 +125,7 @@ const crawl = [
 
   <dialog class="ident" data-ident aria-label="Lasertoast station ID">
     <div class="ident-frame">
-      <video data-ident-video playsinline preload="none" poster="/media/station-id-poster.jpg" controls>
+      <video data-ident-video playsinline preload="none" data-poster="/media/station-id-poster.jpg" controls>
         <source src="/media/station-id.mp4" type="video/mp4" />
       </video>
       <form method="dialog"><button class="btn" type="submit">Back to the broadcast</button></form>
@@ -133,7 +136,7 @@ const crawl = [
 <style>
   .hero {
     position: relative;
-    min-height: 100svh;
+    min-height: min(100svh, 980px);
     display: grid;
     grid-template-rows: auto 1fr auto;
     overflow: hidden;
@@ -147,8 +150,31 @@ const crawl = [
     align-items: center;
     gap: var(--space-4);
     padding-block: var(--space-4);
-    padding-left: clamp(110px, 14vw, 200px);
     color: var(--ink-muted);
+    position: relative;
+    z-index: 5;
+  }
+  .hero-id {
+    margin-left: clamp(96px, 12vw, 190px);
+  }
+  .hero-right {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-4);
+  }
+  .motion-toggle {
+    min-height: 32px;
+    padding: 4px 10px;
+    border: 2px solid var(--ink-muted);
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: var(--ink-muted);
+    cursor: pointer;
+  }
+  .motion-toggle[aria-pressed='true'] {
+    background: var(--ink);
+    border-color: var(--ink);
+    color: var(--crumb);
   }
   .hero-id {
     color: var(--ink);
@@ -172,8 +198,12 @@ const crawl = [
       opacity: 0;
     }
   }
+  .hero-bar .hud {
+    white-space: nowrap;
+  }
   @media (max-width: 640px) {
-    .hero-clock {
+    .hero-clock,
+    .hero-onair {
       display: none;
     }
   }
@@ -182,7 +212,7 @@ const crawl = [
   .alien {
     position: absolute;
     top: 0;
-    left: clamp(4px, 2vw, 32px);
+    left: max(2vw, calc((100% - 1280px) / 2 + 8px));
     width: clamp(104px, 13vw, 190px);
     height: auto;
     z-index: 3;
@@ -202,7 +232,7 @@ const crawl = [
     fill: var(--crumb);
   }
   .alien-skin {
-    fill: #968ab0;
+    fill: var(--alien);
   }
   .alien-stalk-o {
     stroke: var(--crumb);
@@ -210,7 +240,7 @@ const crawl = [
     stroke-linecap: round;
   }
   .alien-stalk {
-    stroke: #968ab0;
+    stroke: var(--alien);
     stroke-width: 5;
     stroke-linecap: round;
   }
@@ -231,7 +261,7 @@ const crawl = [
     fill: var(--ink);
   }
   .alien-lid {
-    fill: #968ab0;
+    fill: var(--alien);
   }
   .alien-mouth {
     fill: none;
@@ -325,7 +355,7 @@ const crawl = [
     justify-items: start;
     font-family: var(--font-display);
     font-weight: 400;
-    font-size: min(37vw, 30vw + 2rem, 46svh, 26rem);
+    font-size: min(37vw, 30vw + 2rem, 42svh, 26rem);
     line-height: 0.86;
     text-transform: uppercase;
     color: var(--ink);
@@ -340,6 +370,7 @@ const crawl = [
   }
   .wm-laser {
     display: grid;
+    margin-bottom: 0.07em;
   }
   .wm-piece {
     grid-area: 1 / 1;
@@ -360,7 +391,7 @@ const crawl = [
   .toast {
     display: inline-block;
     width: 0.62em;
-    height: 0.71em;
+    height: 0.78em;
     margin-inline: 0.02em;
     vertical-align: -0.03em;
     position: relative;
@@ -371,7 +402,7 @@ const crawl = [
     overflow: visible;
   }
   .toast-crust {
-    fill: #6b4216;
+    fill: var(--crust-brown);
   }
   .toast-bread {
     fill: var(--butter);
@@ -384,9 +415,11 @@ const crawl = [
     stroke-linejoin: round;
   }
   .wm-studios {
-    margin-top: 0.4rem;
-    font-size: clamp(14px, 1.8vw, 22px);
-    letter-spacing: 0.4em;
+    margin-top: 0.5rem;
+    font-family: var(--font-sans);
+    font-weight: 700;
+    font-size: clamp(18px, 2.6vw, 34px);
+    letter-spacing: 0.42em;
     color: var(--ink-muted);
     padding-left: 0.2em;
   }
@@ -463,21 +496,22 @@ const crawl = [
     border-color: var(--toast);
   }
   .doneness-scale li.is-on:nth-child(3) {
-    background: #c9772f;
-    border-color: #c9772f;
+    background: var(--toast-dark);
+    border-color: var(--toast-dark);
   }
   .doneness-scale li.is-on:nth-child(4) {
     background: var(--laser);
     border-color: var(--laser);
   }
-  .cooked[hidden] {
-    display: none;
-  }
   .cooked {
+    visibility: hidden;
     display: grid;
     justify-items: end;
     gap: var(--space-2);
     margin-top: var(--space-2);
+  }
+  .cooked.is-on {
+    visibility: visible;
   }
   .cooked-line {
     margin: 0;
@@ -496,9 +530,13 @@ const crawl = [
         'info'
         'done';
       gap: var(--space-6);
+      align-content: start;
     }
     .hero-info {
       justify-self: start;
+    }
+    .hero-id {
+      margin-left: clamp(96px, 26vw, 140px);
     }
     .doneness {
       justify-items: start;
@@ -519,6 +557,7 @@ const crawl = [
   /* ---------- station ID dialog ---------- */
   .ident {
     width: min(1100px, 100% - 32px);
+    max-height: calc(100svh - 24px);
     padding: 0;
     border: 4px solid var(--crumb);
     border-radius: var(--radius-lg);
@@ -537,6 +576,7 @@ const crawl = [
   }
   .ident video {
     width: 100%;
+    max-height: calc(100svh - 120px);
     aspect-ratio: 16 / 9;
     background: var(--crumb);
   }
@@ -556,6 +596,7 @@ const crawl = [
 </style>
 
 <script>
-  import { initHero } from '../scripts/hero';
+  import { initHero, initMotionToggle } from '../scripts/hero';
+  initMotionToggle();
   initHero();
 </script>

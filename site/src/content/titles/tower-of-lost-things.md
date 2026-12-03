@@ -35,6 +35,7 @@ facts:
   - Win a floor, open a prize box. Prizes include a very royal potato and a suspiciously fancy duck.
   - Cack hugs every lamp he meets. Just in case.
   - "No ads. No accounts. No chat. No lives. No countdowns."
+  - Free to start. One grown-up unlock for the rest.
   - The grown-up on the couch gets jokes too, mostly in what the Things are called.
 links:
   - label: Visit the tower
