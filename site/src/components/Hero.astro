@@ -103,7 +103,7 @@ const crawl = [
     <div class="doneness" data-doneness>
       <p class="hud doneness-hint" data-hint>Aim at the toast. Hold to fire.</p>
       <p class="hud doneness-title">Doneness</p>
-      <ol class="doneness-scale">
+      <ol class="meter doneness-scale">
         <li class="is-on">Squishy</li>
         <li>Chewy</li>
         <li>Crunchy</li>
@@ -469,39 +469,7 @@ const crawl = [
     color: var(--ink-muted);
   }
   .doneness-scale {
-    display: flex;
-    flex-wrap: wrap;
     justify-content: end;
-    gap: 6px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-  }
-  .doneness-scale li {
-    padding: 6px 10px;
-    border: 2px solid var(--crust);
-    border-radius: var(--radius-sm);
-    font: var(--text-label);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--ink-muted);
-  }
-  .doneness-scale li.is-on {
-    background: var(--butter);
-    border-color: var(--butter);
-    color: var(--crumb);
-  }
-  .doneness-scale li.is-on:nth-child(2) {
-    background: var(--toast);
-    border-color: var(--toast);
-  }
-  .doneness-scale li.is-on:nth-child(3) {
-    background: var(--toast-dark);
-    border-color: var(--toast-dark);
-  }
-  .doneness-scale li.is-on:nth-child(4) {
-    background: var(--laser);
-    border-color: var(--laser);
   }
   .cooked {
     visibility: hidden;

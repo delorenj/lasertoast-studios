@@ -21,14 +21,14 @@ const HeadingTag = mode === 'page' ? 'h1' : 'h2';
   data-name="Signal pending"
   aria-labelledby={`${entry.id}-name`}
 >
-  <div class="jam-tape" aria-hidden="true">
+  <div class="tape jam-tape" aria-hidden="true">
     <div class="crawl-track">
       {Array.from({ length: 8 }, () => <span>We interrupt this broadcast</span>)}
     </div>
   </div>
 
   <div class="wrap jam-grid">
-    <p class="hud jam-hud"><span>{ch}</span><span>{t.timeslot}</span><span>{t.statusLabel}</span></p>
+    <p class="hud hud-strip hud-strip--outline jam-hud"><span>{ch}</span><span>{t.timeslot}</span><span>{t.statusLabel}</span></p>
 
     <HeadingTag class="shout jam-name" id={`${entry.id}-name`} data-text={t.name}>{t.name}</HeadingTag>
     <p class="yell jam-tag">{t.tagline}</p>
@@ -64,45 +64,14 @@ const HeadingTag = mode === 'page' ? 'h1' : 'h2';
     overflow: hidden;
   }
   .jam-tape {
-    display: flex;
-    gap: 0;
-    overflow: hidden;
-    background: var(--butter);
-    color: var(--crumb);
-    transform: rotate(-1.2deg) scale(1.04);
     margin-block: var(--space-6) clamp(40px, 6vw, 80px);
-    border-block: 3px solid var(--crumb);
-  }
-  .jam-tape span {
-    flex: 0 0 auto;
-    padding: 12px 24px;
-    font-family: var(--font-display);
-    font-size: clamp(22px, 3vw, 36px);
-    text-transform: uppercase;
-    white-space: nowrap;
-  }
-  .jam-tape :global(.crawl-track) {
-    animation-duration: 22s;
-  }
-  .jam-tape span:nth-child(even) {
-    background: var(--crumb);
-    color: var(--butter);
   }
   .jam-grid {
     display: grid;
     gap: var(--space-6);
   }
   .jam-hud {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-2);
-    margin: 0;
-  }
-  .jam-hud span {
-    padding: 4px 10px;
-    border: 2px solid var(--butter);
-    color: var(--butter);
-    border-radius: var(--radius-sm);
+    --field: var(--butter);
   }
   .jam-name {
     position: relative;

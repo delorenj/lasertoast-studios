@@ -1,4 +1,4 @@
-/* Lasertoast Studios — generated from tokens.json */
+/* Lasertoast Studios — generated from tokens.json (v2). Do not edit by hand. */
 :root, [data-theme="party"] {
   --crumb: #17120e; /* Page ground. Near-black with a burnt-toast warmth; the room the party happens in. Every text color below passes 4.5:1 on it. */
   --crust: #2a201a; /* Raised surfaces: cards, sheets, input wells on crumb. Ink 14.8:1, ink-muted 7:1 on it. */
@@ -9,7 +9,12 @@
   --slime: #7cff4f; /* Success, unlocks, 'you're in' states, and the occasional out-of-nowhere accent. Crumb text on slime 14.4:1. */
   --toast: #e8a85c; /* Warm relief tint: illustration fills, tags, secondary chips. Crumb text on toast 9:1. */
   --zap: #2ee6ff; /* Cool counterpoint, used sparingly: links, focus rings (12.3:1 on crumb), the rare cold flash next to butter. */
+  --alien: #968ab0; /* Illustration only: the station alien's skin. Never text, never a field. */
+  --crust-brown: #6b4216; /* Illustration only: the toast crust outline and wood grain. */
+  --toast-dark: #c9772f; /* Third doneness step (Crunchy) and well-done toast fills. Crumb text on it 5.5:1. */
   --shadow-pop: 5px 5px 0 #ff2e88; /* Hard, offset, no blur. Primary buttons and hero cards. Never soft drop shadows. */
+  --shadow-sticker: 10px 10px 0 #17120e; /* Media stuck onto a colored field: screenshots, phone frames, clips. Crumb, hard, no blur. */
+  --shadow-card: 8px 8px 0 #fff6e0; /* A crumb card sitting on a colored field (the 'Previously on' facts card). */
 }
 :root {
   --space-2: 8px; /* Gap inside controls; icon to label. */
@@ -19,6 +24,12 @@
   --radius-sm: 4px; /* Tags, inputs: nearly square, a little chewed. */
   --radius-lg: 20px; /* Cards, sheets, the toast-slice corners. */
   --radius-pill: 999px; /* Buttons and chips. Big, squishy, pressable. */
+  --motion-cut: 60ms steps(1); /* Channel flips, hover fills, state swaps. A hard cut, never a fade. */
+  --motion-press: 80ms steps(2); /* Button press and lift. Two frames, like a cheap cartoon. */
+  --motion-boing: 520ms cubic-bezier(0.3, 1.8, 0.5, 1); /* The one springy thing: a sticker you poke. Only on direct input. */
+  --crawl-duration: 48s; /* One loop of the ticker crawl. Readable, never frantic. */
+  --wrap: 1280px; /* Max content width. Fields bleed edge to edge; content stays inside the wrap. */
+  --tap: 44px; /* Minimum hit target for anything you can press. */
   --font-display: Anton, Impact, "Arial Narrow", sans-serif;
   --font-sans: "Space Grotesk", system-ui, sans-serif;
   --font-mono: "Space Mono", ui-monospace, monospace;

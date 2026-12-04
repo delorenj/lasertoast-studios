@@ -25,7 +25,7 @@ const lastWord = words.pop();
 ---
 
 <section
-  class:list={['channel', `channel--${t.field}`, { 'channel--flip': flip, 'channel--page': mode === 'page' }]}
+  class:list={['channel', 'field', `field--${t.field}`, { 'channel--flip': flip, 'channel--page': mode === 'page' }]}
   id={entry.id}
   data-channel
   data-ch={ch}
@@ -33,7 +33,7 @@ const lastWord = words.pop();
   aria-labelledby={`${entry.id}-name`}
 >
   <div class="wrap ch-grid">
-    <p class="ch-hud hud">
+    <p class="hud hud-strip ch-hud">
       <span>{ch}</span><span>{t.timeslot}</span><span>{kind}</span><span>{t.statusLabel}</span>
     </p>
 
@@ -136,8 +136,8 @@ const lastWord = words.pop();
 
     {
       t.facts.length > 0 && (
-        <aside class="ch-facts" aria-label={`Previously on ${title}`}>
-          <p class="hud ch-facts-head">Previously on {title}</p>
+        <aside class="facts ch-facts" aria-label={`Previously on ${title}`}>
+          <p class="hud facts-head">Previously on {title}</p>
           <ul>
             {t.facts.map((f) => (
               <li>{f}</li>
@@ -167,26 +167,10 @@ const lastWord = words.pop();
 
 <style>
   .channel {
-    --field: var(--butter);
     position: relative;
-    background: var(--field);
-    color: var(--crumb);
     padding-block: clamp(56px, 8vw, 120px);
-    border-top: 4px solid var(--crumb);
     /* clip, not hidden: hidden makes a scroll container and kills the sticky art */
     overflow: clip;
-  }
-  .channel--laser {
-    --field: var(--laser);
-  }
-  .channel--zap {
-    --field: var(--zap);
-  }
-  .channel--slime {
-    --field: var(--slime);
-  }
-  .channel--toast {
-    --field: var(--toast);
   }
 
   .ch-grid {
@@ -216,20 +200,6 @@ const lastWord = words.pop();
 
   .ch-hud {
     grid-area: hud;
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-2);
-    margin: 0;
-  }
-  .ch-hud span {
-    padding: 4px 10px;
-    background: var(--crumb);
-    color: var(--field);
-    border-radius: var(--radius-sm);
-  }
-  .ch-hud span:first-child {
-    background: var(--ink);
-    color: var(--crumb);
   }
 
   .ch-name {
@@ -289,30 +259,6 @@ const lastWord = words.pop();
   }
 
   /* gruvato's three channels, borrowed from the app */
-  .mixer {
-    display: inline-flex;
-    justify-self: start;
-    gap: 6px;
-    padding: 6px;
-    background: var(--crumb);
-    border-radius: 14px;
-  }
-  .mixer-key {
-    min-height: 44px;
-    padding: 8px 14px;
-    border: 0;
-    border-radius: 9px;
-    background: var(--crust);
-    color: var(--ink);
-    font: var(--text-label);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    cursor: pointer;
-  }
-  .mixer-key.is-on {
-    background: var(--slime);
-    color: var(--crumb);
-  }
   :global([data-mixed='nodrums']) .ch-tag-last {
     color: transparent;
     -webkit-text-stroke: 2px var(--crumb);
@@ -365,10 +311,6 @@ const lastWord = words.pop();
     border-radius: var(--radius-sm);
     box-shadow: 4px 4px 0 var(--crumb);
     transform: rotate(4deg);
-  }
-  .phone {
-    border-radius: 36px;
-    border-width: 8px;
   }
   figcaption {
     justify-self: start;
@@ -426,77 +368,10 @@ const lastWord = words.pop();
     left: -4%;
     top: -6%;
   }
-  .boing {
-    display: block;
-    width: 100%;
-    padding: 0;
-    border: 0;
-    background: none;
-    cursor: pointer;
-    filter: drop-shadow(5px 5px 0 var(--crumb));
-    transform: rotate(calc((var(--i) - 2) * 7deg));
-    animation: bob 3.2s ease-in-out infinite;
-    animation-delay: calc(var(--i) * -0.7s);
-  }
-  .boing img {
-    width: 100%;
-    height: auto;
-  }
-  .boing.is-boing {
-    animation: boing 520ms cubic-bezier(0.3, 1.8, 0.5, 1);
-  }
-  @keyframes bob {
-    50% {
-      translate: 0 -8px;
-    }
-  }
-  @keyframes boing {
-    0% {
-      scale: 1;
-    }
-    30% {
-      scale: 1.25 0.8;
-    }
-    60% {
-      scale: 0.9 1.15;
-    }
-    100% {
-      scale: 1;
-    }
-  }
 
   /* ---------- facts ---------- */
   .ch-facts {
     grid-area: facts;
-    padding: var(--space-6);
-    background: var(--crumb);
-    color: var(--ink);
-    border-radius: var(--radius-lg);
-    box-shadow: 8px 8px 0 var(--ink);
-  }
-  .ch-facts-head {
-    margin: 0 0 var(--space-4);
-    color: var(--field);
-  }
-  .ch-facts ul {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    display: grid;
-    gap: var(--space-4);
-  }
-  .ch-facts li {
-    display: grid;
-    grid-template-columns: 14px 1fr;
-    gap: var(--space-4);
-    align-items: baseline;
-  }
-  .ch-facts li::before {
-    content: '';
-    width: 10px;
-    height: 10px;
-    background: var(--field);
-    transform: translateY(-1px);
   }
 
   .ch-shots {
@@ -539,13 +414,6 @@ const lastWord = words.pop();
     .ch-links .btn {
       width: 100%;
       justify-content: center;
-    }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .boing,
-    .boing.is-boing {
-      animation: none;
     }
   }
 </style>
