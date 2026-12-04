@@ -4,3 +4,5 @@
 !.env.op
 /.agents/local.json
 /.agents/skills
+*.zip
+*.mp4
