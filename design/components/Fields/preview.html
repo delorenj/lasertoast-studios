@@ -1,0 +1,152 @@
+<!-- @dsCard group="Broadcast" height=2025 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  .card { --card-pad: 40px; background: var(--crumb); color: var(--ink); padding: var(--card-pad); display: grid; gap: var(--space-6); overflow: hidden; }
+  .card-kicker { margin: 0; color: var(--ink-muted); }
+  .card-lede { margin: 0; max-width: 62ch; color: var(--ink); }
+  .card-bands { margin-inline: calc(-1 * var(--card-pad)); border-bottom: 4px solid var(--crumb); }
+  .card-band { padding-block: 36px; }
+  .card-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-6) var(--space-10); align-items: start; padding-inline: var(--card-pad); }
+  .card-band--flip .card-copy { order: 2; }
+  .card-band--flip .card-media { order: 1; }
+  .card-hudrow { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); align-items: center; justify-content: space-between; }
+  .card-hudrow .hud { margin: 0; }
+  .card-name { font-size: 72px; margin: 0; }
+  .card-tag { font-size: 36px; margin: var(--space-4) 0 0; text-transform: uppercase; }
+  .card-copy p.card-body { margin: var(--space-4) 0 var(--space-6); max-width: 46ch; font-size: 17px; line-height: 1.5; }
+  .card-links { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+  .card-media { display: grid; justify-items: center; gap: var(--space-2); }
+  .card-media figure { margin: 0; display: grid; gap: var(--space-2); justify-items: start; width: 100%; max-width: 240px; transform: rotate(-1.5deg); }
+  .card-band--flip .card-media figure { transform: rotate(1.5deg); }
+  .card-media .sticker { width: 100%; background: var(--crust); display: grid; place-items: center; padding: var(--space-6); aspect-ratio: 1 / 1; }
+  .card-media .sticker img { width: 70%; height: auto; }
+  .card-media .phone { max-width: 170px; aspect-ratio: 9 / 16; padding: var(--space-4); }
+  .card-media .phone img { width: 90%; }
+  .card-rules code { white-space: nowrap; }
+  .card-media figcaption { padding: 4px 8px; background: var(--crumb); color: var(--ink); }
+  .card-rules { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-6); margin: 0; padding: 0; list-style: none; }
+  .card-rules li { display: grid; gap: var(--space-2); align-content: start; padding-top: var(--space-4); border-top: 3px solid var(--ink); }
+  .card-rules .hud { margin: 0; color: var(--butter); }
+  .card-rules p { margin: 0; font-size: 15px; line-height: 22px; }
+  .card-dd { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
+  .card-dd > div { background: var(--crust); border-radius: var(--radius-lg); padding: var(--space-6); display: grid; gap: var(--space-4); align-content: start; }
+  .card-dd .chip { justify-self: start; border-color: transparent; color: var(--crumb); }
+  .card-dd .card-do { background: var(--slime); }
+  .card-dd .card-dont { background: var(--laser); }
+  .card-dd ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+  .card-dd li { font-size: 15px; line-height: 22px; }
+  @media (max-width: 860px) {
+    .card-name { font-size: 60px; }
+    .card-rules { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 560px) {
+    .card { --card-pad: 24px; }
+    .card-band { padding-block: 40px; }
+    .card-grid { grid-template-columns: minmax(0, 1fr); }
+    .card-band--flip .card-copy, .card-band--flip .card-media { order: 0; }
+    .card-name { font-size: 52px; }
+    .card-tag { font-size: 32px; }
+    .card-rules, .card-dd { grid-template-columns: minmax(0, 1fr); }
+    .card-links .btn { width: 100%; justify-content: center; }
+  }
+</style>
+<div class="card">
+  <p class="hud card-kicker">Lasertoast · Broadcast · Fields</p>
+  <p class="card-lede">A channel is a full-width band owned by one hue. Everything on it is crumb. Three of them, cut to size.</p>
+
+  <div class="card-bands">
+    <section class="field field--laser card-band" aria-labelledby="card-f1">
+      <div class="card-grid">
+        <div class="card-hudrow">
+          <p class="hud hud-strip"><span>CH 01</span><span>8:00</span><span>App</span><span>Android closed beta · US + UK</span></p>
+          <p class="hud">.field--laser</p>
+        </div>
+        <div class="card-copy">
+          <h2 class="shout card-name" id="card-f1">Gruvato</h2>
+          <p class="yell card-tag">Play along. Mute the drums.</p>
+          <p class="card-body">Bring a recording you own or are allowed to use. An AI model separates the drums from the rest, and the new drummer is you.</p>
+          <div class="card-links"><a class="btn btn--crumb" href="#">Try the demo <span class="arrow" aria-hidden="true">&nearr;</span></a></div>
+        </div>
+        <div class="card-media">
+          <figure>
+            <div class="sticker phone"><img src="../../brand/alien.svg" alt=""></div>
+            <figcaption class="hud">.sticker.phone</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="field field--zap card-band card-band--flip" aria-labelledby="card-f2">
+      <div class="card-grid">
+        <div class="card-hudrow">
+          <p class="hud hud-strip"><span>CH 02</span><span>9:00</span><span>Game</span><span>Coming soon · iOS + Android</span></p>
+          <p class="hud">.field--zap · flipped</p>
+        </div>
+        <div class="card-copy">
+          <h2 class="shout card-name" id="card-f2">Tower of Lost Things</h2>
+          <p class="yell card-tag">Things are looking up.</p>
+          <p class="card-body">Everyone in the tower lost somebody. Cack lost his twin brother, Liam, who is a lamp. Nobody in the tower finds that strange.</p>
+          <div class="card-links"><a class="btn btn--crumb" href="#">Visit the tower <span class="arrow" aria-hidden="true">&nearr;</span></a></div>
+        </div>
+        <div class="card-media">
+          <figure>
+            <div class="sticker"><img src="../../brand/toast.svg" alt=""></div>
+            <figcaption class="hud">.sticker</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="field field--slime card-band" aria-labelledby="card-f3">
+      <div class="card-grid">
+        <div class="card-hudrow">
+          <p class="hud hud-strip"><span>CH 03</span><span>10:00</span><span>Game</span><span>Beta · iOS + Android</span></p>
+          <p class="hud">.field--slime</p>
+        </div>
+        <div class="card-copy">
+          <h2 class="shout card-name" id="card-f3">Green In Between</h2>
+          <p class="yell card-tag">It&rsquo;s just you and the cue.</p>
+          <p class="card-body">A nine-foot table, two thumbs, and nothing to tell you where the ball will go. Get down on the shot and stroke the cue yourself.</p>
+          <div class="card-links">
+            <a class="btn btn--crumb" href="#">Get the beta <span class="arrow" aria-hidden="true">&nearr;</span></a>
+            <a class="btn btn--outline" href="#">iPhone (TestFlight) <span class="arrow" aria-hidden="true">&nearr;</span></a>
+          </div>
+        </div>
+        <div class="card-media">
+          <figure>
+            <div class="sticker"><img src="../../brand/mark.svg" alt=""></div>
+            <figcaption class="hud">.sticker</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <ul class="card-rules">
+    <li><p class="hud">01 · One hue</p><p>A band takes one field colour and keeps it. The hud-strip, the buttons and the shadows all read from <code>--field</code>.</p></li>
+    <li><p class="hud">02 · Crumb text</p><p>Text on any bright field is crumb. Buttons on a field are <code>.btn--crumb</code> or <code>.btn--outline</code>.</p></li>
+    <li><p class="hud">03 · Hard cut</p><p>Bands meet at a 4px crumb rule. No fade, no overlap, no gradient between them.</p></li>
+    <li><p class="hud">04 · Flip the media</p><p>The art sits on the right, then the left, then the right. Phone art gets <code>.phone</code>.</p></li>
+  </ul>
+
+  <div class="card-dd">
+    <div>
+      <span class="chip card-do">Do</span>
+      <ul>
+        <li>Give a band one hue and keep it.</li>
+        <li>Set every word on it in crumb.</li>
+        <li>Cut to the next band with the 4px rule.</li>
+        <li>Flip the media side on every other channel.</li>
+      </ul>
+    </div>
+    <div>
+      <span class="chip card-dont">Don&rsquo;t</span>
+      <ul>
+        <li>Set ink text on a field.</li>
+        <li>Fade one band into the next.</li>
+        <li>Put two hues in one band.</li>
+        <li>Add a gradient. There are none.</li>
+      </ul>
+    </div>
+  </div>
+</div>

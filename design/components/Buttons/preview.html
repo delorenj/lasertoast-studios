@@ -1,0 +1,192 @@
+<!-- @dsCard group="Controls" height=1479 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  .card { background: var(--crumb); color: var(--ink); padding: 40px; font: var(--text-body); }
+  .card-kicker { margin: 0 0 var(--space-6); color: var(--ink-muted); }
+  .card-title { margin: 0 0 var(--space-2); }
+  .card-lede { margin: 0 0 var(--space-10); max-width: 62ch; color: var(--ink-muted); }
+  .card-section { margin: 0 0 var(--space-4); color: var(--ink-muted); }
+  .card-block { margin: 0 0 var(--space-10); }
+  .card-spec { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0 0 var(--space-10); padding: 0; list-style: none; }
+  .card-spec li { padding: 4px 10px; border: 2px solid var(--ink-muted); border-radius: var(--radius-sm); color: var(--ink-muted); }
+
+  /* specimen grid: three states per variant */
+  .card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6) var(--space-6); align-items: start; }
+  .card-cell { display: grid; gap: var(--space-2); justify-items: start; }
+  .card-cell .hud { color: var(--ink-muted); }
+  .card-cell .btn { max-width: 100%; }
+  .card-panel { padding: var(--space-6); margin: 0 0 var(--space-6); }
+  .card-panel .card-cell .hud { color: var(--crumb); }
+  .card-panel > .hud { margin: 0 0 var(--space-4); color: var(--crumb); }
+  .card-panel .card-grid + .card-grid { margin-top: var(--space-6); }
+  .card-arrows { display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: start; }
+
+  /* static specimens: force the hover / active look. Spans, not controls. */
+  .btn.card-hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--btn-shadow); }
+  .btn.card-active { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--btn-shadow); }
+  .btn--ghost.card-hover { box-shadow: 5px 5px 0 var(--laser); }
+  .btn--outline.card-hover { box-shadow: 5px 5px 0 var(--crumb); }
+  .btn.card-hover, .btn.card-active { cursor: default; }
+
+  .card-rules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); margin-top: var(--space-10); padding-top: var(--space-6); border-top: 3px solid var(--ink); }
+  .card-rules h3 { margin: 0 0 var(--space-2); }
+  .card-rules ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+  .card-rules li { font: var(--text-body); }
+  .card-do { color: var(--slime); }
+  .card-dont { color: var(--laser); }
+
+  @media (max-width: 800px) { .card-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); } }
+  @media (max-width: 560px) {
+    .card { padding: 24px; }
+    .card-panel { padding: var(--space-4); }
+    .card-rules { grid-template-columns: 1fr; }
+  }
+</style>
+<div class="card">
+  <p class="hud card-kicker">Lasertoast · Controls · Buttons</p>
+  <h2 class="yell card-title">Buttons</h2>
+  <p class="card-lede">Big, squishy, stuck on. Pill shape, hard offset shadow, label type. Hover lifts it. Press flattens it. Two frames, no easing.</p>
+
+  <ul class="card-spec hud">
+    <li>min-height 48</li>
+    <li>radius-pill</li>
+    <li>3px crumb border</li>
+    <li>label 13 / mono / caps</li>
+    <li>shadow 5px 5px 0</li>
+  </ul>
+
+  <section class="card-block" aria-labelledby="card-b-crumb">
+    <p class="hud card-section" id="card-b-crumb">On crumb · live left, forced states right</p>
+    <div class="card-grid">
+      <div class="card-cell">
+        <button class="btn" type="button">Get the beta</button>
+        <span class="hud">.btn · rest (live)</span>
+      </div>
+      <div class="card-cell">
+        <span class="btn card-hover" aria-hidden="true">Get the beta</span>
+        <span class="hud">.btn · hover · lifts 2px</span>
+      </div>
+      <div class="card-cell">
+        <span class="btn card-active" aria-hidden="true">Get the beta</span>
+        <span class="hud">.btn · active · shadow gone</span>
+      </div>
+      <div class="card-cell">
+        <button class="btn btn--ghost" type="button">Play the station ID</button>
+        <span class="hud">.btn--ghost · rest (live)</span>
+      </div>
+      <div class="card-cell">
+        <span class="btn btn--ghost card-hover" aria-hidden="true">Play the station ID</span>
+        <span class="hud">.btn--ghost · hover · laser shadow</span>
+      </div>
+      <div class="card-cell">
+        <span class="btn btn--ghost card-active" aria-hidden="true">Play the station ID</span>
+        <span class="hud">.btn--ghost · active</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="card-block" aria-labelledby="card-b-arrows">
+    <p class="hud card-section" id="card-b-arrows">Arrows · .arrow glyph, decorative, aria-hidden</p>
+    <div class="card-arrows">
+      <div class="card-cell">
+        <a class="btn" href="#">Get the beta <span class="arrow" aria-hidden="true">&nearr;</span></a>
+        <span class="hud">&nearr; leaves the site</span>
+      </div>
+      <div class="card-cell">
+        <a class="btn" href="#">What&rsquo;s on tonight <span class="arrow" aria-hidden="true">&darr;</span></a>
+        <span class="hud">&darr; scrolls this page</span>
+      </div>
+      <div class="card-cell">
+        <a class="btn btn--ghost" href="#">Next channel <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <span class="hud">&rarr; goes next</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="field field--laser card-panel" aria-labelledby="card-b-laser">
+    <p class="hud" id="card-b-laser">On a laser field · text is crumb</p>
+    <div class="card-grid">
+      <div class="card-cell">
+        <a class="btn btn--crumb" href="#">Get the beta <span class="arrow" aria-hidden="true">&nearr;</span></a>
+        <span class="hud">.btn--crumb · rest (live)</span>
+      </div>
+      <div class="card-cell">
+        <span class="btn btn--crumb card-hover" aria-hidden="true">Get the beta <span class="arrow">&nearr;</span></span>
+        <span class="hud">.btn--crumb · hover</span>
+      </div>
+      <div class="card-cell">
+        <span class="btn btn--crumb card-active" aria-hidden="true">Get the beta <span class="arrow">&nearr;</span></span>
+        <span class="hud">.btn--crumb · active</span>
+      </div>
+      <div class="card-cell">
+        <a class="btn btn--outline" href="#">iPhone beta <span class="arrow" aria-hidden="true">&nearr;</span></a>
+        <span class="hud">.btn--outline · rest (live)</span>
+      </div>
+      <div class="card-cell">
+        <span class="btn btn--outline card-hover" aria-hidden="true">iPhone beta <span class="arrow">&nearr;</span></span>
+        <span class="hud">.btn--outline · hover</span>
+      </div>
+      <div class="card-cell">
+        <span class="btn btn--outline card-active" aria-hidden="true">iPhone beta <span class="arrow">&nearr;</span></span>
+        <span class="hud">.btn--outline · active</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="field field--slime card-panel" aria-labelledby="card-b-slime">
+    <p class="hud" id="card-b-slime">On a slime field · text is crumb</p>
+    <div class="card-grid">
+      <div class="card-cell">
+        <a class="btn btn--crumb" href="#">Visit the tower <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <span class="hud">.btn--crumb · rest (live)</span>
+      </div>
+      <div class="card-cell">
+        <span class="btn btn--crumb card-hover" aria-hidden="true">Visit the tower <span class="arrow">&rarr;</span></span>
+        <span class="hud">.btn--crumb · hover</span>
+      </div>
+      <div class="card-cell">
+        <span class="btn btn--crumb card-active" aria-hidden="true">Visit the tower <span class="arrow">&rarr;</span></span>
+        <span class="hud">.btn--crumb · active</span>
+      </div>
+      <div class="card-cell">
+        <a class="btn btn--outline" href="#">Android beta <span class="arrow" aria-hidden="true">&nearr;</span></a>
+        <span class="hud">.btn--outline · rest (live)</span>
+      </div>
+      <div class="card-cell">
+        <span class="btn btn--outline card-hover" aria-hidden="true">Android beta <span class="arrow">&nearr;</span></span>
+        <span class="hud">.btn--outline · hover</span>
+      </div>
+      <div class="card-cell">
+        <span class="btn btn--outline card-active" aria-hidden="true">Android beta <span class="arrow">&nearr;</span></span>
+        <span class="hud">.btn--outline · active</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="card-rules">
+    <div>
+      <h3 class="hud card-do">Do</h3>
+      <ul>
+        <li>One butter button per screen. It is the point.</li>
+        <li>Switch to crumb or outline the moment the ground is a color.</li>
+        <li>Two words, three at most. Say what happens next.</li>
+        <li>Pick the arrow that tells the truth about where it goes.</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="hud card-dont">Don&rsquo;t</h3>
+      <ul>
+        <li>Put a butter button on laser. The shadow vanishes and so does the button.</li>
+        <li>Soften the shadow, blur it or fade it in. It is two frames.</li>
+        <li>Write &ldquo;Click here&rdquo;. They know.</li>
+        <li>Shrink one below 48px to fit a row. Wrap the row.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<script>
+  // Specimen sheet only: the demo links go nowhere.
+  document.querySelectorAll('.card a[href="#"]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); });
+  });
+</script>

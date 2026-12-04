@@ -1,0 +1,232 @@
+<!-- @dsCard group="Foundations" height=2133 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  .card { background: var(--crumb); color: var(--ink); padding: 40px; font: var(--text-body); }
+  .card *, .card *::before, .card *::after { box-sizing: border-box; }
+  .card-kicker { margin: 0 0 var(--space-6); color: var(--ink-muted); }
+  .card-h { margin: var(--space-10) 0 var(--space-4); display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); align-items: baseline; }
+  .card-h .heading { margin: 0; }
+  .card-h .caption { margin: 0; color: var(--ink-muted); }
+  .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--space-6); }
+  .card-swatch { display: grid; grid-template-rows: auto 1fr; }
+  .card-fill { min-height: 132px; padding: var(--space-4); display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-4); border: 2px solid var(--crust); border-radius: var(--radius-lg) var(--radius-lg) 0 0; }
+  .card-aa { font-family: var(--font-display); font-size: 48px; line-height: 0.9; margin: 0; }
+  .card-pair { margin: 0; }
+  .card-body { padding: var(--space-4); border: 2px solid var(--crust); border-top: 0; border-radius: 0 0 var(--radius-lg) var(--radius-lg); display: grid; gap: 6px; align-content: start; flex: 1; }
+  .card-body p { margin: 0; }
+  .card-token { color: var(--ink); }
+  .card-hex { color: var(--ink-muted); }
+  .card-note { color: var(--ink-muted); }
+  .card-art { display: flex; gap: var(--space-4); align-items: center; }
+  .card-art img { width: 48px; height: auto; flex: none; }
+  .card-bands { display: grid; }
+  .card-bands .field { padding: var(--space-4) var(--space-6); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-4); min-height: 76px; }
+  .card-bands .field:first-child { border-top: 4px solid var(--crumb); }
+  .card-bands .field:last-child { border-bottom: 4px solid var(--crumb); }
+  .card-band-name { font-family: var(--font-display); font-size: 36px; line-height: 1; text-transform: uppercase; margin: 0; }
+  .card-bands .hud { margin: 0; }
+  .card-dd { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); margin-top: var(--space-10); }
+  .card-dd > div { padding: var(--space-4) var(--space-6); border: 2px solid var(--crust); border-radius: var(--radius-lg); }
+  .card-dd h3 { margin: 0 0 var(--space-2); }
+  .card-dd ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; }
+  .card-do h3 { color: var(--slime); }
+  .card-dont h3 { color: var(--laser); }
+  @media (max-width: 560px) {
+    .card { padding: 24px; }
+    .card-dd { grid-template-columns: 1fr; }
+    .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+    .card-fill { min-height: 112px; padding: var(--space-2) 12px; }
+    .card-body { padding: 12px; }
+    .card-aa { font-size: 40px; }
+    .card-band-name { font-size: 28px; }
+  }
+</style>
+<div class="card">
+  <p class="hud card-kicker">Lasertoast · Foundations · Colors</p>
+
+  <div class="card-h"><h2 class="heading">Identity</h2><p class="caption">Most screens show both.</p></div>
+  <div class="card-grid">
+    <div class="card-swatch">
+      <div class="card-fill" style="background:var(--butter);color:var(--crumb)">
+        <p class="card-aa">Aa</p>
+        <p class="hud card-pair">crumb on butter<br>12.9:1</p>
+      </div>
+      <div class="card-body">
+        <p class="hud card-token">--butter</p>
+        <p class="hud card-hex">#ffd23f</p>
+        <p class="caption card-note">The brand colour. Primary buttons, hero fields, the wordmark highlight.</p>
+      </div>
+    </div>
+    <div class="card-swatch">
+      <div class="card-fill" style="background:var(--laser);color:var(--crumb)">
+        <p class="card-aa">Aa</p>
+        <p class="hud card-pair">crumb on laser<br>5.3:1</p>
+      </div>
+      <div class="card-body">
+        <p class="hud card-token">--laser</p>
+        <p class="hud card-hex">#ff2e88</p>
+        <p class="caption card-note">Second hue. Hard offset shadows, highlights. As text on crumb, 5.3:1.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-h"><h2 class="heading">Accents</h2><p class="caption">Sparing. Each one has a job.</p></div>
+  <div class="card-grid">
+    <div class="card-swatch">
+      <div class="card-fill" style="background:var(--slime);color:var(--crumb)">
+        <p class="card-aa">Aa</p>
+        <p class="hud card-pair">crumb on slime<br>14.4:1</p>
+      </div>
+      <div class="card-body">
+        <p class="hud card-token">--slime</p>
+        <p class="hud card-hex">#7cff4f</p>
+        <p class="caption card-note">Success, unlocks, "you're in".</p>
+      </div>
+    </div>
+    <div class="card-swatch">
+      <div class="card-fill" style="background:var(--zap);color:var(--crumb)">
+        <p class="card-aa">Aa</p>
+        <p class="hud card-pair">crumb on zap<br>12.3:1</p>
+      </div>
+      <div class="card-body">
+        <p class="hud card-token">--zap</p>
+        <p class="hud card-hex">#2ee6ff</p>
+        <p class="caption card-note">Links and focus rings. The rare cold flash. 12.3:1 on crumb.</p>
+      </div>
+    </div>
+    <div class="card-swatch">
+      <div class="card-fill" style="background:var(--toast);color:var(--crumb)">
+        <p class="card-aa">Aa</p>
+        <p class="hud card-pair">crumb on toast<br>9:1</p>
+      </div>
+      <div class="card-body">
+        <p class="hud card-token">--toast</p>
+        <p class="hud card-hex">#e8a85c</p>
+        <p class="caption card-note">Warm relief tint. Tags, secondary chips, Chewy.</p>
+      </div>
+    </div>
+    <div class="card-swatch">
+      <div class="card-fill" style="background:var(--toast-dark);color:var(--crumb)">
+        <p class="card-aa">Aa</p>
+        <p class="hud card-pair">crumb on toast-dark<br>5.5:1</p>
+      </div>
+      <div class="card-body">
+        <p class="hud card-token">--toast-dark</p>
+        <p class="hud card-hex">#c9772f</p>
+        <p class="caption card-note">Third doneness step. Crunchy, and well-done toast.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-h"><h2 class="heading">Neutrals</h2><p class="caption">The room the party happens in.</p></div>
+  <div class="card-grid">
+    <div class="card-swatch">
+      <div class="card-fill" style="background:var(--crumb);color:var(--ink)">
+        <p class="card-aa">Aa</p>
+        <p class="hud card-pair">ink on crumb<br>17.3:1</p>
+      </div>
+      <div class="card-body">
+        <p class="hud card-token">--crumb</p>
+        <p class="hud card-hex">#17120e</p>
+        <p class="caption card-note">Page ground, and the text colour on every bright field.</p>
+      </div>
+    </div>
+    <div class="card-swatch">
+      <div class="card-fill" style="background:var(--crust);color:var(--ink)">
+        <p class="card-aa">Aa</p>
+        <p class="hud card-pair">ink on crust<br>14.8:1</p>
+      </div>
+      <div class="card-body">
+        <p class="hud card-token">--crust</p>
+        <p class="hud card-hex">#2a201a</p>
+        <p class="caption card-note">Raised surfaces. Cards, sheets, input wells. Muted ink holds 7:1 here.</p>
+      </div>
+    </div>
+    <div class="card-swatch">
+      <div class="card-fill" style="background:var(--ink);color:var(--crumb)">
+        <p class="card-aa">Aa</p>
+        <p class="hud card-pair">crumb on ink<br>17.3:1</p>
+      </div>
+      <div class="card-body">
+        <p class="hud card-token">--ink</p>
+        <p class="hud card-hex">#fff6e0</p>
+        <p class="caption card-note">Primary text and icons on crumb and crust.</p>
+      </div>
+    </div>
+    <div class="card-swatch">
+      <div class="card-fill" style="background:var(--ink-muted);color:var(--crumb)">
+        <p class="card-aa">Aa</p>
+        <p class="hud card-pair">ink-muted on crumb<br>8.1:1</p>
+      </div>
+      <div class="card-body">
+        <p class="hud card-token">--ink-muted</p>
+        <p class="hud card-hex">#b8a99a</p>
+        <p class="caption card-note">Secondary text, captions, metadata.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-h"><h2 class="heading">Illustration only</h2><p class="caption">Never text. Never a field.</p></div>
+  <div class="card-grid">
+    <div class="card-swatch">
+      <div class="card-fill" style="background:var(--alien);color:var(--crumb)">
+        <p class="card-aa">&nbsp;</p>
+        <p class="hud card-pair">no text pairing</p>
+      </div>
+      <div class="card-body">
+        <div class="card-art">
+          <img src="../../brand/alien.svg" alt="">
+          <div>
+            <p class="hud card-token">--alien</p>
+            <p class="hud card-hex">#968ab0</p>
+          </div>
+        </div>
+        <p class="caption card-note">The station alien's skin.</p>
+      </div>
+    </div>
+    <div class="card-swatch">
+      <div class="card-fill" style="background:var(--crust-brown);color:var(--ink)">
+        <p class="card-aa">&nbsp;</p>
+        <p class="hud card-pair">no text pairing</p>
+      </div>
+      <div class="card-body">
+        <div class="card-art">
+          <img src="../../brand/toast.svg" alt="">
+          <div>
+            <p class="hud card-token">--crust-brown</p>
+            <p class="hud card-hex">#6b4216</p>
+          </div>
+        </div>
+        <p class="caption card-note">The toast's crust outline and wood grain.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-h"><h2 class="heading">Channel fields</h2><p class="caption">One hue owns the whole band. Text on a field is crumb.</p></div>
+  <div class="card-bands">
+    <div class="field field--laser"><p class="card-band-name">Gruvato</p><p class="hud hud-strip"><span>CH 01</span><span>8:00</span><span>.field--laser</span></p></div>
+    <div class="field field--zap"><p class="card-band-name">Tower of Lost Things</p><p class="hud hud-strip"><span>CH 02</span><span>9:00</span><span>.field--zap</span></p></div>
+    <div class="field field--slime"><p class="card-band-name">Green In Between</p><p class="hud hud-strip"><span>CH 03</span><span>10:00</span><span>.field--slime</span></p></div>
+    <div class="field field--butter"><p class="card-band-name">Thermite</p><p class="hud hud-strip"><span>CH 04</span><span>11:59</span><span>.field--butter</span></p></div>
+    <div class="field field--toast"><p class="card-band-name">No channel yet</p><p class="hud hud-strip"><span>CH --</span><span>--:--</span><span>.field--toast</span></p></div>
+  </div>
+
+  <div class="card-dd">
+    <div class="card-do">
+      <h3 class="hud">Do</h3>
+      <ul class="caption">
+        <li>Set text on any bright field in crumb.</li>
+        <li>Fill with one hue at full strength. Flat.</li>
+        <li>Pair a shape with the colour. Laser and slime differ in lightness for a reason.</li>
+      </ul>
+    </div>
+    <div class="card-dont">
+      <h3 class="hud">Don't</h3>
+      <ul class="caption">
+        <li>Put ink on laser. It scrapes 3.3:1.</li>
+        <li>Blend two hues. There are no gradients.</li>
+        <li>Set text in alien or crust-brown. They are paint.</li>
+      </ul>
+    </div>
+  </div>
+</div>

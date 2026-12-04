@@ -1,0 +1,119 @@
+<!-- @dsCard group="Foundations" height=1746 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  .card { background: var(--crumb); color: var(--ink); padding: 40px; font: var(--text-body); }
+  .card *, .card *::before, .card *::after { box-sizing: border-box; }
+  .card-kicker { margin: 0 0 var(--space-6); color: var(--ink-muted); }
+  .card-h { margin: var(--space-10) 0 var(--space-4); display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); align-items: baseline; }
+  .card-h .heading { margin: 0; }
+  .card-h .caption { margin: 0; color: var(--ink-muted); }
+  .card-fams { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-4); }
+  .card-fam { padding: var(--space-4); border: 2px solid var(--crust); border-radius: var(--radius-lg); display: grid; gap: var(--space-2); align-content: start; }
+  .card-fam p { margin: 0; }
+  .card-fam .card-aa { font-size: 64px; line-height: 1; }
+  .card-fam .card-muted, .card-meta { color: var(--ink-muted); }
+  .card-scale { border-top: 3px solid var(--ink); }
+  .card-row { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: var(--space-6); align-items: center; padding: var(--space-6) 0; border-bottom: 3px solid var(--ink); }
+  .card-row .card-meta { display: grid; gap: 4px; }
+  .card-row .card-meta p { margin: 0; }
+  .card-row .card-meta .card-cls { color: var(--ink); }
+  .card-spec { min-width: 0; }
+  .card-spec > * { margin: 0; }
+  .card-billboard { margin-top: var(--space-4); padding: var(--space-10) var(--space-6); display: grid; gap: var(--space-4); }
+  .card-billboard .shout { font-size: clamp(64px, 16vw, 168px); }
+  .card-billboard .hud { margin: 0; }
+  .card-bb-note { margin-top: var(--space-4); color: var(--ink-muted); }
+  .card-dd { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); margin-top: var(--space-10); }
+  .card-dd > div { padding: var(--space-4) var(--space-6); border: 2px solid var(--crust); border-radius: var(--radius-lg); }
+  .card-dd h3 { margin: 0 0 var(--space-2); }
+  .card-dd ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; }
+  .card-do h3 { color: var(--slime); }
+  .card-dont h3 { color: var(--laser); }
+  @media (max-width: 560px) {
+    .card { padding: 24px; }
+    .card-fams { grid-template-columns: 1fr; }
+    .card-row { grid-template-columns: 1fr; gap: var(--space-2); }
+    .card-dd { grid-template-columns: 1fr; }
+    .card-billboard { padding: var(--space-6) var(--space-4); }
+  }
+</style>
+<div class="card">
+  <p class="hud card-kicker">Lasertoast · Foundations · Type</p>
+
+  <div class="card-h"><h2 class="heading">Three families</h2><p class="caption">All free, all from Google Fonts.</p></div>
+  <div class="card-fams">
+    <div class="card-fam">
+      <p class="card-aa" style="font-family:var(--font-display)">Aa</p>
+      <p class="hud">Anton</p>
+      <p class="hud card-muted">--font-display</p>
+      <p class="caption card-muted">Poster type. Shout and yell.</p>
+    </div>
+    <div class="card-fam">
+      <p class="card-aa" style="font-family:var(--font-sans);font-weight:700">Aa</p>
+      <p class="hud">Space Grotesk</p>
+      <p class="hud card-muted">--font-sans</p>
+      <p class="caption card-muted">Everything you read.</p>
+    </div>
+    <div class="card-fam">
+      <p class="card-aa" style="font-family:var(--font-mono);font-weight:700">Aa</p>
+      <p class="hud">Space Mono</p>
+      <p class="hud card-muted">--font-mono</p>
+      <p class="caption card-muted">Labels. Uppercase, tracked.</p>
+    </div>
+  </div>
+
+  <div class="card-h"><h2 class="heading">The scale</h2><p class="caption">Six steps. Set live with the real classes.</p></div>
+  <div class="card-scale">
+    <div class="card-row">
+      <div class="card-meta"><p class="hud card-cls">.shout</p><p class="hud">--text-shout</p><p class="caption">Anton 72 / 0.92</p></div>
+      <div class="card-spec"><p class="shout">What's on</p></div>
+    </div>
+    <div class="card-row">
+      <div class="card-meta"><p class="hud card-cls">.yell</p><p class="hud">--text-yell</p><p class="caption">Anton 40 / 1, clamps 32 to 56</p></div>
+      <div class="card-spec"><p class="yell">Play along. Mute the drums.</p></div>
+    </div>
+    <div class="card-row">
+      <div class="card-meta"><p class="hud card-cls">.heading</p><p class="hud">--text-heading</p><p class="caption">Space Grotesk 700 22 / 28</p></div>
+      <div class="card-spec"><p class="heading">Previously on Green In Between</p></div>
+    </div>
+    <div class="card-row">
+      <div class="card-meta"><p class="hud card-cls">.body</p><p class="hud">--text-body</p><p class="caption">Space Grotesk 400 16 / 24</p></div>
+      <div class="card-spec"><p class="body" style="max-width:60ch">A drummer takes the drums out of the song. Then puts them back. Then takes them out again.</p></div>
+    </div>
+    <div class="card-row">
+      <div class="card-meta"><p class="hud card-cls">.caption</p><p class="hud">--text-caption</p><p class="caption">Space Grotesk 500 13 / 18, ink-muted</p></div>
+      <div class="card-spec"><p class="caption" style="color:var(--ink-muted);max-width:60ch">Never held a cue? You will miss, a lot. If you can take that, get in.</p></div>
+    </div>
+    <div class="card-row">
+      <div class="card-meta"><p class="hud card-cls">.label / .hud</p><p class="hud">--text-label</p><p class="caption">Space Mono 700 12 / 16, uppercase, +0.08em</p></div>
+      <div class="card-spec"><p class="hud">Squishy &lt; Chewy &lt; Crunchy &lt; Charcoal</p></div>
+    </div>
+  </div>
+
+  <div class="card-h"><h2 class="heading">The billboard rule</h2><p class="caption">One .shout per screen. Huge, uppercase, on one field.</p></div>
+  <div class="field field--butter card-billboard" style="border-bottom:4px solid var(--crumb)">
+    <p class="hud hud-strip"><span>CH 00</span><span>Tonight</span><span>TV guide</span></p>
+    <h3 class="shout">What's on</h3>
+    <p class="body" style="margin:0;max-width:52ch">Two channels in beta. One coming soon. One making a noise we can't explain yet.</p>
+  </div>
+  <p class="hud card-bb-note">.shout · clamp(64px, 16vw, 168px) · line-height 0.88 · crumb on butter</p>
+
+  <div class="card-dd">
+    <div class="card-do">
+      <h3 class="hud">Do</h3>
+      <ul class="caption">
+        <li>Set one shout. Make it the loudest thing in the room.</li>
+        <li>Put every label, tag and button in mono caps.</li>
+        <li>Keep body copy in Space Grotesk at 16 or more.</li>
+      </ul>
+    </div>
+    <div class="card-dont">
+      <h3 class="hud">Don't</h3>
+      <ul class="caption">
+        <li>Stack two shouts. They will fight.</li>
+        <li>Set Anton below yell size.</li>
+        <li>Lowercase a label. It is a readout.</li>
+      </ul>
+    </div>
+  </div>
+</div>

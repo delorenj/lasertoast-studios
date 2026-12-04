@@ -12,6 +12,7 @@
   --alien: #968ab0; /* Illustration only: the station alien's skin. Never text, never a field. */
   --crust-brown: #6b4216; /* Illustration only: the toast crust outline and wood grain. */
   --toast-dark: #c9772f; /* Third doneness step (Crunchy) and well-done toast fills. Crumb text on it 5.5:1. */
+  --charcoal: #3a2618; /* Illustration only: the last doneness step, toast burnt to Charcoal. Never text, never a field. */
   --shadow-pop: 5px 5px 0 #ff2e88; /* Hard, offset, no blur. Primary buttons and hero cards. Never soft drop shadows. */
   --shadow-sticker: 10px 10px 0 #17120e; /* Media stuck onto a colored field: screenshots, phone frames, clips. Crumb, hard, no blur. */
   --shadow-card: 8px 8px 0 #fff6e0; /* A crumb card sitting on a colored field (the 'Previously on' facts card). */

@@ -4,7 +4,7 @@ type Pt = { x: number; y: number };
 
 const LEVELS = ['Squishy', 'Chewy', 'Crunchy', 'Charcoal'] as const;
 const THRESHOLDS = [0, 160, 560, 1150]; // scorch length, toast-svg units
-const BREAD = ['#ffd23f', '#e8a85c', '#c9772f', '#3a2618'];
+const BREAD = ['var(--butter)', 'var(--toast)', 'var(--toast-dark)', 'var(--charcoal)'];
 
 export function initHero() {
   const hero = document.querySelector<HTMLElement>('[data-hero]');

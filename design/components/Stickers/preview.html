@@ -1,0 +1,127 @@
+<!-- @dsCard group="Controls" height=1816 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  .card { background: var(--crumb); color: var(--ink); padding: 40px; font: var(--text-body); }
+  .card-kicker { margin: 0 0 var(--space-6); color: var(--ink-muted); }
+  .card-title { margin: 0 0 var(--space-2); }
+  .card-lede { margin: 0 0 var(--space-10); max-width: 62ch; color: var(--ink-muted); }
+  .card-panel { padding: var(--space-10) var(--space-10) var(--space-10) var(--space-6); margin: 0 0 var(--space-6); }
+  .card-panel > .hud:first-child { margin: 0 0 var(--space-6); }
+  .card-cap { margin: var(--space-4) 0 0; color: var(--crumb); }
+
+  .card-stage { display: grid; grid-template-columns: minmax(0, 1fr) 200px; gap: var(--space-10); align-items: start; }
+  .card-media { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: var(--crumb); padding: var(--space-6); }
+  .card-screen { aspect-ratio: 9 / 18; display: grid; align-content: center; justify-items: center; gap: var(--space-4); padding: var(--space-4); background: var(--crumb); color: var(--ink); text-align: center; }
+  .card-screen img { width: 70%; height: auto; }
+  .card-screen p { margin: 0; }
+  .card-phone { width: 200px; }
+
+  .card-facts-wrap { max-width: 560px; }
+  .card-boings { display: flex; flex-wrap: wrap; gap: var(--space-6) var(--space-10); padding: var(--space-4) var(--space-4) 0; }
+  .card-boing-cell { width: 110px; }
+
+  .card-rules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); margin-top: var(--space-10); padding-top: var(--space-6); border-top: 3px solid var(--ink); }
+  .card-rules h3 { margin: 0 0 var(--space-2); }
+  .card-rules ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+  .card-do { color: var(--slime); }
+  .card-dont { color: var(--laser); }
+
+  @media (max-width: 700px) {
+    .card-stage { grid-template-columns: 1fr; }
+    .card-phone { justify-self: start; }
+  }
+  @media (max-width: 560px) {
+    .card { padding: 24px; }
+    .card-panel { padding: var(--space-6) var(--space-6) var(--space-6) var(--space-4); }
+    .card-media { padding: var(--space-4); }
+    .card-boing-cell { width: 84px; }
+    .card-boings { gap: var(--space-6); }
+    .card-rules { grid-template-columns: 1fr; }
+  }
+</style>
+<div class="card">
+  <p class="hud card-kicker">Lasertoast · Controls · Stickers</p>
+  <h2 class="yell card-title">Stickers</h2>
+  <p class="card-lede">Things stuck onto a colored field. Hard crumb shadow, thick crumb border, no blur. Media gets a sticker. Facts get a card. Mascots get poked.</p>
+
+  <section class="field field--laser card-panel" aria-labelledby="card-s-media">
+    <p class="hud" id="card-s-media">.sticker · landscape. .sticker.phone · portrait. Shadow is crumb, 10px, no blur.</p>
+    <div class="card-stage">
+      <div>
+        <div class="sticker">
+          <img class="card-media" src="../../brand/wordmark-on-crumb.svg" alt="The Lasertoast wordmark, standing in for a screenshot">
+        </div>
+        <p class="hud card-cap">.sticker · 4px crumb border · radius-lg</p>
+      </div>
+      <div class="card-phone">
+        <div class="sticker phone">
+          <div class="card-screen">
+            <img src="../../brand/alien.svg" alt="">
+            <p class="hud" style="color: var(--butter)">No drums</p>
+            <p class="caption" style="color: var(--ink-muted)">Not sure where the one is. Tap it.</p>
+          </div>
+        </div>
+        <p class="hud card-cap">.sticker.phone · 8px border · radius 36</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="field field--zap card-panel" aria-labelledby="card-s-facts">
+    <p class="hud" id="card-s-facts">.facts · a crumb card on a field. Head takes the field color.</p>
+    <div class="card-facts-wrap">
+      <div class="facts">
+        <p class="hud facts-head">Previously on Tower of Lost Things</p>
+        <ul>
+          <li>For ages 3 to 5. One tiny game per floor, one spoken instruction, no reading.</li>
+          <li>Win a floor, open a prize box. Prizes include a very royal potato and a suspiciously fancy duck.</li>
+          <li>Cack hugs every lamp he meets. Just in case.</li>
+          <li>No ads. No accounts. No chat. No lives. No countdowns.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="hud card-cap" style="margin-top: var(--space-10)">.facts · .facts-head · li gets a square bullet in --field</p>
+  </section>
+
+  <section class="field field--slime card-panel" aria-labelledby="card-s-boing">
+    <p class="hud" id="card-s-boing">.boing · a sticker you poke. Set --i per item: it tilts 7 degrees a step and bobs out of phase.</p>
+    <div class="card-boings">
+      <div class="card-boing-cell"><button type="button" class="boing" style="--i:0" aria-label="Poke: the toast"><img src="../../brand/toast.svg" alt=""></button></div>
+      <div class="card-boing-cell"><button type="button" class="boing" style="--i:1" aria-label="Poke: the station alien"><img src="../../brand/alien.svg" alt=""></button></div>
+      <div class="card-boing-cell"><button type="button" class="boing" style="--i:2" aria-label="Poke: the toast, again"><img src="../../brand/toast.svg" alt=""></button></div>
+      <div class="card-boing-cell"><button type="button" class="boing" style="--i:3" aria-label="Poke: the station alien, again"><img src="../../brand/alien.svg" alt=""></button></div>
+      <div class="card-boing-cell"><button type="button" class="boing" style="--i:4" aria-label="Poke: the toast, once more"><img src="../../brand/toast.svg" alt=""></button></div>
+    </div>
+    <p class="hud card-cap">--i: 0 · 1 · 2 · 3 · 4 · live, poke one</p>
+  </section>
+
+  <div class="card-rules">
+    <div>
+      <h3 class="hud card-do">Do</h3>
+      <ul>
+        <li>Stick media on a field and give it the crumb shadow.</li>
+        <li>Put facts on a card. Four lines is plenty.</li>
+        <li>Make every mascot pokeable. Give it a label that says so.</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="hud card-dont">Don&rsquo;t</h3>
+      <ul>
+        <li>Soften the shadow. It is a hard crumb offset or nothing.</li>
+        <li>Stick a sticker on crumb. It needs a field to sit on.</li>
+        <li>Boing anything the reader did not touch.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<script>
+  document.querySelectorAll('.card .boing').forEach(function (b) {
+    b.addEventListener('click', function () {
+      b.classList.remove('is-boing');
+      void b.offsetWidth;
+      b.classList.add('is-boing');
+    });
+    b.addEventListener('animationend', function (e) {
+      if (e.animationName.indexOf('boing') !== -1) b.classList.remove('is-boing');
+    });
+  });
+</script>

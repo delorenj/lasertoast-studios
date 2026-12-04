@@ -1,0 +1,177 @@
+<!-- @dsCard group="Brand" height=1782 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  .card { background: var(--crumb); color: var(--ink); padding: 40px; display: grid; gap: var(--space-10); }
+  .card-kicker { margin: 0; color: var(--ink-muted); }
+  .card-sec { display: grid; gap: var(--space-4); }
+  .card-h { margin: 0; font: var(--text-heading); }
+  .card-cap { margin: 0; color: var(--ink-muted); }
+  .card-row { display: grid; gap: var(--space-6); align-items: start; }
+  .card-row--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .card-row--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card-spec { display: grid; gap: var(--space-2); align-content: start; min-width: 0; }
+  .card-panel { display: grid; place-items: center; padding: var(--space-6); min-width: 0; }
+  .card-panel--crumb { background: var(--crumb); border: 3px solid var(--crust); }
+  .card-panel--bare { padding: 0; }
+  .card-panel img { width: 100%; height: auto; }
+  .card-panel--lockup { padding: var(--space-6) var(--space-4); }
+  .card-panel--lockup img { width: 100%; }
+
+  .card-clear { position: relative; width: calc(var(--L) * 1.518); padding: calc(var(--L) * 0.259); border: 2px dashed var(--zap); background: var(--crumb); }
+  .card-clear--lockup { width: calc(var(--L) * 1.268); padding: calc(var(--L) * 0.134); }
+  .card-clear img { width: var(--L); height: auto; outline: 2px solid var(--crust); }
+  .card-clear .card-x { position: absolute; left: 0; top: 0; width: calc(var(--L) * 0.259); height: auto; outline: 2px solid var(--zap); background: var(--crumb); }
+  .card-clear--lockup .card-x { width: calc(var(--L) * 0.134); }
+  .card-clearwrap { display: grid; gap: var(--space-6); align-content: start; }
+  .card-clearwrap > div { display: grid; gap: var(--space-2); justify-items: start; }
+
+  .card-min { display: grid; gap: var(--space-4); align-content: start; }
+  .card-minrow { display: flex; align-items: flex-end; gap: var(--space-6); flex-wrap: wrap; }
+  .card-minrow > div { display: grid; gap: var(--space-2); }
+  .card-minrow img { height: auto; }
+  .card-rules { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+  .card-rules li { display: flex; gap: var(--space-4); align-items: baseline; border-top: 2px solid var(--crust); padding-top: var(--space-2); }
+  .card-rules .hud { color: var(--butter); min-width: 13ch; }
+
+  .card-wrong { position: relative; display: grid; place-items: center; height: 150px; overflow: hidden; background: var(--crumb); border: 3px solid var(--crust); }
+  .card-wrong img, .card-wrong svg.card-bg { display: block; }
+  .card-wrong .stamp { position: absolute; right: var(--space-2); top: var(--space-2); background: var(--crumb); z-index: 2; }
+  .card-wrong--recolor img { width: 120px; filter: hue-rotate(160deg) saturate(1.6); }
+  .card-wrong--stretch img { width: 200px; height: 60px; max-width: none; }
+  .card-wrong--busy svg.card-bg { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; }
+  .card-wrong--busy img { position: relative; width: 120px; z-index: 1; }
+
+  .card-dd { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); border-top: 3px solid var(--ink); padding-top: var(--space-6); }
+  .card-dd ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+  .card-dd .hud { margin: 0 0 var(--space-2); }
+  .card-do { color: var(--slime); }
+  .card-dont { color: var(--laser); }
+
+  @media (max-width: 860px) {
+    .card-row--3 { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 700px) {
+    .card-row--2, .card-dd { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 560px) {
+    .card { padding: 24px; }
+    .card-clear--lockup { --L: 240px !important; }
+  }
+</style>
+<div class="card">
+  <p class="hud card-kicker">Lasertoast · Brand · Wordmark</p>
+
+  <section class="card-sec" aria-labelledby="wm-stacked">
+    <h2 class="card-h" id="wm-stacked">Stacked wordmark</h2>
+    <p class="card-cap caption">LASER over T-toast-AST over STUDIOS. The toast is the O. Type is outlined, so no font has to load.</p>
+    <div class="card-row card-row--3">
+      <div class="card-spec">
+        <div class="card-panel card-panel--crumb"><img src="../../brand/wordmark.svg" alt="Lasertoast Studios wordmark, cream on crumb"></div>
+        <p class="hud card-cap">wordmark.svg · on crumb</p>
+      </div>
+      <div class="card-spec">
+        <div class="card-panel field field--butter"><img src="../../brand/wordmark-crumb.svg" alt="Lasertoast Studios wordmark, crumb on butter"></div>
+        <p class="hud card-cap">wordmark-crumb.svg · on butter</p>
+      </div>
+      <div class="card-spec">
+        <div class="card-panel field field--laser"><img src="../../brand/wordmark-on-crumb.svg" alt="Lasertoast Studios wordmark in its crumb box, on laser"></div>
+        <p class="hud card-cap">wordmark-on-crumb.svg · boxed, on laser</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card-sec" aria-labelledby="wm-lockup">
+    <h2 class="card-h" id="wm-lockup">Horizontal lockup</h2>
+    <p class="card-cap caption">One line, no STUDIOS. For headers, store badges and anywhere the stack will not fit.</p>
+    <div class="card-row card-row--2">
+      <div class="card-spec">
+        <div class="card-panel card-panel--crumb card-panel--lockup"><img src="../../brand/lockup.svg" alt="Lasertoast lockup, cream on crumb"></div>
+        <p class="hud card-cap">lockup.svg · on crumb</p>
+      </div>
+      <div class="card-spec">
+        <div class="card-panel card-panel--lockup field field--zap"><img src="../../brand/lockup-crumb.svg" alt="Lasertoast lockup, crumb on zap"></div>
+        <p class="hud card-cap">lockup-crumb.svg · on zap</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card-sec" aria-labelledby="wm-space">
+    <h2 class="card-h" id="wm-space">Clear space and minimum size</h2>
+    <div class="card-row card-row--2">
+      <div class="card-clearwrap">
+        <div>
+          <div class="card-clear" style="--L:180px">
+            <img src="../../brand/wordmark.svg" alt="Stacked wordmark inside its clear space">
+            <img class="card-x" src="../../brand/toast-plain.svg" alt="">
+          </div>
+          <p class="hud card-cap">Stacked · clear space = one toast width</p>
+        </div>
+        <div>
+          <div class="card-clear card-clear--lockup" style="--L:300px">
+            <img src="../../brand/lockup.svg" alt="Lockup inside its clear space">
+            <img class="card-x" src="../../brand/toast-plain.svg" alt="">
+          </div>
+          <p class="hud card-cap">Lockup · same unit</p>
+        </div>
+      </div>
+      <div class="card-min">
+        <ul class="card-rules body">
+          <li><span class="hud">Clear space</span><span>One toast width, on all four sides. Nothing enters it: no type, no edge, no alien.</span></li>
+          <li><span class="hud">Stacked min</span><span>120px wide. Below that, STUDIOS stops being legible.</span></li>
+          <li><span class="hud">Lockup min</span><span>160px wide.</span></li>
+          <li><span class="hud">Smaller</span><span>Use the mark. See the Toast card.</span></li>
+        </ul>
+        <div class="card-minrow">
+          <div><img src="../../brand/wordmark.svg" width="120" alt="Stacked wordmark at its minimum, 120px wide"><span class="hud card-cap">120px</span></div>
+          <div><img src="../../brand/lockup.svg" width="160" alt="Lockup at its minimum, 160px wide"><span class="hud card-cap">160px</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card-sec" aria-labelledby="wm-wrong">
+    <h2 class="card-h" id="wm-wrong">Misuse</h2>
+    <div class="card-row card-row--3">
+      <div class="card-spec">
+        <div class="card-wrong card-wrong--recolor"><span class="stamp">Wrong</span><img src="../../brand/wordmark.svg" alt="Wordmark with the toast recoloured, shown as a misuse"></div>
+        <p class="hud card-cap">Recoloured toast</p>
+      </div>
+      <div class="card-spec">
+        <div class="card-wrong card-wrong--stretch"><span class="stamp">Wrong</span><img src="../../brand/lockup.svg" alt="Lockup stretched out of proportion, shown as a misuse"></div>
+        <p class="hud card-cap">Stretched</p>
+      </div>
+      <div class="card-spec">
+        <div class="card-wrong card-wrong--busy">
+          <svg class="card-bg" viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="300" height="150" fill="#6b4216"/><circle cx="40" cy="40" r="46" fill="#7cff4f"/><rect x="90" y="-10" width="70" height="120" fill="#ff2e88" transform="rotate(18 125 50)"/>
+            <circle cx="220" cy="100" r="58" fill="#2ee6ff"/><rect x="20" y="96" width="120" height="30" fill="#ffd23f"/><circle cx="270" cy="20" r="26" fill="#e8a85c"/>
+          </svg>
+          <span class="stamp">Wrong</span>
+          <img src="../../brand/wordmark.svg" alt="Wordmark over a busy picture, shown as a misuse">
+        </div>
+        <p class="hud card-cap">Busy background</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card-dd" aria-label="Do and Don't">
+    <div>
+      <p class="hud card-do">Do</p>
+      <ul class="body">
+        <li>Use cream on crumb. Use crumb on a bright field.</li>
+        <li>Leave one toast width around it.</li>
+        <li>Scale it from the corner. Keep the proportions.</li>
+        <li>Use the boxed file when the ground is not yours.</li>
+      </ul>
+    </div>
+    <div>
+      <p class="hud card-dont">Don't</p>
+      <ul class="body">
+        <li>Recolour the toast. It is bread.</li>
+        <li>Add an outline, a glow or a drop shadow.</li>
+        <li>Stretch it, tilt it or squash it into a banner.</li>
+        <li>Put it on a photo or a pattern. Keep the ground flat.</li>
+      </ul>
+    </div>
+  </section>
+</div>

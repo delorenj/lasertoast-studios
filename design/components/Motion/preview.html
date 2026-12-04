@@ -1,0 +1,190 @@
+<!-- @dsCard group="Foundations" height=1683 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  .card { background: var(--crumb); color: var(--ink); padding: 40px; font: var(--text-body); }
+  .card *, .card *::before, .card *::after { box-sizing: border-box; }
+  .card-kicker { margin: 0 0 var(--space-6); color: var(--ink-muted); }
+  .card-muted { color: var(--ink-muted); }
+  .card-rule { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-6); align-items: end; padding-bottom: var(--space-6); }
+  .card-rule .yell { font-size: clamp(32px, 5vw, 48px); }
+  .card-rule p { margin: 0; }
+  .card-rule .yell + .body { margin-top: var(--space-2); color: var(--ink-muted); }
+  .card-rules { margin: 0 0 var(--space-10); padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-2); }
+  .card-rules .chip { color: var(--butter); }
+  .card-spec { border-top: 3px solid var(--ink); }
+  .card-item { padding: var(--space-6) 0; border-bottom: 3px solid var(--ink); display: grid; gap: var(--space-4); }
+  .card-meta { display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-6); align-items: baseline; }
+  .card-meta p { margin: 0; }
+  .card-meta .heading { flex: 1 1 100%; }
+  .card-demo { display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: center; }
+  .card-demo > .listing { width: 100%; }
+  .card-demo .listing { border: 2px solid var(--crust); }
+  .card-demo .listing .row { border-bottom: 0; }
+  .card-field { padding: var(--space-6); display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; border-top: 0; }
+  .card-poke { width: 112px; }
+  .card-poke .boing { width: 112px; }
+  .card-hint { margin: 0; }
+  .card-dd { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); margin-top: var(--space-10); }
+  .card-dd > div { padding: var(--space-4) var(--space-6); border: 2px solid var(--crust); border-radius: var(--radius-lg); }
+  .card-dd h3 { margin: 0 0 var(--space-2); }
+  .card-dd ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; }
+  .card-do h3 { color: var(--slime); }
+  .card-dont h3 { color: var(--laser); }
+  @media (max-width: 560px) {
+    .card { padding: 24px; }
+    .card-rule { grid-template-columns: 1fr; align-items: start; }
+    .card-rule .btn { justify-self: start; }
+    .card-dd { grid-template-columns: 1fr; }
+  }
+</style>
+<div class="card">
+  <p class="hud card-kicker">Lasertoast · Foundations · Motion</p>
+
+  <div class="card-rule">
+    <div>
+      <p class="yell">TV-native only.</p>
+      <p class="body">Hard cuts, never fades. A crawl, a laser, a flip. Everything holds still when you ask it to.</p>
+    </div>
+    <button type="button" class="btn btn--ghost" data-card-motion aria-pressed="false">Pause motion</button>
+  </div>
+  <ul class="card-rules">
+    <li class="chip">Hard cut, never a fade</li>
+    <li class="chip">Springs only on direct input</li>
+    <li class="chip">prefers-reduced-motion: still</li>
+    <li class="chip">html[data-motion="off"]: still</li>
+  </ul>
+
+  <div class="card-spec">
+    <section class="card-item" aria-labelledby="m-cut">
+      <div class="card-meta">
+        <h2 class="heading" id="m-cut">Hard cut</h2>
+        <p class="hud">--motion-cut</p>
+        <p class="hud card-muted">60ms steps(1)</p>
+        <p class="caption card-muted">Channel flips, hover fills, state swaps. Hover the row.</p>
+      </div>
+      <div class="card-demo">
+        <ol class="listing">
+          <li class="row row--zap">
+            <a class="row-link" href="#" onclick="return false">
+              <span class="row-time">9:00</span>
+              <span class="row-ch hud">CH 02</span>
+              <span class="row-main">
+                <span class="row-name">Tower of Lost Things</span>
+                <span class="row-log">A clay boy in a lampshade hat climbs a pile of everyone's lost junk to find his brother. His brother is a lamp.</span>
+              </span>
+              <span class="row-meta"><span class="chip">Game</span><span class="chip">Coming soon</span></span>
+              <span class="row-go" aria-hidden="true">&rarr;</span>
+            </a>
+          </li>
+        </ol>
+      </div>
+      <p class="hud card-muted card-hint">.listing .row-link:hover · fill snaps on, no transition</p>
+    </section>
+
+    <section class="card-item" aria-labelledby="m-press">
+      <div class="card-meta">
+        <h2 class="heading" id="m-press">Press</h2>
+        <p class="hud">--motion-press</p>
+        <p class="hud card-muted">80ms steps(2)</p>
+        <p class="caption card-muted">Two frames, like a cheap cartoon. Hover lifts, press drops flat.</p>
+      </div>
+      <div class="card-demo">
+        <button type="button" class="btn">Press me</button>
+        <span class="hud card-muted">.btn · on a crumb ground</span>
+      </div>
+      <div class="field field--slime card-field">
+        <button type="button" class="btn btn--crumb">Press me too</button>
+        <span class="hud">.btn--crumb · on a field</span>
+      </div>
+    </section>
+
+    <section class="card-item" aria-labelledby="m-boing">
+      <div class="card-meta">
+        <h2 class="heading" id="m-boing">Boing</h2>
+        <p class="hud">--motion-boing</p>
+        <p class="hud card-muted">520ms cubic-bezier(0.3, 1.8, 0.5, 1)</p>
+        <p class="caption card-muted">The one springy thing. A sticker you poke. Only on direct input.</p>
+      </div>
+      <div class="card-demo">
+        <div class="card-poke">
+          <button type="button" class="boing" style="--i:2" aria-label="Poke: a slice of toast" data-card-boing><img src="../../brand/toast.svg" alt=""></button>
+        </div>
+        <span class="hud card-muted">.boing + .is-boing · poke it</span>
+      </div>
+    </section>
+
+    <section class="card-item" aria-labelledby="m-crawl">
+      <div class="card-meta">
+        <h2 class="heading" id="m-crawl">Crawl</h2>
+        <p class="hud">--crawl-duration</p>
+        <p class="hud card-muted">48s linear, one loop</p>
+        <p class="caption card-muted">The ticker. Readable, never frantic. Runs at the real speed.</p>
+      </div>
+      <div class="crawl" role="region" aria-label="Ticker">
+        <div class="crawl-track">
+          <ul>
+            <li>Now showing: two betas and a maybe. One more in the oven.</li>
+            <li>Squishy &lt; Chewy &lt; Crunchy &lt; Charcoal</li>
+            <li>Liam is still a lamp</li>
+            <li>Mute the drums</li>
+            <li>No aim line. No power meter. No mercy.</li>
+            <li>Channel 4 is not responding</li>
+          </ul>
+          <ul aria-hidden="true">
+            <li>Now showing: two betas and a maybe. One more in the oven.</li>
+            <li>Squishy &lt; Chewy &lt; Crunchy &lt; Charcoal</li>
+            <li>Liam is still a lamp</li>
+            <li>Mute the drums</li>
+            <li>No aim line. No power meter. No mercy.</li>
+            <li>Channel 4 is not responding</li>
+          </ul>
+        </div>
+      </div>
+      <p class="hud card-muted card-hint">.crawl · .crawl-track · translateX(-50%) on a loop</p>
+    </section>
+  </div>
+
+  <div class="card-dd">
+    <div class="card-do">
+      <h3 class="hud">Do</h3>
+      <ul class="caption">
+        <li>Cut. A state change takes two frames or fewer.</li>
+        <li>Spring only when somebody pokes.</li>
+        <li>Stand still the moment someone asks.</li>
+      </ul>
+    </div>
+    <div class="card-dont">
+      <h3 class="hud">Don't</h3>
+      <ul class="caption">
+        <li>Fade. Nothing on a TV fades in politely.</li>
+        <li>Bounce on load. Nobody poked it.</li>
+        <li>Speed the crawl up. It is not an emergency.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var tog = document.querySelector('[data-card-motion]');
+    if (tog) tog.addEventListener('click', function () {
+      var off = root.getAttribute('data-motion') === 'off';
+      if (off) root.removeAttribute('data-motion'); else root.setAttribute('data-motion', 'off');
+      tog.setAttribute('aria-pressed', String(!off));
+      tog.textContent = off ? 'Pause motion' : 'Resume motion';
+    });
+    var b = document.querySelector('[data-card-boing]');
+    if (b) {
+      var done = function () { b.classList.remove('is-boing'); };
+      b.addEventListener('animationend', function (e) { if (e.animationName === 'boing') done(); });
+      b.addEventListener('click', function () {
+        if (reduce || root.getAttribute('data-motion') === 'off') return;
+        b.classList.remove('is-boing');
+        void b.offsetWidth;
+        b.classList.add('is-boing');
+        setTimeout(done, 700);
+      });
+    }
+  })();
+</script>

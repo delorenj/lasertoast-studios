@@ -3,7 +3,8 @@
   "name": "Lasertoast Studios",
   "namespace": "Lasertoast",
   "files": [
-    "tokens.css"
+    "tokens.css",
+    "lasertoast.css"
   ],
   "libraries": [],
   "components": [],

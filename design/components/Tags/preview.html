@@ -1,0 +1,160 @@
+<!-- @dsCard group="Controls" height=1984 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  .card { background: var(--crumb); color: var(--ink); padding: 40px; font: var(--text-body); }
+  .card-kicker { margin: 0 0 var(--space-6); color: var(--ink-muted); }
+  .card-title { margin: 0 0 var(--space-2); }
+  .card-lede { margin: 0 0 var(--space-10); max-width: 62ch; color: var(--ink-muted); }
+  .card-section { margin: 0 0 var(--space-4); color: var(--ink-muted); }
+  .card-block { margin: 0 0 var(--space-10); }
+  .card-row { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-6); align-items: center; }
+  .card-cell { display: grid; gap: var(--space-2); justify-items: start; min-width: 0; }
+  .card-cap { color: var(--ink-muted); }
+  .card-panel { padding: var(--space-6); margin: 0 0 var(--space-6); display: grid; gap: var(--space-4); }
+  .card-panel .card-cap { color: var(--crumb); }
+  .card-panel .hud-strip { margin: 0; }
+  .card-panel .hud-strip + .card-cap { margin: calc(var(--space-2) * -1) 0 0; }
+  .card-pairs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
+  .card-readouts { display: grid; gap: var(--space-2); margin: 0; }
+  .card-redact { display: inline-flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .card-stamps { display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: center; padding: var(--space-2) var(--space-2) 0; }
+  .card-use { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--space-4) var(--space-6); margin: 0; align-items: baseline; }
+  .card-use dt { color: var(--butter); }
+  .card-use dd { margin: 0; color: var(--ink-muted); }
+
+  .card-rules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); margin-top: var(--space-10); padding-top: var(--space-6); border-top: 3px solid var(--ink); }
+  .card-rules h3 { margin: 0 0 var(--space-2); }
+  .card-rules ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+  .card-do { color: var(--slime); }
+  .card-dont { color: var(--laser); }
+
+  @media (max-width: 700px) { .card-pairs, .card-use { grid-template-columns: 1fr; } .card-use { gap: var(--space-2); } .card-use dd { margin-bottom: var(--space-2); } }
+  @media (max-width: 560px) {
+    .card { padding: 24px; }
+    .card-panel { padding: var(--space-4); }
+    .card-rules { grid-template-columns: 1fr; }
+  }
+</style>
+<div class="card">
+  <p class="hud card-kicker">Lasertoast · Controls · Tags</p>
+  <h2 class="yell card-title">Tags</h2>
+  <p class="card-lede">Small mono labels that say what a thing is, where it airs and what you can&rsquo;t know yet. Nothing here is pressable.</p>
+
+  <section class="card-block" aria-labelledby="card-t-chip">
+    <p class="hud card-section" id="card-t-chip">.chip · on crumb, border follows the text color</p>
+    <div class="card-row">
+      <span class="chip">Game</span>
+      <span class="chip">App</span>
+      <span class="chip">Beta</span>
+      <span class="chip">Coming soon</span>
+      <span class="chip">Signal pending</span>
+    </div>
+    <div class="field field--zap card-panel" style="margin-top: var(--space-6)">
+      <div class="card-row">
+        <span class="chip">Game</span>
+        <span class="chip">Coming soon</span>
+      </div>
+      <span class="hud card-cap">.chip · on a zap field, inherits crumb</span>
+    </div>
+  </section>
+
+  <section class="card-block" aria-labelledby="card-t-hud">
+    <p class="hud card-section" id="card-t-hud">.hud · the readout. Color comes from where it sits.</p>
+    <div class="card-pairs">
+      <div class="card-readouts">
+        <p class="hud" style="margin:0">CH 00 · 12:41</p>
+        <p class="hud" style="margin:0; color: var(--ink-muted)">Doneness</p>
+        <p class="hud" style="margin:0; color: var(--zap)">Aim at the toast. Hold to fire.</p>
+        <p class="hud" style="margin:0; color: var(--slime)">On air</p>
+      </div>
+      <div class="card-readouts">
+        <p class="hud card-cap" style="margin:0">.hud · ink, default</p>
+        <p class="hud card-cap" style="margin:0">.hud · ink-muted, titles and captions</p>
+        <p class="hud card-cap" style="margin:0">.hud · zap, hints</p>
+        <p class="hud card-cap" style="margin:0">.hud · slime, you&rsquo;re in</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card-block" aria-labelledby="card-t-strip">
+    <p class="hud card-section" id="card-t-strip">.hud-strip · on a field. First cell ink, the rest crumb in the field color.</p>
+    <div class="field field--laser card-panel">
+      <p class="hud hud-strip"><span>CH 01</span><span>8:00</span><span>App</span><span>Android closed beta · US + UK</span></p>
+      <span class="hud card-cap">.field--laser · Gruvato</span>
+    </div>
+    <div class="field field--slime card-panel">
+      <p class="hud hud-strip"><span>CH 03</span><span>10:00</span><span>Game</span><span>Beta · iOS + Android</span></p>
+      <span class="hud card-cap">.field--slime · Green In Between</span>
+    </div>
+    <div class="field field--zap card-panel">
+      <p class="hud hud-strip"><span>CH 02</span><span>9:00</span><span>Game</span><span>Coming soon · iOS + Android</span></p>
+      <span class="hud card-cap">.field--zap · Tower of Lost Things</span>
+    </div>
+    <div class="field field--butter card-panel">
+      <p class="hud hud-strip"><span>CH 04</span><span>11:59</span><span>Game</span><span>Signal pending · No date. Don&rsquo;t ask.</span></p>
+      <span class="hud card-cap">.field--butter · Thermite</span>
+    </div>
+  </section>
+
+  <section class="card-block" aria-labelledby="card-t-outline">
+    <p class="hud card-section" id="card-t-outline">.hud-strip--outline · on crumb, set --field inline</p>
+    <div class="card-pairs">
+      <div class="card-cell">
+        <p class="hud hud-strip hud-strip--outline" style="--field: var(--laser)"><span>CH 01</span><span>8:00</span><span>App</span></p>
+        <span class="hud card-cap">--field: var(--laser)</span>
+      </div>
+      <div class="card-cell">
+        <p class="hud hud-strip hud-strip--outline" style="--field: var(--slime)"><span>CH 03</span><span>10:00</span><span>Game</span></p>
+        <span class="hud card-cap">--field: var(--slime)</span>
+      </div>
+      <div class="card-cell">
+        <p class="hud hud-strip hud-strip--outline" style="--field: var(--zap)"><span>CH 02</span><span>9:00</span><span>Game</span></p>
+        <span class="hud card-cap">--field: var(--zap)</span>
+      </div>
+      <div class="card-cell">
+        <p class="hud hud-strip hud-strip--outline"><span>CH 04</span><span>11:59</span><span>Game</span></p>
+        <span class="hud card-cap">no --field · falls back to butter</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="card-block" aria-labelledby="card-t-stamp">
+    <p class="hud card-section" id="card-t-stamp">.stamp · laser on crumb, tipped 2 degrees</p>
+    <div class="card-stamps">
+      <span class="stamp">[ Redacted ]</span>
+      <span class="stamp">Classified</span>
+      <span class="stamp">Not final</span>
+    </div>
+    <p class="hud" style="margin: var(--space-6) 0 var(--space-2); color: var(--ink-muted)">In a guide row, next to the line it replaces</p>
+    <div class="card-redact hud"><span class="stamp">[ Redacted ]</span> Signal pending</div>
+  </section>
+
+  <section class="card-block" aria-labelledby="card-t-use">
+    <p class="hud card-section" id="card-t-use">Which one</p>
+    <dl class="card-use">
+      <dt class="hud">.chip</dt><dd>A fact about a title. Kind, status. Sits in a row of two or three.</dd>
+      <dt class="hud">.hud</dt><dd>A readout or a caption. Clock, channel, hint, figure label.</dd>
+      <dt class="hud">.hud-strip</dt><dd>The header of a channel band. Always channel, time, kind, status in that order.</dd>
+      <dt class="hud">.stamp</dt><dd>What you are not allowed to know yet. One per row.</dd>
+    </dl>
+  </section>
+
+  <div class="card-rules" style="margin-top: 0">
+    <div>
+      <h3 class="hud card-do">Do</h3>
+      <ul>
+        <li>Pick the strip variant by the ground. Solid on a field, outline on crumb.</li>
+        <li>Keep tag copy to two words or a short readout.</li>
+        <li>Stamp the secret, then move on. The joke is already made.</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="hud card-dont">Don&rsquo;t</h3>
+      <ul>
+        <li>Make a chip into a button. It does nothing when you press it.</li>
+        <li>Stamp on a laser field. Laser on laser is a blank.</li>
+        <li>Write a sentence in a chip. That is a caption.</li>
+      </ul>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,159 @@
+<!-- @dsCard group="Controls" height=1211 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  .card { background: var(--crumb); color: var(--ink); padding: 40px; font: var(--text-body); }
+  .card-kicker { margin: 0 0 var(--space-6); color: var(--ink-muted); }
+  .card-title { margin: 0 0 var(--space-2); }
+  .card-lede { margin: 0 0 var(--space-10); max-width: 62ch; color: var(--ink-muted); }
+  .card-section { margin: 0 0 var(--space-4); color: var(--ink-muted); }
+  .card-block { margin: 0 0 var(--space-10); }
+  .card-note { margin: var(--space-4) 0 0; max-width: 62ch; color: var(--ink-muted); }
+  .card-panel { padding: var(--space-6); display: grid; gap: var(--space-4); justify-items: start; }
+  .card-panel .card-cap { color: var(--crumb); margin: 0; }
+  .card-badge { margin: 0; }
+  .card-mix-row { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-6); align-items: center; }
+
+  .card-meter-stage { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: var(--space-6); align-items: start; }
+  .card-toast { width: 110px; height: auto; }
+  .card-toast .card-bread { fill: var(--butter); }
+  .card-meter-info { display: grid; gap: var(--space-4); justify-items: start; min-width: 0; }
+  .card-meter-info .hud { margin: 0; }
+  .card-hint { color: var(--zap); min-height: 16px; }
+  .card-controls { display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-6); }
+  .card-controls .btn:disabled { transform: none; box-shadow: none; background: var(--crust); color: var(--ink-muted); border-color: var(--crust); cursor: not-allowed; }
+  .card-cooked { visibility: hidden; display: grid; gap: var(--space-2); justify-items: start; }
+  .card-cooked.is-on { visibility: visible; }
+  .card-cooked-line { margin: 0; font-family: var(--font-display); font-size: 28px; line-height: 1; color: var(--laser); }
+
+  .card-use { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--space-4) var(--space-6); margin: 0; align-items: baseline; }
+  .card-use dt { color: var(--butter); }
+  .card-use dd { margin: 0; color: var(--ink-muted); }
+
+  .card-rules { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); padding-top: var(--space-6); border-top: 3px solid var(--ink); }
+  .card-rules h3 { margin: 0 0 var(--space-2); }
+  .card-rules ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+  .card-do { color: var(--slime); }
+  .card-dont { color: var(--laser); }
+
+  @media (max-width: 560px) {
+    .card { padding: 24px; }
+    .card-panel { padding: var(--space-4); }
+    .card-meter-stage { grid-template-columns: 1fr; }
+    .card-toast { width: 80px; }
+    .card-use { grid-template-columns: 1fr; gap: var(--space-2); }
+    .card-use dd { margin-bottom: var(--space-2); }
+    .card-rules { grid-template-columns: 1fr; }
+  }
+</style>
+<div class="card">
+  <p class="hud card-kicker">Lasertoast · Controls · Toggles</p>
+  <h2 class="yell card-title">Toggles</h2>
+  <p class="card-lede">Two ways to pick a state. Both are live below. Poke them.</p>
+
+  <section class="card-block" aria-labelledby="card-g-mixer">
+    <p class="hud card-section" id="card-g-mixer">.mixer · pick one of a few channels, any time</p>
+    <div class="field field--laser card-panel">
+      <div class="card-mix-row">
+        <div class="mixer" role="group" aria-label="Try the three channels" data-card-mixer>
+          <button type="button" class="mixer-key is-on" data-mix="Full mix" aria-pressed="true">Full mix</button>
+          <button type="button" class="mixer-key" data-mix="No drums" aria-pressed="false">No drums</button>
+          <button type="button" class="mixer-key" data-mix="Drums only" aria-pressed="false">Drums only</button>
+        </div>
+        <p class="hud card-badge" aria-live="polite">Now playing · <span data-card-badge>Full mix</span></p>
+      </div>
+      <p class="hud card-cap">.mixer · .mixer-key · aria-pressed + .is-on, one at a time</p>
+    </div>
+    <p class="card-note">One song, three channels. Switch mid-bar. You don&rsquo;t lose your place. Buttons carry <code>aria-pressed</code>; the <code>.is-on</code> key goes slime with crumb text on any field.</p>
+  </section>
+
+  <section class="card-block" aria-labelledby="card-g-meter">
+    <p class="hud card-section" id="card-g-meter">.meter · show how far along a thing is. You don&rsquo;t press it.</p>
+    <div class="card-meter-stage">
+      <svg class="card-toast" viewBox="0 0 100 110" role="img" aria-label="A slice of toast. Its doneness is shown in the meter.">
+        <defs><clipPath id="card-slice"><circle cx="31" cy="34" r="25"/><circle cx="69" cy="34" r="25"/><rect x="14" y="34" width="72" height="72" rx="9"/></clipPath></defs>
+        <g fill="#6b4216"><circle cx="31" cy="34" r="29"/><circle cx="69" cy="34" r="29"/><rect x="10" y="34" width="80" height="76" rx="12"/></g>
+        <rect class="card-bread" x="0" y="0" width="100" height="110" clip-path="url(#card-slice)" data-card-bread/>
+      </svg>
+      <div class="card-meter-info">
+        <p class="hud" style="color: var(--ink-muted)">Doneness</p>
+        <ol class="meter" data-card-meter>
+          <li class="is-on">Squishy</li>
+          <li>Chewy</li>
+          <li>Crunchy</li>
+          <li>Charcoal</li>
+        </ol>
+        <p class="hud card-hint" data-card-hint aria-live="polite">Fresh slice. Go easy.</p>
+        <div class="card-controls">
+          <button class="btn" type="button" data-card-burn>Burn it more</button>
+        </div>
+        <div class="card-cooked" data-card-cooked>
+          <p class="card-cooked-line">Uh oh. Sh*t&rsquo;s cooked.</p>
+          <button class="btn btn--ghost" type="button" data-card-new>New slice</button>
+        </div>
+      </div>
+    </div>
+    <p class="hud" style="margin: var(--space-6) 0 0; color: var(--ink-muted)">.meter · li.is-on · one lit at a time, hue by step: butter, toast, toast-dark, laser</p>
+  </section>
+
+  <section class="card-block" aria-labelledby="card-g-use">
+    <p class="hud card-section" id="card-g-use">Which one</p>
+    <dl class="card-use">
+      <dt class="hud">.mixer</dt><dd>The reader chooses. Each key is a button, exactly one is on, and it changes the thing now.</dd>
+      <dt class="hud">.meter</dt><dd>The thing reports. It is a list, not a control. Something else moves it up, and something else resets it.</dd>
+    </dl>
+  </section>
+
+  <div class="card-rules">
+    <div>
+      <h3 class="hud card-do">Do</h3>
+      <ul>
+        <li>Name the keys after what you hear. Full mix. No drums.</li>
+        <li>Order a meter from soft to ruined. Squishy to Charcoal.</li>
+        <li>Give the worst step a line and a way back. New slice.</li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="hud card-dont">Don&rsquo;t</h3>
+      <ul>
+        <li>Use a meter as a menu. It is not pressable.</li>
+        <li>Rely on hue to tell the steps apart. The word is the label.</li>
+        <li>Use a mixer to send something. It switches. It does not submit.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<script>
+  (function () {
+    var mixer = document.querySelector('[data-card-mixer]');
+    var badge = document.querySelector('[data-card-badge]');
+    mixer.addEventListener('click', function (e) {
+      var key = e.target.closest('.mixer-key');
+      if (!key) return;
+      mixer.querySelectorAll('.mixer-key').forEach(function (k) {
+        var on = k === key;
+        k.classList.toggle('is-on', on);
+        k.setAttribute('aria-pressed', String(on));
+      });
+      badge.textContent = key.getAttribute('data-mix');
+    });
+
+    var steps = Array.prototype.slice.call(document.querySelectorAll('[data-card-meter] li'));
+    var bread = document.querySelector('[data-card-bread]');
+    var hint = document.querySelector('[data-card-hint]');
+    var cooked = document.querySelector('[data-card-cooked]');
+    var burn = document.querySelector('[data-card-burn]');
+    var fills = ['var(--butter)', 'var(--toast)', 'var(--toast-dark)', '#3a2618'];
+    var hints = ['Fresh slice. Go easy.', 'Chewy. Still fine.', 'Crunchy. Last chance.', 'Well. You did that.'];
+    var level = 0;
+    function set(n) {
+      level = n;
+      steps.forEach(function (li, i) { li.classList.toggle('is-on', i === n); });
+      bread.style.fill = fills[n];
+      hint.textContent = hints[n];
+      cooked.classList.toggle('is-on', n === 3);
+      burn.disabled = n === 3;
+    }
+    burn.addEventListener('click', function () { if (level < 3) set(level + 1); });
+    document.querySelector('[data-card-new]').addEventListener('click', function () { set(0); });
+  })();
+</script>

@@ -1,0 +1,195 @@
+<!-- @dsCard group="Brand" height=1407 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  .card { background: var(--crumb); color: var(--ink); padding: 40px; display: grid; gap: var(--space-10); }
+  .card-kicker { margin: 0; color: var(--ink-muted); }
+  .card-sec { display: grid; gap: var(--space-4); }
+  .card-h { margin: 0; font: var(--text-heading); }
+  .card-cap { margin: 0; color: var(--ink-muted); }
+  .card-two { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--space-6); align-items: start; }
+
+  .card-scene { overflow: hidden; background: var(--crumb); border: 3px solid var(--crust); border-radius: var(--radius-lg); }
+  .card-scene svg { width: 100%; height: auto; }
+  .card-legend { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-4); counter-reset: legend; }
+  .card-legend li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: var(--space-2); align-items: start; counter-increment: legend; }
+  .card-legend li::before { content: counter(legend); display: grid; place-items: center; width: 28px; height: 28px; background: var(--zap); color: var(--crumb); border-radius: 50%; font: var(--text-label); }
+  .card-legend strong { display: block; font: var(--text-heading); font-size: 17px; line-height: 22px; }
+
+  .card-sk-body { fill: var(--crumb); }
+  .card-skin { fill: var(--alien); }
+  .card-stalk-o { stroke: var(--crumb); stroke-width: 11; stroke-linecap: round; }
+  .card-stalk { stroke: var(--alien); stroke-width: 5; stroke-linecap: round; }
+  .card-bulb { fill: var(--slime); stroke: var(--crumb); stroke-width: 3.5; }
+  .card-white { fill: var(--ink); stroke: var(--crumb); stroke-width: 3.5; }
+  .card-pupil { fill: var(--crumb); }
+  .card-glint { fill: var(--ink); }
+  .card-lid { fill: var(--alien); }
+  .card-mouth { fill: none; stroke: var(--crumb); stroke-width: 4; stroke-linecap: round; }
+  .card-tongue { fill: var(--laser); stroke: var(--crumb); stroke-width: 3; }
+  .card-beam-o { stroke: var(--laser); stroke-width: 9; stroke-linecap: round; }
+  .card-beam-c { stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; }
+  .card-hit { fill: var(--ink); stroke: var(--laser); stroke-width: 4; }
+  .card-ring { fill: none; stroke: var(--zap); stroke-width: 2.5; stroke-dasharray: 5 4; }
+  .card-mk circle { fill: var(--zap); }
+  .card-mk text { fill: var(--crumb); font: 700 13px var(--font-mono); text-anchor: middle; dominant-baseline: central; }
+
+  .card-sizes { display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: flex-start; }
+  .card-size { display: grid; gap: var(--space-2); justify-items: start; }
+  .card-edge { position: relative; overflow: hidden; background: var(--crumb); border: 3px solid var(--crust); border-top: 6px solid var(--ink); padding: 0 var(--space-4); }
+  .card-edge img { position: relative; top: 0; transform: translateY(-12%); height: auto; }
+
+  .card-rules { padding: var(--space-6) var(--space-6) var(--space-10); }
+
+  .card-dd { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); border-top: 3px solid var(--ink); padding-top: var(--space-6); }
+  .card-dd ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+  .card-dd .hud { margin: 0 0 var(--space-2); }
+  .card-do { color: var(--slime); }
+  .card-dont { color: var(--laser); }
+
+  @media (max-width: 760px) { .card-two, .card-dd { grid-template-columns: 1fr; } }
+  @media (max-width: 560px) { .card { padding: 24px; } .card-rules { padding: var(--space-4) var(--space-4) var(--space-6); } }
+</style>
+<div class="card">
+  <p class="hud card-kicker">Lasertoast · Brand · Alien</p>
+
+  <section class="card-sec" aria-labelledby="al-anatomy">
+    <h2 class="card-h" id="al-anatomy">The station alien</h2>
+    <p class="card-cap caption">It hangs upside down from the top edge and watches you. It fires the laser. Move the pointer and watch the eyes.</p>
+    <div class="card-two">
+      <div class="card-scene">
+        <svg viewBox="0 0 520 230" role="img" aria-label="The alien hanging from the top edge, firing a laser from its right antenna at a slice of toast" data-card-scene>
+          <g transform="translate(40 -30) scale(1.3)">
+            <g>
+              <path d="M86 128 L66 168" class="card-stalk-o"/><path d="M86 128 L66 168" class="card-stalk"/>
+              <circle cx="66" cy="170" r="8" class="card-bulb"/>
+              <path d="M116 128 L136 160" class="card-stalk-o"/><path d="M116 128 L136 160" class="card-stalk"/>
+              <circle cx="137" cy="162" r="8" class="card-bulb"/>
+            </g>
+            <ellipse cx="100" cy="98" rx="56" ry="38" class="card-sk-body"/>
+            <ellipse cx="100" cy="48" rx="33" ry="36" class="card-sk-body"/>
+            <ellipse cx="100" cy="98" rx="52" ry="34" class="card-skin"/>
+            <ellipse cx="100" cy="48" rx="29" ry="32" class="card-skin"/>
+            <rect x="86" y="4" width="13" height="22" rx="6" class="card-tongue"/>
+            <path d="M84 30 Q100 16 114 28" class="card-mouth"/>
+            <g data-card-eye data-r="19" data-pr="9">
+              <circle cx="118" cy="88" r="19" class="card-white" data-white/>
+              <g data-pupil><circle cx="118" cy="88" r="9" class="card-pupil"/><circle cx="115" cy="85" r="3" class="card-glint"/></g>
+              <rect x="99" y="69" width="38" height="0" class="card-lid" data-lid/>
+            </g>
+            <g data-card-eye data-r="12" data-pr="5.8">
+              <circle cx="80" cy="84" r="12" class="card-white" data-white/>
+              <g data-pupil><circle cx="80" cy="84" r="5.8" class="card-pupil"/><circle cx="78" cy="82" r="2" class="card-glint"/></g>
+              <rect x="68" y="72" width="24" height="0" class="card-lid" data-lid/>
+            </g>
+          </g>
+          <!-- beam from the muzzle (218,181) to the toast -->
+          <line x1="218" y1="181" x2="392" y2="150" class="card-beam-o"/>
+          <line x1="218" y1="181" x2="392" y2="150" class="card-beam-c"/>
+          <image href="../../brand/toast-plain.svg" x="382" y="72" width="100" height="110"/>
+          <circle cx="392" cy="150" r="8" class="card-hit"/>
+          <circle cx="218" cy="181" r="19" class="card-ring"/>
+          <g class="card-mk"><circle cx="256" cy="206" r="12"/><text x="256" y="206">1</text></g>
+          <g class="card-mk"><circle cx="246" cy="84" r="12"/><text x="246" y="84">2</text></g>
+          <g class="card-mk"><circle cx="90" cy="84" r="12"/><text x="90" y="84">3</text></g>
+        </svg>
+      </div>
+      <ol class="card-legend body">
+        <li><span><strong>Muzzle</strong>The right antenna bulb. The beam starts here, every time.</span></li>
+        <li><span><strong>Eyes</strong>Both follow the pointer. The big one leads.</span></li>
+        <li><span><strong>Blink</strong>A coin flip every couple of seconds. Held still under reduced motion.</span></li>
+      </ol>
+    </div>
+    <p class="hud card-cap">alien.svg · inline here so the eyes can move · beam is laser with an ink core</p>
+  </section>
+
+  <section class="card-sec" aria-labelledby="al-sizes">
+    <h2 class="card-h" id="al-sizes">Peeking from the top edge</h2>
+    <div class="card-sizes">
+      <div class="card-size">
+        <div class="card-edge"><img src="../../brand/alien.svg" width="64" alt=""></div>
+        <p class="hud card-cap">64 · a corner, no more</p>
+      </div>
+      <div class="card-size">
+        <div class="card-edge"><img src="../../brand/alien.svg" width="104" alt=""></div>
+        <p class="hud card-cap">104 · smallest on the site</p>
+      </div>
+      <div class="card-size">
+        <div class="card-edge"><img src="../../brand/alien.svg" width="190" alt="The Lasertoast alien hanging from a top edge"></div>
+        <p class="hud card-cap">190 · largest on the site</p>
+      </div>
+    </div>
+    <p class="card-cap caption">It sits about an eighth of its height above the edge. The tongue gets cut off. That is correct.</p>
+  </section>
+
+  <section class="card-sec" aria-labelledby="al-rules">
+    <h2 class="card-h" id="al-rules">House rules</h2>
+    <div class="card-rules field field--zap">
+      <div class="facts">
+        <p class="hud facts-head">Alien · rules</p>
+        <ul class="body">
+          <li>It only enters from the top edge, upside down.</li>
+          <li>It is never the logo. The wordmark is the logo.</li>
+          <li>Alien colour is illustration only. Never text, never a field.</li>
+          <li>It never speaks in copy. No speech bubbles, no captions in its voice.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="card-dd" aria-label="Do and Don't">
+    <div>
+      <p class="hud card-do">Do</p>
+      <ul class="body">
+        <li>Hang it from the top edge. Leave the tongue clipped.</li>
+        <li>Let it fire at the toast. That is its job.</li>
+        <li>Keep the eyes moving and the blink rare.</li>
+        <li>Freeze it for people who ask for less motion.</li>
+      </ul>
+    </div>
+    <div>
+      <p class="hud card-dont">Don't</p>
+      <ul class="body">
+        <li>Put it beside the wordmark as a mascot.</li>
+        <li>Turn it right side up. Or sideways. Or sitting.</li>
+        <li>Fill a button or a band with its purple.</li>
+        <li>Write its lines. It has none.</li>
+      </ul>
+    </div>
+  </section>
+</div>
+<script>
+  (function () {
+    var scene = document.querySelector('[data-card-scene]');
+    if (!scene) return;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var eyes = Array.prototype.map.call(scene.querySelectorAll('[data-card-eye]'), function (g) {
+      return {
+        g: g,
+        white: g.querySelector('[data-white]'),
+        pupil: g.querySelector('[data-pupil]'),
+        lid: g.querySelector('[data-lid]'),
+        r: parseFloat(g.getAttribute('data-r')),
+        pr: parseFloat(g.getAttribute('data-pr'))
+      };
+    });
+    function look(x, y) {
+      eyes.forEach(function (e) {
+        var b = e.white.getBoundingClientRect();
+        var dx = x - (b.left + b.width / 2);
+        var dy = y - (b.top + b.height / 2);
+        var mag = Math.hypot(dx, dy) || 1;
+        var lim = e.r - e.pr - 2;
+        var k = Math.min(1, mag / 120);
+        e.pupil.setAttribute('transform', 'translate(' + (dx / mag * lim * k).toFixed(2) + ' ' + (dy / mag * lim * k).toFixed(2) + ')');
+      });
+    }
+    window.addEventListener('pointermove', function (ev) { look(ev.clientX, ev.clientY); });
+    if (reduce) return;
+    setInterval(function () {
+      if (Math.random() < 0.5) {
+        eyes.forEach(function (e) { e.lid.setAttribute('height', String(e.r * 2 + 2)); });
+        setTimeout(function () { eyes.forEach(function (e) { e.lid.setAttribute('height', '0'); }); }, 110);
+      }
+    }, 2600);
+  })();
+</script>

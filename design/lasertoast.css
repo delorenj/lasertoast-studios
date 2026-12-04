@@ -108,6 +108,9 @@ main:focus {
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
+.hud--muted {
+  color: var(--ink-muted);
+}
 
 .yell {
   font: var(--text-yell);
@@ -115,7 +118,9 @@ main:focus {
   margin: 0;
 }
 
+/* size with --shout-size (or set font-size); the token default is 72px */
 .shout {
+  font-size: var(--shout-size, 72px);
   margin: 0;
   font-family: var(--font-display);
   font-weight: 400;
@@ -159,11 +164,20 @@ main:focus {
   box-shadow: 5px 5px 0 var(--btn-shadow);
   transition: transform var(--motion-press), box-shadow var(--motion-press);
 }
-.btn:hover {
+.btn:disabled,
+.btn[aria-disabled='true'] {
+  --btn-bg: var(--crust);
+  --btn-fg: var(--ink-muted);
+  border-color: var(--crust);
+  box-shadow: none;
+  transform: none;
+  cursor: not-allowed;
+}
+.btn:not(:disabled, [aria-disabled='true']):hover {
   transform: translate(-2px, -2px);
   box-shadow: 7px 7px 0 var(--btn-shadow);
 }
-.btn:active {
+.btn:not(:disabled, [aria-disabled='true']):active {
   transform: translate(5px, 5px);
   box-shadow: 0 0 0 var(--btn-shadow);
 }
@@ -242,6 +256,11 @@ main:focus {
   letter-spacing: 0.08em;
   padding: 3px 8px;
   background: var(--crumb);
+}
+/* in-flow readout for docs and previews: sits in its parent, always visible */
+.osd--inline {
+  position: absolute;
+  opacity: 1;
 }
 
 /* ================= crawl: the ticker ================= */
@@ -361,6 +380,10 @@ html[data-motion='off'] *::after {
   color: var(--crumb);
   border-top: 4px solid var(--crumb);
 }
+/* a field inside a card or panel: no cut line on top */
+.field--flush {
+  border-top: 0;
+}
 .field--butter {
   --field: var(--butter);
 }
@@ -414,14 +437,20 @@ html[data-motion='off'] *::after {
 /* ================= stamp: redacted, classified, not yet ================= */
 
 .stamp {
+  --stamp: var(--laser);
   display: inline-block;
   padding: 2px 8px;
-  border: 2px solid var(--laser);
-  color: var(--laser);
+  border: 2px solid var(--stamp);
+  color: var(--stamp);
   font: var(--text-label);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   transform: rotate(-2deg);
+}
+
+/* on a field the laser stamp disappears: use crumb */
+.stamp--crumb {
+  --stamp: var(--crumb);
 }
 
 /* ================= mixer: a segmented toggle borrowed from Gruvato ================= */
@@ -447,7 +476,8 @@ html[data-motion='off'] *::after {
   text-transform: uppercase;
   cursor: pointer;
 }
-.mixer-key.is-on {
+.mixer-key.is-on,
+.mixer-key[aria-pressed='true'] {
   background: var(--slime);
   color: var(--crumb);
 }
@@ -511,6 +541,9 @@ html[data-motion='off'] *::after {
   padding: var(--space-6) var(--space-4);
   text-decoration: none;
   color: var(--ink);
+}
+.listing .row--butter .row-link {
+  --hot: var(--butter);
 }
 .listing .row--laser .row-link {
   --hot: var(--laser);
@@ -592,6 +625,10 @@ html[data-motion='off'] *::after {
     gap: var(--space-2) var(--space-4);
     padding: var(--space-4) var(--space-2);
   }
+  .listing .row-link:hover,
+  .listing .row-link:focus-visible {
+    box-shadow: inset 6px 0 0 var(--crumb);
+  }
   .listing .row-time {
     grid-area: time;
   }
@@ -613,6 +650,10 @@ html[data-motion='off'] *::after {
 /* ================= tape: "We interrupt this broadcast" ================= */
 /* <div class="tape" aria-hidden="true"><div class="crawl-track"><span>…</span>×8</div></div> */
 
+/* the tape tilts past its box: put it in a .tape-frame (or any overflow-clipped parent) */
+.tape-frame {
+  overflow: clip;
+}
 .tape {
   overflow: hidden;
   background: var(--butter);

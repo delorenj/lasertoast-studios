@@ -1,0 +1,113 @@
+<!-- @dsCard group="Broadcast" height=1602 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  .card { background: var(--crumb); color: var(--ink); padding: 40px; display: grid; gap: var(--space-6); overflow: hidden; }
+  .card-kicker { margin: 0; color: var(--ink-muted); }
+  .card-lede { margin: 0; max-width: 62ch; }
+  .card-cap { margin: 0; color: var(--ink-muted); }
+  .card-spec { display: grid; gap: var(--space-2); }
+  .card-title { font-size: 96px; color: var(--butter); }
+  .card-guidekicker { margin: 0; color: var(--zap); }
+  .card-head { display: grid; gap: var(--space-4); margin-bottom: var(--space-4); }
+  .card-sub { margin: 0; max-width: 520px; color: var(--ink-muted); font-size: 18px; line-height: 1.5; }
+  /* a frozen copy of the hover state, for the specimen sheet only */
+  .card-frozen .row-link { background: var(--hot); color: var(--crumb); box-shadow: inset 12px 0 0 var(--crumb); }
+  .card-frozen .row-link :is(.row-log, .row-ch) { color: var(--crumb); }
+  .card-frozen .row-link .stamp { background: var(--crumb); border-color: var(--crumb); }
+  .card-dd { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
+  .card-dd > div { background: var(--crust); border-radius: var(--radius-lg); padding: var(--space-6); display: grid; gap: var(--space-4); align-content: start; }
+  .card-dd .chip { justify-self: start; border-color: transparent; color: var(--crumb); }
+  .card-do { background: var(--slime); }
+  .card-dont { background: var(--laser); }
+  .card-dd ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+  .card-dd li { font-size: 15px; line-height: 22px; }
+  @media (max-width: 560px) {
+    .card { padding: 24px; }
+    .card-title { font-size: 72px; }
+    .card-dd { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+<div class="card">
+  <p class="hud card-kicker">Lasertoast · Broadcast · Guide</p>
+  <p class="card-lede">The TV guide is one <code>.listing</code>. One row per channel: time slot, channel, name, logline, two chips, an arrow. Hover a row. Tab to one.</p>
+
+  <section class="card-spec" aria-labelledby="card-guide-title">
+    <p class="hud card-cap">.listing · .row--&lt;field&gt; · live</p>
+    <div class="card-head">
+      <p class="hud card-guidekicker">TV guide · Tonight</p>
+      <h2 class="shout card-title" id="card-guide-title">What&rsquo;s on</h2>
+      <p class="card-sub">Two channels in beta. One coming soon. One making a noise we can&rsquo;t explain yet.</p>
+    </div>
+    <ol class="listing">
+      <li class="row row--laser"><a href="#" class="row-link">
+        <span class="row-time">8:00</span>
+        <span class="row-ch hud">CH 01</span>
+        <span class="row-main"><span class="row-name">Gruvato</span><span class="row-log">A drummer takes the drums out of the song. Then puts them back. Then takes them out again.</span></span>
+        <span class="row-meta"><span class="chip">App</span><span class="chip">Android closed beta</span></span>
+        <span class="row-go" aria-hidden="true">&rarr;</span>
+      </a></li>
+      <li class="row row--zap"><a href="#" class="row-link">
+        <span class="row-time">9:00</span>
+        <span class="row-ch hud">CH 02</span>
+        <span class="row-main"><span class="row-name">Tower of Lost Things</span><span class="row-log">A clay boy in a lampshade hat climbs a pile of everyone&rsquo;s lost junk to find his brother. His brother is a lamp.</span></span>
+        <span class="row-meta"><span class="chip">Game</span><span class="chip">Coming soon</span></span>
+        <span class="row-go" aria-hidden="true">&rarr;</span>
+      </a></li>
+      <li class="row row--slime"><a href="#" class="row-link">
+        <span class="row-time">10:00</span>
+        <span class="row-ch hud">CH 03</span>
+        <span class="row-main"><span class="row-name">Green In Between</span><span class="row-log">Pool with no aim line, no power meter and no timing bar. You will miss. A lot.</span></span>
+        <span class="row-meta"><span class="chip">Game</span><span class="chip">Beta</span></span>
+        <span class="row-go" aria-hidden="true">&rarr;</span>
+      </a></li>
+      <li class="row row--butter row--jammed"><a href="#" class="row-link">
+        <span class="row-time">11:59</span>
+        <span class="row-ch hud">CH 04</span>
+        <span class="row-main"><span class="row-name">Thermite</span><span class="row-log row-redact"><span class="stamp">[ Redacted ]</span> Signal pending</span></span>
+        <span class="row-meta"><span class="chip">Game</span><span class="chip">Signal pending</span></span>
+        <span class="row-go" aria-hidden="true">&rarr;</span>
+      </a></li>
+    </ol>
+  </section>
+
+  <section class="card-spec">
+    <p class="hud card-cap">Hover, frozen · a hard cut to the hot colour, 12px crumb notch on the left</p>
+    <ol class="listing card-frozen">
+      <li class="row row--laser"><a href="#" class="row-link">
+        <span class="row-time">8:00</span>
+        <span class="row-ch hud">CH 01</span>
+        <span class="row-main"><span class="row-name">Gruvato</span><span class="row-log">A drummer takes the drums out of the song. Then puts them back. Then takes them out again.</span></span>
+        <span class="row-meta"><span class="chip">App</span><span class="chip">Android closed beta</span></span>
+        <span class="row-go" aria-hidden="true">&rarr;</span>
+      </a></li>
+      <li class="row row--butter row--jammed"><a href="#" class="row-link">
+        <span class="row-time">11:59</span>
+        <span class="row-ch hud">CH 04</span>
+        <span class="row-main"><span class="row-name">Thermite</span><span class="row-log row-redact"><span class="stamp">[ Redacted ]</span> Signal pending</span></span>
+        <span class="row-meta"><span class="chip">Game</span><span class="chip">Signal pending</span></span>
+        <span class="row-go" aria-hidden="true">&rarr;</span>
+      </a></li>
+    </ol>
+  </section>
+
+  <div class="card-dd">
+    <div>
+      <span class="chip card-do">Do</span>
+      <ul>
+        <li>Give each row its channel&rsquo;s hot colour with <code>.row--&lt;field&gt;</code>.</li>
+        <li>Redact the channel that is not ready. Stamp it, then say nothing.</li>
+        <li>Keep the logline to one sentence.</li>
+        <li>Cut the fill in on hover. No easing.</li>
+      </ul>
+    </div>
+    <div>
+      <span class="chip card-dont">Don&rsquo;t</span>
+      <ul>
+        <li>Fade the hover fill.</li>
+        <li>Put a date on the jammed row. There isn&rsquo;t one.</li>
+        <li>Add a third chip.</li>
+        <li>Use ink text on the hot fill. It goes crumb.</li>
+      </ul>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,193 @@
+<!-- @dsCard group="Foundations" height=1615 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  .card { background: var(--crumb); color: var(--ink); padding: 40px; font: var(--text-body); }
+  .card *, .card *::before, .card *::after { box-sizing: border-box; }
+  .card-kicker { margin: 0 0 var(--space-6); color: var(--ink-muted); }
+  .card-h { margin: var(--space-10) 0 var(--space-4); display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); align-items: baseline; }
+  .card-h .heading { margin: 0; }
+  .card-h .caption { margin: 0; color: var(--ink-muted); }
+  .card-muted { color: var(--ink-muted); }
+  .card-cap { margin: 0; color: var(--ink-muted); }
+
+  /* spacing */
+  .card-space { border-top: 3px solid var(--ink); }
+  .card-srow { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: var(--space-6); align-items: center; padding: var(--space-4) 0; border-bottom: 3px solid var(--ink); }
+  .card-srow p { margin: 0; }
+  .card-sviz { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-6); }
+  .card-bar { height: 24px; background: var(--butter); flex: none; }
+  .card-gap { display: flex; align-items: center; }
+  .card-gap i { display: block; width: 32px; height: 32px; background: var(--crust); border: 2px solid var(--ink-muted); }
+
+  /* radius */
+  .card-rads { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-6); }
+  .card-rad { display: grid; gap: var(--space-4); align-content: start; }
+  .card-rad p { margin: 0; }
+  .card-rblock { height: 112px; background: var(--butter); display: grid; place-items: center; color: var(--crumb); }
+  .card-rblock--sm { border-radius: var(--radius-sm); }
+  .card-rblock--lg { background: var(--crust); color: var(--ink); border-radius: var(--radius-lg); border: 3px solid var(--ink-muted); }
+  .card-rblock--pill { border-radius: var(--radius-pill); background: var(--laser); }
+  .card-inuse { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; min-height: 48px; }
+  .card-well { display: inline-block; min-width: 160px; padding: 10px 12px; background: var(--crust); border: 2px solid var(--ink-muted); border-radius: var(--radius-sm); color: var(--ink-muted); font: var(--text-body); }
+
+  /* shadows */
+  .card-shadows { display: grid; grid-template-columns: 1fr 1fr 1.35fr; gap: var(--space-4); align-items: stretch; }
+  .card-shadow { display: grid; grid-template-rows: 1fr auto; gap: var(--space-2); }
+  .card-shadow > div:last-child { display: grid; gap: 4px; }
+  .card-ground { padding: var(--space-10) var(--space-6); display: grid; place-items: center; min-height: 280px; border: 0; }
+  .card-ground--crumb { background: var(--crumb); border: 2px solid var(--crust); }
+  .card-ground .sticker { width: 150px; }
+  .card-media { background: var(--butter); padding: var(--space-4); }
+  .card-ground .facts { width: 100%; box-shadow: var(--shadow-card); padding: var(--space-4); }
+  .card-ground .facts li { font-size: 14px; line-height: 20px; }
+  .card-shadow .hud { margin: 0; }
+
+  /* tap */
+  .card-taps { display: flex; flex-wrap: wrap; gap: var(--space-10); align-items: flex-end; }
+  .card-tap { display: grid; gap: var(--space-2); justify-items: start; }
+  .card-tap p { margin: 0; }
+  .card-t44 { width: var(--tap); height: var(--tap); border: 2px solid var(--zap); display: grid; place-items: center; }
+  .card-t44 b { display: block; width: 10px; height: 10px; background: var(--ink); }
+  .card-t24 { width: 24px; height: 24px; border: 2px solid var(--laser); display: grid; place-items: center; }
+  .card-t24 b { display: block; width: 8px; height: 8px; background: var(--ink); }
+
+  .card-dd { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); margin-top: var(--space-10); }
+  .card-dd > div { padding: var(--space-4) var(--space-6); border: 2px solid var(--crust); border-radius: var(--radius-lg); }
+  .card-dd h3 { margin: 0 0 var(--space-2); }
+  .card-dd ul { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; }
+  .card-do h3 { color: var(--slime); }
+  .card-dont h3 { color: var(--laser); }
+
+  @media (max-width: 700px) {
+    .card-shadows { grid-template-columns: 1fr; }
+    .card-ground { min-height: 220px; }
+  }
+  @media (max-width: 560px) {
+    .card { padding: 24px; }
+    .card-srow { grid-template-columns: 1fr; gap: var(--space-2); }
+    .card-rads { grid-template-columns: 1fr; }
+    .card-dd { grid-template-columns: 1fr; }
+    .card-taps { gap: var(--space-6); }
+  }
+</style>
+<div class="card">
+  <p class="hud card-kicker">Lasertoast · Foundations · Shape</p>
+
+  <div class="card-h"><h2 class="heading">Spacing</h2><p class="caption">Four steps. No others.</p></div>
+  <div class="card-space">
+    <div class="card-srow">
+      <div><p class="hud">--space-2 · 8px</p><p class="caption card-muted">Inside controls.</p></div>
+      <div class="card-sviz"><div class="card-bar" style="width:var(--space-2)"></div><div class="card-gap" style="gap:var(--space-2)"><i></i><i></i><i></i></div></div>
+    </div>
+    <div class="card-srow">
+      <div><p class="hud">--space-4 · 16px</p><p class="caption card-muted">Card padding, related items.</p></div>
+      <div class="card-sviz"><div class="card-bar" style="width:var(--space-4)"></div><div class="card-gap" style="gap:var(--space-4)"><i></i><i></i><i></i></div></div>
+    </div>
+    <div class="card-srow">
+      <div><p class="hud">--space-6 · 24px</p><p class="caption card-muted">Mobile gutters, between groups.</p></div>
+      <div class="card-sviz"><div class="card-bar" style="width:var(--space-6)"></div><div class="card-gap" style="gap:var(--space-6)"><i></i><i></i><i></i></div></div>
+    </div>
+    <div class="card-srow">
+      <div><p class="hud">--space-10 · 40px</p><p class="caption card-muted">Section breaks, around a shout.</p></div>
+      <div class="card-sviz"><div class="card-bar" style="width:var(--space-10)"></div><div class="card-gap" style="gap:var(--space-10)"><i></i><i></i><i></i></div></div>
+    </div>
+  </div>
+
+  <div class="card-h"><h2 class="heading">Radius</h2><p class="caption">Nearly square, toast-slice, pill.</p></div>
+  <div class="card-rads">
+    <div class="card-rad">
+      <div class="card-rblock card-rblock--sm"><span class="hud">4px</span></div>
+      <p class="hud">--radius-sm</p>
+      <div class="card-inuse"><span class="chip">Game</span><span class="card-well">Input well</span></div>
+      <p class="caption card-cap">Tags, chips, inputs.</p>
+    </div>
+    <div class="card-rad">
+      <div class="card-rblock card-rblock--lg"><span class="hud">20px</span></div>
+      <p class="hud">--radius-lg</p>
+      <div class="card-inuse"><span class="hud">.sticker · .facts · .phone 36</span></div>
+      <p class="caption card-cap">Cards, sheets, stickers. The toast corner.</p>
+    </div>
+    <div class="card-rad">
+      <div class="card-rblock card-rblock--pill"><span class="hud">999px</span></div>
+      <p class="hud">--radius-pill</p>
+      <div class="card-inuse"><a class="btn" href="#" onclick="return false">New slice</a></div>
+      <p class="caption card-cap">Buttons. Big, squishy, pressable.</p>
+    </div>
+  </div>
+
+  <div class="card-h"><h2 class="heading">Shadow</h2><p class="caption">Hard offset. No blur. Each one has a ground.</p></div>
+  <div class="card-shadows">
+    <div class="card-shadow">
+      <div class="card-ground card-ground--crumb">
+        <a class="btn" href="#" onclick="return false">New slice <span class="arrow" aria-hidden="true">&nearr;</span></a>
+      </div>
+      <div>
+        <p class="hud">--shadow-pop</p>
+        <p class="caption card-cap">5px 5px 0 laser. Butter button on crumb.</p>
+      </div>
+    </div>
+    <div class="card-shadow">
+      <div class="card-ground field field--laser" style="border-top:0">
+        <div class="sticker"><div class="card-media"><img src="../../brand/alien.svg" alt="The Lasertoast alien"></div></div>
+      </div>
+      <div>
+        <p class="hud">--shadow-sticker</p>
+        <p class="caption card-cap">10px 10px 0 crumb. Media stuck onto a field.</p>
+      </div>
+    </div>
+    <div class="card-shadow">
+      <div class="card-ground field field--zap" style="border-top:0">
+        <aside class="facts" aria-label="Previously on Gruvato">
+          <p class="hud facts-head">Previously on Gruvato</p>
+          <ul>
+            <li>Loop a passage, save it as a Groove, slow it to half speed.</li>
+            <li>Plug in a USB e-kit and teach a pad to hit play.</li>
+          </ul>
+        </aside>
+      </div>
+      <div>
+        <p class="hud">--shadow-card</p>
+        <p class="caption card-cap">8px 8px 0 ink. A crumb card on a field: the facts card.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-h"><h2 class="heading">Tap target</h2><p class="caption">If you can press it, it is at least 44px.</p></div>
+  <div class="card-taps">
+    <div class="card-tap">
+      <div class="card-t44"><b></b></div>
+      <p class="hud">--tap · 44px</p>
+    </div>
+    <div class="card-tap">
+      <div class="mixer" role="group" aria-label="Try the three channels">
+        <button type="button" class="mixer-key is-on">Full mix</button>
+        <button type="button" class="mixer-key">No drums</button>
+        <button type="button" class="mixer-key">Drums only</button>
+      </div>
+      <p class="hud">.mixer-key · min-height var(--tap)</p>
+    </div>
+    <div class="card-tap">
+      <div class="card-t24"><b></b></div>
+      <p class="hud" style="color:var(--laser)">24px · too small</p>
+    </div>
+  </div>
+
+  <div class="card-dd">
+    <div class="card-do">
+      <h3 class="hud">Do</h3>
+      <ul class="caption">
+        <li>Stay on the four steps.</li>
+        <li>Stick media on with a sticker shadow. It lands on a field, not on crumb.</li>
+        <li>Pad a small icon until it hits 44px.</li>
+      </ul>
+    </div>
+    <div class="card-dont">
+      <h3 class="hud">Don't</h3>
+      <ul class="caption">
+        <li>Blur a shadow. It has one edge, and it is hard.</li>
+        <li>Invent a 12px gap. Use 8 or 16.</li>
+        <li>Square off a button. Pills only.</li>
+      </ul>
+    </div>
+  </div>
+</div>

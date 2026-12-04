@@ -1,0 +1,124 @@
+<!-- @dsCard group="Broadcast" height=1278 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  .card { background: var(--crumb); color: var(--ink); padding: 40px; display: grid; gap: var(--space-10); overflow: hidden; }
+  .card-kicker { margin: 0; color: var(--ink-muted); }
+  .card-lede { margin: 0; max-width: 62ch; }
+  .card-spec { display: grid; gap: var(--space-4); }
+  .card-cap { margin: 0; color: var(--ink-muted); }
+  .card-use { margin: 0; max-width: 64ch; font-size: 15px; line-height: 22px; }
+  /* tape tilts and overscans: give it a frame that clips it */
+  .card-tapeframe { overflow: hidden; padding-block: var(--space-6); }
+  /* the OSD is fixed to the viewport on the site; here it sits inside a frame */
+  .card-screen { position: relative; height: 200px; background: var(--crust); border: 3px solid var(--ink); border-radius: var(--radius-lg); display: grid; place-items: center; overflow: hidden; }
+  .card-screen img { width: 120px; height: auto; }
+  .card-screen .osd { position: absolute; }
+  .card-flip { justify-self: start; }
+  .card-dd { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
+  .card-dd > div { background: var(--crust); border-radius: var(--radius-lg); padding: var(--space-6); display: grid; gap: var(--space-4); align-content: start; }
+  .card-dd .chip { justify-self: start; border-color: transparent; color: var(--crumb); }
+  .card-do { background: var(--slime); }
+  .card-dont { background: var(--laser); }
+  .card-dd ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+  .card-dd li { font-size: 15px; line-height: 22px; }
+  @media (max-width: 560px) {
+    .card { padding: 24px; }
+    .card-screen { height: 220px; place-items: end start; padding: var(--space-4); }
+    .card-screen img { width: 100px; }
+    .card-dd { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+<div class="card">
+  <p class="hud card-kicker">Lasertoast · Broadcast · Ticker</p>
+  <p class="card-lede">Three small furnishings that make a page feel like it is on air. Each does one job.</p>
+
+  <section class="card-spec">
+    <p class="hud card-cap">.crawl · .crawl-track · live</p>
+    <div class="crawl" role="region" aria-label="Ticker">
+      <div class="crawl-track">
+        <ul>
+          <li>Now showing: two betas and a maybe. One more in the oven.</li>
+          <li>Squishy &lt; Chewy &lt; Crunchy &lt; Charcoal</li>
+          <li>Liam is still a lamp</li>
+          <li>Mute the drums</li>
+          <li>No aim line. No power meter. No mercy.</li>
+          <li>Do not put a fork in the toaster</li>
+          <li>Channel 4 is not responding</li>
+          <li>Apps and games from a party you weren&rsquo;t invited to. Yet.</li>
+        </ul>
+        <ul aria-hidden="true">
+          <li>Now showing: two betas and a maybe. One more in the oven.</li>
+          <li>Squishy &lt; Chewy &lt; Crunchy &lt; Charcoal</li>
+          <li>Liam is still a lamp</li>
+          <li>Mute the drums</li>
+          <li>No aim line. No power meter. No mercy.</li>
+          <li>Do not put a fork in the toaster</li>
+          <li>Channel 4 is not responding</li>
+          <li>Apps and games from a party you weren&rsquo;t invited to. Yet.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="card-use">The house ticker. It runs under the station ident and says one odd thing at a time. Duplicate the list and hide the second copy from screen readers so the loop has no seam. Under reduced motion it stops and wraps.</p>
+  </section>
+
+  <section class="card-spec">
+    <p class="hud card-cap">.tape · .crawl-track · live</p>
+    <div class="card-tapeframe">
+      <div class="tape" aria-hidden="true">
+        <div class="crawl-track">
+          <span>We interrupt this broadcast</span><span>We interrupt this broadcast</span><span>We interrupt this broadcast</span><span>We interrupt this broadcast</span><span>We interrupt this broadcast</span><span>We interrupt this broadcast</span><span>We interrupt this broadcast</span><span>We interrupt this broadcast</span>
+        </div>
+      </div>
+    </div>
+    <p class="card-use">Caution tape for a channel that is not ready. It tilts, overscans and runs faster than the ticker. It is decoration only, so it is hidden from screen readers. The words alternate butter on crumb and crumb on butter. Wrap it in something that clips.</p>
+  </section>
+
+  <section class="card-spec">
+    <p class="hud card-cap">.osd · .osd-ch · .osd-name · .is-on forced</p>
+    <div class="card-screen">
+      <img src="../../brand/wordmark.svg" alt="">
+      <div class="osd is-on" id="card-osd" role="status" aria-live="polite">
+        <span class="osd-ch" id="card-osd-ch">CH 02</span>
+        <span class="osd-name" id="card-osd-name">Tower of Lost Things</span>
+      </div>
+    </div>
+    <button type="button" class="btn btn--ghost card-flip" id="card-flip">Flip channel</button>
+    <p class="card-use">The old-TV channel readout. It flashes in the corner when a channel band takes over the screen, then goes away after about two seconds. Slime on crumb, top right, never pressable. On the site it is fixed to the viewport. Here it is pinned inside the frame.</p>
+  </section>
+
+  <div class="card-dd">
+    <div>
+      <span class="chip card-do">Do</span>
+      <ul>
+        <li>Put the crawl under the hero and nowhere else.</li>
+        <li>Write each crawl line as a plain fact.</li>
+        <li>Use the tape for the one channel that is jammed.</li>
+        <li>Flash the OSD on a channel change, then clear it.</li>
+      </ul>
+    </div>
+    <div>
+      <span class="chip card-dont">Don&rsquo;t</span>
+      <ul>
+        <li>Put real news in the crawl.</li>
+        <li>Run two tapes on one page.</li>
+        <li>Leave the OSD on screen.</li>
+        <li>Make the crawl faster to seem urgent.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+<script>
+  (function () {
+    var list = [['CH 01', 'Gruvato'], ['CH 02', 'Tower of Lost Things'], ['CH 03', 'Green In Between'], ['CH 04', 'Signal pending']];
+    var i = 1;
+    var ch = document.getElementById('card-osd-ch');
+    var name = document.getElementById('card-osd-name');
+    var btn = document.getElementById('card-flip');
+    if (!ch || !name || !btn) return;
+    btn.addEventListener('click', function () {
+      i = (i + 1) % list.length;
+      ch.textContent = list[i][0];
+      name.textContent = list[i][1];
+    });
+  })();
+</script>

@@ -3,3 +3,7 @@
 
 /media/*
   Cache-Control: public, max-age=86400
+
+/system/*
+  Cache-Control: public, max-age=3600
+  Access-Control-Allow-Origin: *
