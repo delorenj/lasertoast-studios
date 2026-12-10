@@ -204,27 +204,39 @@ export function initHero() {
 
   // ---------- input ----------
   const interactive = (t: EventTarget | null) => t instanceof Element && t.closest('a, button, dialog, .crawl');
-  if (window.matchMedia('(pointer: coarse)').matches) hint.textContent = 'Touch the toast. Hold to fire.';
+  const coarse = window.matchMedia('(pointer: coarse)').matches;
+  if (coarse) hint.textContent = 'Drag across the toast.';
+  const stop = () => firing && fire(false);
+  const start = (x: number, y: number) => {
+    aim(x, y);
+    if (firing) return;
+    demo.cancel();
+    fire(true);
+    if (level !== 3) hint.textContent = 'Keep going.';
+  };
+
+  // mouse: the beam is always on and goes wherever the pointer goes;
+  // it only cooks when it crosses the slice. Links and buttons get a break.
   hero.addEventListener('pointermove', (e) => {
     look(e.clientX, e.clientY);
-    if (firing) aim(e.clientX, e.clientY);
+    if (e.pointerType === 'mouse') {
+      if (interactive(e.target)) stop();
+      else start(e.clientX, e.clientY);
+    } else if (firing) aim(e.clientX, e.clientY);
   });
-  hero.addEventListener('pointerdown', (e) => {
-    if (interactive(e.target) || e.button !== 0) return;
-    // on touch, only the wordmark fires (the rest of the hero scrolls)
-    if (e.pointerType !== 'mouse' && !wordmark.contains(e.target as Node)) return;
-    demo.cancel();
-    aim(e.clientX, e.clientY);
-    look(e.clientX, e.clientY);
-    fire(true);
-    hint.textContent = level === 3 ? hint.textContent : 'Keep going.';
-  });
-  const stop = () => firing && fire(false);
-  window.addEventListener('pointerup', stop);
-  window.addEventListener('pointercancel', stop);
   hero.addEventListener('pointerleave', (e) => e.pointerType === 'mouse' && stop());
 
-  // keyboard (and anyone who would rather not aim): hold the button and the
+  // touch and pen: drag on the wordmark (the rest of the hero scrolls)
+  hero.addEventListener('pointerdown', (e) => {
+    if (e.pointerType === 'mouse' || interactive(e.target)) return;
+    if (!wordmark.contains(e.target as Node)) return;
+    look(e.clientX, e.clientY);
+    start(e.clientX, e.clientY);
+  });
+  window.addEventListener('pointerup', (e) => e.pointerType !== 'mouse' && stop());
+  window.addEventListener('pointercancel', stop);
+
+  // keyboard: a button that only shows when focused. Hold Space and the
   // beam walks the zigzag back and forth over the slice
   const burnKey = $<HTMLButtonElement>('[data-burn]');
   let walk = 0;
@@ -276,16 +288,6 @@ export function initHero() {
   });
   for (const ev of ['pointerup', 'pointercancel', 'blur'] as const) burnKey.addEventListener(ev, () => hold(false));
 
-  $<HTMLButtonElement>('[data-new-slice]').addEventListener('click', () => {
-    d = '';
-    burnt = 0;
-    scorch.setAttribute('d', '');
-    setLevel(0);
-    setGauge(0);
-    cooked.classList.remove('is-on');
-    hint.textContent = 'Fresh slice. Go easy.';
-  });
-
   // ---------- the scripted open: miss shot, slice, scribble ----------
   const demo = (() => {
     let cancelled = false;
@@ -335,9 +337,7 @@ export function initHero() {
         const next = () => {
           if (i >= pts.length - 1) {
             fire(false);
-            hint.textContent = window.matchMedia('(pointer: coarse)').matches
-              ? 'Your turn. Touch the toast. Hold to fire.'
-              : 'Your turn. Aim at the toast. Hold to fire.';
+            hint.textContent = coarse ? 'Your turn. Drag across the toast.' : 'Your turn. Point at the toast.';
             cancelled = true;
             return;
           }
