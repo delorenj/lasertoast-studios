@@ -221,7 +221,9 @@ export function initHero() {
     look(e.clientX, e.clientY);
     if (e.pointerType === 'mouse') {
       if (interactive(e.target)) stop();
-      else start(e.clientX, e.clientY);
+      // browsers send a still mousemove when the page shifts under a resting
+      // cursor; only a hand on the mouse takes over from the opening demo
+      else if (firing || e.movementX || e.movementY) start(e.clientX, e.clientY);
     } else if (firing) aim(e.clientX, e.clientY);
   });
   hero.addEventListener('pointerleave', (e) => e.pointerType === 'mouse' && stop());
