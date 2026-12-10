@@ -25,9 +25,17 @@ const year = new Date().getFullYear();
         }
       </ul>
     </nav>
+    <p class="signoff-motion">
+      <button type="button" class="hud motion-toggle" data-motion-toggle aria-pressed="false">Pause motion</button>
+    </p>
     <p class="hud signoff-legal">&copy; {year} Lasertoast Studios · lasertoast.io · <a href="/system/">Design system</a></p>
   </div>
 </footer>
+
+<script>
+  import { initMotionToggle } from '../scripts/motion';
+  initMotionToggle();
+</script>
 
 <style>
   .signoff {
@@ -41,8 +49,22 @@ const year = new Date().getFullYear();
     gap: var(--space-6);
   }
   .signoff-kicker,
+  .signoff-motion,
   .signoff-legal {
     margin: 0;
+  }
+  .motion-toggle {
+    min-height: 44px;
+    padding: 4px 14px;
+    border: 2px solid var(--crumb);
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: var(--crumb);
+    cursor: pointer;
+  }
+  .motion-toggle[aria-pressed='true'] {
+    background: var(--crumb);
+    color: var(--butter);
   }
   .signoff-line {
     font-size: clamp(64px, 13vw, 210px);

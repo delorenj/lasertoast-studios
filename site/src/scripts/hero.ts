@@ -203,6 +203,15 @@ export function initHero() {
   };
   if (!reduce) setInterval(() => Math.random() < 0.5 && blink(), 2600);
 
+  // the bumper's zigzag across the slice, in client coordinates
+  const scribble = (): Pt[] => {
+    const box = toastSvg.getBoundingClientRect();
+    return Array.from({ length: 8 }, (_, i) => ({
+      x: box.left + box.width * (i % 2 ? 0.8 : 0.2),
+      y: box.top + box.height * (0.28 + i * 0.085),
+    }));
+  };
+
   // ---------- input ----------
   const interactive = (t: EventTarget | null) => t instanceof Element && t.closest('a, button, dialog, .crawl');
   if (window.matchMedia('(pointer: coarse)').matches) hint.textContent = 'Touch the toast. Hold to fire.';
@@ -224,6 +233,58 @@ export function initHero() {
   window.addEventListener('pointerup', stop);
   window.addEventListener('pointercancel', stop);
   hero.addEventListener('pointerleave', (e) => e.pointerType === 'mouse' && stop());
+
+  // keyboard (and anyone who would rather not aim): hold the button and the
+  // beam walks the zigzag back and forth over the slice
+  const burnKey = $<HTMLButtonElement>('[data-burn]');
+  let walk = 0;
+  let walkRaf = 0;
+  const hold = (on: boolean) => {
+    if (on === Boolean(walkRaf)) return;
+    burnKey.classList.toggle('is-on', on);
+    if (!on) {
+      cancelAnimationFrame(walkRaf);
+      walkRaf = 0;
+      fire(false);
+      return;
+    }
+    demo.cancel();
+    const pts = scribble();
+    const span = pts.length - 1;
+    const at = (w: number): Pt => {
+      const m = w % (2 * span);
+      const pos = m <= span ? m : 2 * span - m;
+      const i = Math.min(span - 1, Math.floor(pos));
+      const k = pos - i;
+      return { x: pts[i].x + (pts[i + 1].x - pts[i].x) * k, y: pts[i].y + (pts[i + 1].y - pts[i].y) * k };
+    };
+    let prev = performance.now();
+    const p0 = at(walk);
+    aim(p0.x, p0.y);
+    fire(true);
+    if (level !== 3) hint.textContent = 'Keep going.';
+    const step = (now: number) => {
+      walk += (now - prev) / 150;
+      prev = now;
+      const p = at(walk);
+      aim(p.x, p.y);
+      look(p.x, p.y);
+      walkRaf = requestAnimationFrame(step);
+    };
+    walkRaf = requestAnimationFrame(step);
+  };
+  burnKey.addEventListener('keydown', (e) => {
+    if (e.key !== ' ' && e.key !== 'Enter') return;
+    e.preventDefault();
+    hold(true);
+  });
+  burnKey.addEventListener('keyup', (e) => (e.key === ' ' || e.key === 'Enter') && hold(false));
+  burnKey.addEventListener('pointerdown', (e) => {
+    if (e.button !== 0) return;
+    burnKey.setPointerCapture(e.pointerId);
+    hold(true);
+  });
+  for (const ev of ['pointerup', 'pointercancel', 'blur'] as const) burnKey.addEventListener(ev, () => hold(false));
 
   $<HTMLButtonElement>('[data-new-slice]').addEventListener('click', () => {
     d = '';
@@ -277,13 +338,7 @@ export function initHero() {
       });
       // main beam: scribble the toast like the bumper does
       at(1500, () => {
-        const box = toastSvg.getBoundingClientRect();
-        const pts: Pt[] = [];
-        for (let i = 0; i <= 7; i++) {
-          const y = box.top + box.height * (0.28 + i * 0.085);
-          const x = box.left + box.width * (i % 2 ? 0.8 : 0.2);
-          pts.push({ x, y });
-        }
+        const pts = scribble();
         aim(pts[0].x, pts[0].y);
         fire(true);
         let i = 0;
@@ -314,7 +369,7 @@ export function initHero() {
   // ---------- station ID ----------
   const ident = $<HTMLDialogElement>('[data-ident]');
   const video = $<HTMLVideoElement>('[data-ident-video]');
-  $<HTMLButtonElement>('[data-play-ident]').addEventListener('click', () => {
+  hero.querySelector<HTMLButtonElement>('[data-play-ident]')?.addEventListener('click', () => {
     if (!video.poster && video.dataset.poster) video.poster = video.dataset.poster;
     ident.showModal();
     video.currentTime = 0;
@@ -322,25 +377,4 @@ export function initHero() {
   });
   ident.addEventListener('close', () => video.pause());
   ident.addEventListener('click', (e) => e.target === ident && ident.close());
-}
-
-// Site-wide "Pause motion": stops CSS animation and every looping video, and
-// remembers the choice for this viewer.
-export function initMotionToggle() {
-  const root = document.documentElement;
-  const btn = document.querySelector<HTMLButtonElement>('[data-motion-toggle]');
-  const apply = (off: boolean) => {
-    root.dataset.motion = off ? 'off' : 'on';
-    btn?.setAttribute('aria-pressed', String(off));
-    if (btn) btn.textContent = off ? 'Motion paused' : 'Pause motion';
-    if (off) document.querySelectorAll<HTMLVideoElement>('video[data-autoplay]').forEach((v) => v.pause());
-  };
-  apply(root.dataset.motion === 'off');
-  btn?.addEventListener('click', () => {
-    const off = root.dataset.motion !== 'off';
-    apply(off);
-    try {
-      localStorage.setItem('lt-motion', off ? 'off' : 'on');
-    } catch {}
-  });
 }

@@ -233,9 +233,6 @@ const lastWord = words.pop();
     line-height: 0.96;
     text-transform: uppercase;
   }
-  .ch-tag span {
-    transition: opacity 60ms steps(1);
-  }
   .ch-body :global(p) {
     margin: 0;
     font-size: clamp(17px, 1.4vw, 20px);
@@ -259,12 +256,11 @@ const lastWord = words.pop();
   }
 
   /* gruvato's three channels, borrowed from the app */
-  :global([data-mixed='nodrums']) .ch-tag-last {
+  /* a muted part goes hollow: the stroke keeps crumb-on-field contrast */
+  :global([data-mixed='nodrums']) .ch-tag-last,
+  :global([data-mixed='drums']) .ch-tag-rest {
     color: transparent;
     -webkit-text-stroke: 2px var(--crumb);
-  }
-  :global([data-mixed='drums']) .ch-tag-rest {
-    opacity: 0.28;
   }
 
   /* ---------- media ---------- */

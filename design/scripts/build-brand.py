@@ -19,6 +19,7 @@ github.com/google/fonts). The fonts are not committed; the SVGs are.
 from __future__ import annotations
 
 import argparse
+import json
 from pathlib import Path
 
 import uharfbuzz as hb
@@ -30,14 +31,16 @@ from fontTools.varLib.instancer import instantiateVariableFont
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "brand"
 
-CRUMB = "#17120e"
-INK = "#fff6e0"
-INK_MUTED = "#b8a99a"
-BUTTER = "#ffd23f"
-LASER = "#ff2e88"
-SLIME = "#7cff4f"
-ALIEN = "#968ab0"
-CRUST_BROWN = "#6b4216"
+# colours come from tokens.json, so a palette change reaches the brand files on the next build
+_COLOR = {t["name"]: t["value"] for t in json.loads((ROOT / "tokens.json").read_text())["color"]["tokens"]}
+CRUMB = _COLOR["crumb"]
+INK = _COLOR["ink"]
+INK_MUTED = _COLOR["ink-muted"]
+BUTTER = _COLOR["butter"]
+LASER = _COLOR["laser"]
+SLIME = _COLOR["slime"]
+ALIEN = _COLOR["alien"]
+CRUST_BROWN = _COLOR["crust-brown"]
 
 EM = 1000  # wordmark units: 1em of Anton = 1000
 

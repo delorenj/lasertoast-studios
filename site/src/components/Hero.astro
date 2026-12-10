@@ -156,6 +156,9 @@ const crawl = [
             <p class="hud doneness-hint" data-hint>
                 Cook the toast how it pleases you.
             </p>
+            <button type="button" class="hud burn-key" data-burn>
+                Hold to fire
+            </button>
             <p class="hud doneness-title" id="doneness-title">Doneness</p>
             <div
                 class="meter doneness-meter"
@@ -252,48 +255,15 @@ const crawl = [
         align-items: center;
         gap: var(--space-4);
     }
-    .motion-toggle {
-        min-height: 32px;
-        padding: 4px 10px;
-        border: 2px solid var(--ink-muted);
-        border-radius: var(--radius-sm);
-        background: transparent;
-        color: var(--ink-muted);
-        cursor: pointer;
-    }
-    .motion-toggle[aria-pressed="true"] {
-        background: var(--ink);
-        border-color: var(--ink);
-        color: var(--crumb);
-    }
     .hero-id {
         color: var(--ink);
         text-decoration: none;
-    }
-    .hero-onair {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        color: var(--laser);
-    }
-    .rec {
-        width: 10px;
-        height: 10px;
-        border-radius: 50%;
-        background: var(--laser);
-        animation: rec 1.2s steps(1) infinite;
-    }
-    @keyframes rec {
-        50% {
-            opacity: 0;
-        }
     }
     .hero-bar .hud {
         white-space: nowrap;
     }
     @media (max-width: 640px) {
-        .hero-clock,
-        .hero-onair {
+        .hero-clock {
             display: none;
         }
     }
@@ -554,6 +524,21 @@ const crawl = [
         max-width: 30ch;
         color: var(--zap);
     }
+    .burn-key {
+        min-height: 44px;
+        padding: 4px 14px;
+        border: 2px solid var(--zap);
+        border-radius: var(--radius-sm);
+        background: transparent;
+        color: var(--zap);
+        cursor: pointer;
+        touch-action: none;
+        user-select: none;
+    }
+    .burn-key.is-on {
+        background: var(--zap);
+        color: var(--crumb);
+    }
     .doneness-title {
         margin: 0;
         color: var(--ink-muted);
@@ -644,15 +629,13 @@ const crawl = [
         :global(.is-live) .alien {
             animation: none;
         }
-        .alien-antenna,
-        .rec {
+        .alien-antenna {
             animation: none;
         }
     }
 </style>
 
 <script>
-    import { initHero, initMotionToggle } from "../scripts/hero";
-    initMotionToggle();
+    import { initHero } from "../scripts/hero";
     initHero();
 </script>

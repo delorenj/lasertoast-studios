@@ -105,7 +105,7 @@ TV-native only: hard cuts, a crawl, the OSD flash, a laser.
 - `motion-press` (80ms, two steps) for buttons.
 - `motion-boing` is the one springy thing, and only on direct input (poking a sticker).
 - `crawl-duration` (48s) keeps the ticker readable.
-- Everything holds still under `prefers-reduced-motion` and under `html[data-motion="off"]`. lasertoast.io sets the latter from its "Pause motion" button and remembers the choice for each viewer.
+- Everything holds still under `prefers-reduced-motion` and under `html[data-motion="off"]`. lasertoast.io sets the latter from the "Pause motion" button in its footer, on every page, and remembers the choice for each viewer.
 
 ## Accessibility
 

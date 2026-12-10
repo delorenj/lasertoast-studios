@@ -209,6 +209,11 @@ main:focus {
   font-size: 18px;
   line-height: 1;
 }
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+  }
+}
 
 /* ================= chips ================= */
 
@@ -320,7 +325,7 @@ main:focus {
   }
 }
 
-/* "Pause motion" in the hero bar: everything holds still */
+/* "Pause motion" (site footer): everything holds still */
 html[data-motion='off'] *,
 html[data-motion='off'] *::before,
 html[data-motion='off'] *::after {
