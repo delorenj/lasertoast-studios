@@ -28,6 +28,7 @@
   .card-live svg { width: 140px; height: auto; }
   .card-ctl { display: grid; gap: var(--space-4); justify-items: start; min-width: 0; }
   .card-ctl .hud { margin: 0; }
+  .card-ctl .meter { --meter-edge: var(--ink-muted); --meter-well: var(--crumb); }
   .card-cooked { margin: 0; min-height: 28px; font-family: var(--font-display); font-size: 28px; line-height: 1; color: var(--laser); visibility: hidden; }
   .card-cooked.is-on { visibility: visible; }
   .card-btns { display: flex; flex-wrap: wrap; gap: var(--space-4); }
@@ -108,12 +109,15 @@
       </div>
       <div class="card-ctl">
         <p class="hud" style="color: var(--ink-muted)">Doneness</p>
-        <ol class="meter" data-card-meter>
-          <li class="is-on">Squishy</li>
-          <li>Chewy</li>
-          <li>Crunchy</li>
-          <li>Charcoal</li>
-        </ol>
+        <div class="meter" data-card-meter role="meter" aria-label="Doneness" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Squishy" style="--meter: 0">
+          <div class="meter-track" aria-hidden="true"><span class="meter-fill"></span><span class="meter-needle"></span></div>
+          <ol class="meter-scale" aria-hidden="true">
+            <li class="is-on">Squishy</li>
+            <li>Chewy</li>
+            <li>Crunchy</li>
+            <li>Charcoal</li>
+          </ol>
+        </div>
         <p class="card-cooked" data-card-cooked aria-live="polite"></p>
         <div class="card-btns">
           <button class="btn" type="button" data-card-burn>Burn it</button>
@@ -173,7 +177,8 @@
     if (!root) return;
     var bread = root.querySelector('[data-card-bread]');
     var scorch = root.querySelector('[data-card-scorch]');
-    var meter = root.querySelectorAll('[data-card-meter] li');
+    var gauge = root.querySelector('[data-card-meter]');
+    var meter = gauge.querySelectorAll('.meter-scale li');
     var cooked = root.querySelector('[data-card-cooked]');
     var burn = root.querySelector('[data-card-burn]');
     var reset = root.querySelector('[data-card-reset]');
@@ -184,6 +189,10 @@
       scorch.style.display = level === 0 ? 'none' : '';
       scorch.setAttribute('stroke-dasharray', SCORCH[level] + ' 100');
       Array.prototype.forEach.call(meter, function (li, i) { li.classList.toggle('is-on', i === level); });
+      gauge.style.setProperty('--meter', String(level / 3));
+      gauge.setAttribute('aria-valuenow', String(Math.round((level / 3) * 100)));
+      gauge.setAttribute('aria-valuetext', meter[level].textContent);
+      gauge.classList.toggle('is-pegged', level === 3);
       cooked.textContent = level === 3 ? 'Uh oh. Sh*t’s cooked.' : '';
       cooked.classList.toggle('is-on', level === 3);
       burn.disabled = level === 3;

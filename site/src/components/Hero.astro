@@ -3,568 +3,656 @@
 // an upside-down alien drops in from the top edge, slices LASER with a miss
 // shot, then scribbles the toast. Then it's your turn.
 const crawl = [
-  'Now showing: two betas and a maybe. One more in the oven.',
-  'Squishy < Chewy < Crunchy < Charcoal',
-  'Liam is still a lamp',
-  'Mute the drums',
-  'No aim line. No power meter. No mercy.',
-  'Do not put a fork in the toaster',
-  'Channel 4 is not responding',
-  'Apps and games from a party you weren’t invited to. Yet.',
+    "Now showing: two betas and a maybe. One more in the oven.",
+    "Squishy < Chewy < Crunchy < Charcoal",
+    "Liam is still a lamp",
+    "Mute the drums",
+    "No aim line. No power meter. No mercy.",
+    "Do not put a fork in the toaster",
+    "Channel 4 is not responding",
+    "Apps and games. For me. But also, you.",
 ];
 ---
 
 <header class="hero" data-hero>
-  <div class="hero-bar wrap">
-    <a class="hero-id hud" href="/">Lasertoast Studios</a>
-    <span class="hero-onair hud"><span class="rec" aria-hidden="true"></span>On air</span>
-    <span class="hero-right">
-      <button type="button" class="motion-toggle hud" data-motion-toggle aria-pressed="false">Pause motion</button>
-      <span class="hero-clock hud" aria-hidden="true">CH 00 · <span data-clock>--:--</span></span>
-    </span>
-  </div>
+    <div class="hero-bar wrap">
+        <a class="hero-id hud" href="/">
+            Lasertoast Studios
+        </a>
+        <span class="hero-right">
+            <span class="hero-clock hud" aria-hidden="true">
+                CH 00 · <span data-clock>--:--</span>
+            </span>
+        </span>
+    </div>
 
-  <svg class="alien" data-alien viewBox="0 0 200 190" aria-hidden="true">
-    <!-- upside down: chin at the top edge, antennae pointing at the page -->
-    <g class="alien-antenna">
-      <path d="M86 128 L66 168" class="alien-stalk-o" />
-      <path d="M86 128 L66 168" class="alien-stalk" />
-      <circle cx="66" cy="170" r="8" class="alien-bulb" />
-    </g>
-    <g class="alien-antenna alien-antenna--r">
-      <path d="M116 128 L136 160" class="alien-stalk-o" />
-      <path d="M116 128 L136 160" class="alien-stalk" />
-      <circle data-muzzle cx="137" cy="162" r="8" class="alien-bulb" />
-    </g>
-    <ellipse cx="100" cy="98" rx="56" ry="38" class="alien-o" />
-    <ellipse cx="100" cy="48" rx="33" ry="36" class="alien-o" />
-    <ellipse cx="100" cy="98" rx="52" ry="34" class="alien-skin" />
-    <ellipse cx="100" cy="48" rx="29" ry="32" class="alien-skin" />
-    <!-- tongue, lolling up out of the corner of the grin -->
-    <rect x="86" y="4" width="13" height="22" rx="6" class="alien-tongue" />
-    <path d="M84 30 Q100 16 114 28" class="alien-mouth" />
-    <g class="alien-eye" data-eye="big">
-      <circle cx="118" cy="88" r="19" class="alien-white" />
-      <g data-pupil><circle cx="118" cy="88" r="9" class="alien-pupil" /><circle cx="115" cy="85" r="3" class="alien-glint" /></g>
-      <rect x="99" y="69" width="38" height="0" class="alien-lid" data-lid />
-    </g>
-    <g class="alien-eye" data-eye="small">
-      <circle cx="80" cy="84" r="12" class="alien-white" />
-      <g data-pupil><circle cx="80" cy="84" r="5.8" class="alien-pupil" /><circle cx="78" cy="82" r="2" class="alien-glint" /></g>
-      <rect x="68" y="72" width="24" height="0" class="alien-lid" data-lid />
-    </g>
-  </svg>
-
-  <svg class="beam" data-beam aria-hidden="true">
-    <line data-beam-outer class="beam-outer" x1="0" y1="0" x2="0" y2="0" />
-    <line data-beam-core class="beam-core" x1="0" y1="0" x2="0" y2="0" />
-    <circle data-beam-hit class="beam-hit" r="0" cx="0" cy="0" />
-  </svg>
-
-  <div class="hero-stage wrap">
-    <h1 class="wordmark" data-wordmark aria-label="Lasertoast Studios">
-      <span class="wm-line wm-laser" data-cut aria-hidden="true">
-        <span class="wm-piece wm-piece--a">Laser</span>
-        <span class="wm-piece wm-piece--b">Laser</span>
-      </span>
-      <span class="wm-line" aria-hidden="true">
-        T<span class="toast" data-toast>
-          <svg viewBox="0 0 100 110" data-toast-svg>
-            <defs>
-              <clipPath id="toast-clip">
-                <circle cx="31" cy="34" r="25" />
-                <circle cx="69" cy="34" r="25" />
-                <rect x="14" y="34" width="72" height="72" rx="9" />
-              </clipPath>
-            </defs>
-            <g class="toast-crust">
-              <circle cx="31" cy="34" r="29" />
-              <circle cx="69" cy="34" r="29" />
-              <rect x="10" y="34" width="80" height="76" rx="12" />
+    <svg class="alien" data-alien viewBox="0 0 200 190" aria-hidden="true">
+        <!-- upside down: chin at the top edge, antennae pointing at the page -->
+        <g class="alien-antenna">
+            <path d="M86 128 L66 168" class="alien-stalk-o" />
+            <path d="M86 128 L66 168" class="alien-stalk" />
+            <circle cx="66" cy="170" r="8" class="alien-bulb" />
+        </g>
+        <g class="alien-antenna alien-antenna--r">
+            <path d="M116 128 L136 160" class="alien-stalk-o" />
+            <path d="M116 128 L136 160" class="alien-stalk" />
+            <circle data-muzzle cx="137" cy="162" r="8" class="alien-bulb" />
+        </g>
+        <ellipse cx="100" cy="98" rx="56" ry="38" class="alien-o" />
+        <ellipse cx="100" cy="48" rx="33" ry="36" class="alien-o" />
+        <ellipse cx="100" cy="98" rx="52" ry="34" class="alien-skin" />
+        <ellipse cx="100" cy="48" rx="29" ry="32" class="alien-skin" />
+        <!-- tongue, lolling up out of the corner of the grin -->
+        <rect x="86" y="4" width="13" height="22" rx="6" class="alien-tongue" />
+        <path d="M84 30 Q100 16 114 28" class="alien-mouth" />
+        <g class="alien-eye" data-eye="big">
+            <circle cx="118" cy="88" r="19" class="alien-white" />
+            <g data-pupil>
+                <circle cx="118" cy="88" r="9" class="alien-pupil" />
+                <circle cx="115" cy="85" r="3" class="alien-glint" />
             </g>
-            <g clip-path="url(#toast-clip)">
-              <rect class="toast-bread" data-bread x="0" y="0" width="100" height="110" />
-              <path class="toast-scorch" data-scorch d="" />
+            <rect
+                x="99"
+                y="69"
+                width="38"
+                height="0"
+                class="alien-lid"
+                data-lid
+            />
+        </g>
+        <g class="alien-eye" data-eye="small">
+            <circle cx="80" cy="84" r="12" class="alien-white" />
+            <g data-pupil>
+                <circle cx="80" cy="84" r="5.8" class="alien-pupil" />
+                <circle cx="78" cy="82" r="2" class="alien-glint" />
             </g>
-          </svg>
-        </span>ast
-      </span>
-      <span class="wm-studios hud" aria-hidden="true">Studios</span>
-    </h1>
+            <rect
+                x="68"
+                y="72"
+                width="24"
+                height="0"
+                class="alien-lid"
+                data-lid
+            />
+        </g>
+    </svg>
 
-    <div class="hero-info">
-      <p class="hero-tag">Apps and games from a party you weren&rsquo;t invited to. <mark>Yet.</mark></p>
-      <div class="hero-ctas">
-        <a class="btn" href="#guide">What&rsquo;s on tonight <span class="arrow" aria-hidden="true">&darr;</span></a>
-        <button class="btn btn--ghost" type="button" data-play-ident>Play the station ID</button>
-      </div>
+    <svg class="beam" data-beam aria-hidden="true">
+        <line data-beam-outer class="beam-outer" x1="0" y1="0" x2="0" y2="0" />
+        <line data-beam-core class="beam-core" x1="0" y1="0" x2="0" y2="0" />
+        <circle data-beam-hit class="beam-hit" r="0" cx="0" cy="0" />
+    </svg>
+
+    <div class="hero-stage wrap">
+        <h1 class="wordmark" data-wordmark aria-label="Lasertoast Studios">
+            <span class="wm-line wm-laser" data-cut aria-hidden="true">
+                <span class="wm-piece wm-piece--a">Laser</span>
+                <span class="wm-piece wm-piece--b">Laser</span>
+            </span>
+            <span class="wm-line" aria-hidden="true">
+                T
+                <span class="toast" data-toast>
+                    <svg viewBox="0 0 100 110" data-toast-svg>
+                        <defs>
+                            <clipPath id="toast-clip">
+                                <circle cx="31" cy="34" r="25" />
+                                <circle cx="69" cy="34" r="25" />
+                                <rect
+                                    x="14"
+                                    y="34"
+                                    width="72"
+                                    height="72"
+                                    rx="9"
+                                />
+                            </clipPath>
+                        </defs>
+                        <g class="toast-crust">
+                            <circle cx="31" cy="34" r="29" />
+                            <circle cx="69" cy="34" r="29" />
+                            <rect
+                                x="10"
+                                y="34"
+                                width="80"
+                                height="76"
+                                rx="12"
+                            />
+                        </g>
+                        <g clip-path="url(#toast-clip)">
+                            <rect
+                                class="toast-bread"
+                                data-bread
+                                x="0"
+                                y="0"
+                                width="100"
+                                height="110"
+                            />
+                            <path class="toast-scorch" data-scorch d="" />
+                        </g>
+                    </svg>
+                </span>
+                ast
+            </span>
+            <span class="wm-studios hud" aria-hidden="true">
+                Studios
+            </span>
+        </h1>
+
+        <div class="hero-info">
+            <p class="hero-tag">
+                I wanted these apps to exist. Now they do. That's basically
+                it.{" "}
+            </p>
+            <div class="hero-ctas">
+                <a class="btn" href="#guide">
+                    Check 'em out or whatever{" "}
+                    <span class="arrow" aria-hidden="true">
+                        &darr;
+                    </span>
+                </a>
+            </div>
+        </div>
+
+        <div class="doneness" data-doneness>
+            <p class="hud doneness-hint" data-hint>
+                Cook the toast how it pleases you.
+            </p>
+            <p class="hud doneness-title" id="doneness-title">Doneness</p>
+            <div
+                class="meter doneness-meter"
+                data-meter
+                role="meter"
+                aria-labelledby="doneness-title"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+                aria-valuetext="Squishy"
+                style="--meter: 0"
+            >
+                <div class="meter-track" aria-hidden="true">
+                    <span class="meter-fill"></span>
+                    <span class="meter-needle"></span>
+                </div>
+                <ol class="meter-scale" aria-hidden="true">
+                    <li class="is-on">Squishy</li>
+                    <li>Chewy</li>
+                    <li>Crunchy</li>
+                    <li>Charred</li>
+                </ol>
+            </div>
+            <div class="cooked" data-cooked>
+                <p class="cooked-line">Mmm. Burnt AF or GTFO</p>
+                <button class="btn btn--crumb" type="button" data-new-slice>
+                    New slice
+                </button>
+            </div>
+        </div>
     </div>
 
-    <div class="doneness" data-doneness>
-      <p class="hud doneness-hint" data-hint>Aim at the toast. Hold to fire.</p>
-      <p class="hud doneness-title">Doneness</p>
-      <ol class="meter doneness-scale">
-        <li class="is-on">Squishy</li>
-        <li>Chewy</li>
-        <li>Crunchy</li>
-        <li>Charcoal</li>
-      </ol>
-      <div class="cooked" data-cooked>
-        <p class="cooked-line">Uh oh. Sh*t&rsquo;s cooked.</p>
-        <button class="btn btn--crumb" type="button" data-new-slice>New slice</button>
-      </div>
+    <div class="crawl" role="region" aria-label="Ticker">
+        <div class="crawl-track">
+            <ul>
+                {crawl.map((c) => (
+                    <li>{c}</li>
+                ))}
+            </ul>
+            <ul aria-hidden="true">
+                {crawl.map((c) => (
+                    <li>{c}</li>
+                ))}
+            </ul>
+        </div>
     </div>
-  </div>
 
-  <div class="crawl" role="region" aria-label="Ticker">
-    <div class="crawl-track">
-      <ul>{crawl.map((c) => <li>{c}</li>)}</ul>
-      <ul aria-hidden="true">{crawl.map((c) => <li>{c}</li>)}</ul>
-    </div>
-  </div>
-
-  <dialog class="ident" data-ident aria-label="Lasertoast station ID">
-    <div class="ident-frame">
-      <video data-ident-video playsinline preload="none" data-poster="/media/station-id-poster.jpg" controls>
-        <source src="/media/station-id.mp4" type="video/mp4" />
-      </video>
-      <form method="dialog"><button class="btn" type="submit">Back to the broadcast</button></form>
-    </div>
-  </dialog>
+    <dialog class="ident" data-ident aria-label="Lasertoast station ID">
+        <div class="ident-frame">
+            <video
+                data-ident-video
+                playsinline
+                preload="none"
+                data-poster="/media/station-id-poster.jpg"
+                controls
+            >
+                <source src="/media/station-id.mp4" type="video/mp4" />
+            </video>
+            <form method="dialog">
+                <button class="btn" type="submit">
+                    Back to the broadcast
+                </button>
+            </form>
+        </div>
+    </dialog>
 </header>
 
 <style>
-  .hero {
-    position: relative;
-    min-height: min(100svh, 980px);
-    display: grid;
-    grid-template-rows: auto 1fr auto;
-    overflow: hidden;
-    background: var(--crumb);
-    isolation: isolate;
-  }
-
-  .hero-bar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: var(--space-4);
-    padding-block: var(--space-4);
-    color: var(--ink-muted);
-    position: relative;
-    z-index: 5;
-  }
-  .hero-id {
-    margin-left: clamp(96px, 12vw, 190px);
-  }
-  .hero-right {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-4);
-  }
-  .motion-toggle {
-    min-height: 32px;
-    padding: 4px 10px;
-    border: 2px solid var(--ink-muted);
-    border-radius: var(--radius-sm);
-    background: transparent;
-    color: var(--ink-muted);
-    cursor: pointer;
-  }
-  .motion-toggle[aria-pressed='true'] {
-    background: var(--ink);
-    border-color: var(--ink);
-    color: var(--crumb);
-  }
-  .hero-id {
-    color: var(--ink);
-    text-decoration: none;
-  }
-  .hero-onair {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    color: var(--laser);
-  }
-  .rec {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background: var(--laser);
-    animation: rec 1.2s steps(1) infinite;
-  }
-  @keyframes rec {
-    50% {
-      opacity: 0;
+    .hero {
+        position: relative;
+        min-height: min(100svh, 980px);
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        overflow: hidden;
+        background: var(--crumb);
+        isolation: isolate;
     }
-  }
-  .hero-bar .hud {
-    white-space: nowrap;
-  }
-  @media (max-width: 640px) {
-    .hero-clock,
-    .hero-onair {
-      display: none;
-    }
-  }
 
-  /* ---------- alien ---------- */
-  .alien {
-    position: absolute;
-    top: 0;
-    left: max(2vw, calc((100% - 1280px) / 2 + 8px));
-    width: clamp(104px, 13vw, 190px);
-    height: auto;
-    z-index: 3;
-    overflow: visible;
-    transform: translateY(-110%);
-    transform-origin: 50% 0;
-  }
-  :global(.is-live) .alien {
-    animation: peek 520ms cubic-bezier(0.34, 1.7, 0.6, 1) 250ms forwards;
-  }
-  @keyframes peek {
-    to {
-      transform: translateY(-12%);
-    }
-  }
-  .alien-o {
-    fill: var(--crumb);
-  }
-  .alien-skin {
-    fill: var(--alien);
-  }
-  .alien-stalk-o {
-    stroke: var(--crumb);
-    stroke-width: 11;
-    stroke-linecap: round;
-  }
-  .alien-stalk {
-    stroke: var(--alien);
-    stroke-width: 5;
-    stroke-linecap: round;
-  }
-  .alien-bulb {
-    fill: var(--slime);
-    stroke: var(--crumb);
-    stroke-width: 3.5;
-  }
-  .alien-white {
-    fill: var(--ink);
-    stroke: var(--crumb);
-    stroke-width: 3.5;
-  }
-  .alien-pupil {
-    fill: var(--crumb);
-  }
-  .alien-glint {
-    fill: var(--ink);
-  }
-  .alien-lid {
-    fill: var(--alien);
-  }
-  .alien-mouth {
-    fill: none;
-    stroke: var(--crumb);
-    stroke-width: 4;
-    stroke-linecap: round;
-  }
-  .alien-tongue {
-    fill: var(--laser);
-    stroke: var(--crumb);
-    stroke-width: 3;
-  }
-  .alien-antenna {
-    transform-origin: 86px 128px;
-    animation: wobble 2.4s ease-in-out infinite;
-  }
-  .alien-antenna--r {
-    transform-origin: 116px 128px;
-    animation-delay: -1.1s;
-  }
-  @keyframes wobble {
-    50% {
-      transform: rotate(6deg);
-    }
-  }
-
-  /* ---------- beam ---------- */
-  .beam {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 4;
-    pointer-events: none;
-    overflow: visible;
-  }
-  .beam line {
-    stroke-linecap: round;
-    visibility: hidden;
-  }
-  .beam-outer {
-    stroke: var(--laser);
-    stroke-width: 9;
-  }
-  .beam-core {
-    stroke: var(--ink);
-    stroke-width: 2.5;
-  }
-  .beam-hit {
-    fill: var(--ink);
-    stroke: var(--laser);
-    stroke-width: 4;
-  }
-  :global(.is-firing) .beam line {
-    visibility: visible;
-  }
-  :global(.spark) {
-    position: absolute;
-    z-index: 5;
-    width: 8px;
-    height: 8px;
-    pointer-events: none;
-    animation: spark 380ms steps(4) forwards;
-  }
-  @keyframes spark {
-    to {
-      transform: translate(var(--dx), var(--dy)) scale(0.2);
-      opacity: 0;
-    }
-  }
-
-  /* ---------- wordmark ---------- */
-  .hero-stage {
-    position: relative;
-    display: grid;
-    grid-template-columns: minmax(0, auto) minmax(250px, 1fr);
-    grid-template-rows: auto 1fr auto;
-    grid-template-areas:
-      'mark done'
-      'mark .'
-      'mark info';
-    align-content: center;
-    gap: var(--space-6) var(--space-10);
-    padding-block: var(--space-4) var(--space-10);
-  }
-  .wordmark {
-    grid-area: mark;
-    position: relative;
-    margin: 0;
-    display: grid;
-    justify-items: start;
-    font-family: var(--font-display);
-    font-weight: 400;
-    font-size: min(37vw, 30vw + 2rem, 42svh, 26rem);
-    line-height: 0.86;
-    text-transform: uppercase;
-    color: var(--ink);
-    user-select: none;
-    -webkit-user-select: none;
-    touch-action: none;
-    cursor: crosshair;
-  }
-  .wm-line {
-    display: block;
-    white-space: nowrap;
-  }
-  .wm-laser {
-    display: grid;
-    margin-bottom: 0.07em;
-  }
-  .wm-piece {
-    grid-area: 1 / 1;
-  }
-  .wm-piece--b {
-    visibility: hidden;
-  }
-  /* the miss shot: LASER is sliced along the beam, the low piece drops */
-  :global(.is-cut) .wm-piece--a {
-    clip-path: polygon(0 0, 100% 0, 100% 100%, 36% 100%, 2% 12%, 0 12%);
-  }
-  :global(.is-cut) .wm-piece--b {
-    visibility: visible;
-    clip-path: polygon(0 12%, 2% 12%, 36% 100%, 0 100%);
-    transform: translate(-0.02em, 0.045em) rotate(-1.2deg);
-    transition: transform 90ms steps(3);
-  }
-  .toast {
-    display: inline-block;
-    width: 0.62em;
-    height: 0.78em;
-    margin-inline: 0.02em;
-    vertical-align: -0.03em;
-    position: relative;
-  }
-  .toast svg {
-    width: 100%;
-    height: 100%;
-    overflow: visible;
-  }
-  .toast-crust {
-    fill: var(--crust-brown);
-  }
-  .toast-bread {
-    fill: var(--butter);
-  }
-  .toast-scorch {
-    fill: none;
-    stroke: var(--crumb);
-    stroke-width: 3.6;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-  }
-  .wm-studios {
-    margin-top: 0.5rem;
-    font-family: var(--font-sans);
-    font-weight: 700;
-    font-size: clamp(18px, 2.6vw, 34px);
-    letter-spacing: 0.42em;
-    color: var(--ink-muted);
-    padding-left: 0.2em;
-  }
-
-  /* ---------- info row ---------- */
-  .hero-info {
-    grid-area: info;
-    display: grid;
-    gap: var(--space-6);
-    align-content: end;
-    justify-self: end;
-    max-width: 520px;
-  }
-  .hero-tag {
-    margin: 0;
-    font: var(--text-heading);
-    font-size: clamp(20px, 2.2vw, 28px);
-    line-height: 1.25;
-  }
-  .hero-tag mark {
-    background: var(--butter);
-    color: var(--crumb);
-    padding: 0 6px;
-  }
-  .hero-ctas {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-4);
-  }
-
-  /* ---------- doneness meter ---------- */
-  .doneness {
-    grid-area: done;
-    align-self: start;
-    display: grid;
-    gap: var(--space-2);
-    justify-items: end;
-    text-align: right;
-  }
-  .doneness-hint {
-    margin: 0 0 var(--space-2);
-    max-width: 30ch;
-    color: var(--zap);
-  }
-  .doneness-title {
-    margin: 0;
-    color: var(--ink-muted);
-  }
-  .doneness-scale {
-    justify-content: end;
-  }
-  .cooked {
-    visibility: hidden;
-    display: grid;
-    justify-items: end;
-    gap: var(--space-2);
-    margin-top: var(--space-2);
-  }
-  .cooked.is-on {
-    visibility: visible;
-  }
-  .cooked-line {
-    margin: 0;
-    font-family: var(--font-display);
-    font-size: 28px;
-    line-height: 1;
-    color: var(--laser);
-  }
-
-  @media (max-width: 860px) {
-    .hero-stage {
-      grid-template-columns: 1fr;
-      grid-template-rows: none;
-      grid-template-areas:
-        'mark'
-        'info'
-        'done';
-      gap: var(--space-6);
-      align-content: start;
-    }
-    .hero-info {
-      justify-self: start;
+    .hero-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: var(--space-4);
+        padding-block: var(--space-4);
+        color: var(--ink-muted);
+        position: relative;
+        z-index: 5;
     }
     .hero-id {
-      margin-left: clamp(96px, 26vw, 140px);
+        margin-left: clamp(96px, 12vw, 190px);
     }
-    .doneness {
-      justify-items: start;
-      text-align: left;
+    .hero-right {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--space-4);
     }
-    .cooked {
-      justify-items: start;
+    .motion-toggle {
+        min-height: 32px;
+        padding: 4px 10px;
+        border: 2px solid var(--ink-muted);
+        border-radius: var(--radius-sm);
+        background: transparent;
+        color: var(--ink-muted);
+        cursor: pointer;
     }
-    .doneness-scale {
-      justify-content: start;
+    .motion-toggle[aria-pressed="true"] {
+        background: var(--ink);
+        border-color: var(--ink);
+        color: var(--crumb);
     }
-    .doneness-scale li {
-      padding: 5px 7px;
-      font-size: 11px;
+    .hero-id {
+        color: var(--ink);
+        text-decoration: none;
     }
-  }
+    .hero-onair {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--laser);
+    }
+    .rec {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--laser);
+        animation: rec 1.2s steps(1) infinite;
+    }
+    @keyframes rec {
+        50% {
+            opacity: 0;
+        }
+    }
+    .hero-bar .hud {
+        white-space: nowrap;
+    }
+    @media (max-width: 640px) {
+        .hero-clock,
+        .hero-onair {
+            display: none;
+        }
+    }
 
-  /* ---------- station ID dialog ---------- */
-  .ident {
-    width: min(1100px, 100% - 32px);
-    max-height: calc(100svh - 24px);
-    padding: 0;
-    border: 4px solid var(--crumb);
-    border-radius: var(--radius-lg);
-    background: var(--crumb);
-    box-shadow: 10px 10px 0 var(--laser);
-    color: var(--ink);
-  }
-  .ident::backdrop {
-    background: rgb(23 18 14 / 0.92);
-  }
-  .ident-frame {
-    display: grid;
-    gap: var(--space-4);
-    justify-items: center;
-    padding-bottom: var(--space-4);
-  }
-  .ident video {
-    width: 100%;
-    max-height: calc(100svh - 120px);
-    aspect-ratio: 16 / 9;
-    background: var(--crumb);
-  }
-
-  @media (prefers-reduced-motion: reduce) {
+    /* ---------- alien ---------- */
     .alien {
-      transform: translateY(-12%);
+        position: absolute;
+        top: 0;
+        left: max(2vw, calc((100% - 1280px) / 2 + 8px));
+        width: clamp(104px, 13vw, 190px);
+        height: auto;
+        z-index: 3;
+        overflow: visible;
+        transform: translateY(-110%);
+        transform-origin: 50% 0;
     }
     :global(.is-live) .alien {
-      animation: none;
+        animation: peek 520ms cubic-bezier(0.34, 1.7, 0.6, 1) 250ms forwards;
     }
-    .alien-antenna,
-    .rec {
-      animation: none;
+    @keyframes peek {
+        to {
+            transform: translateY(-12%);
+        }
     }
-  }
+    .alien-o {
+        fill: var(--crumb);
+    }
+    .alien-skin {
+        fill: var(--alien);
+    }
+    .alien-stalk-o {
+        stroke: var(--crumb);
+        stroke-width: 11;
+        stroke-linecap: round;
+    }
+    .alien-stalk {
+        stroke: var(--alien);
+        stroke-width: 5;
+        stroke-linecap: round;
+    }
+    .alien-bulb {
+        fill: var(--slime);
+        stroke: var(--crumb);
+        stroke-width: 3.5;
+    }
+    .alien-white {
+        fill: var(--ink);
+        stroke: var(--crumb);
+        stroke-width: 3.5;
+    }
+    .alien-pupil {
+        fill: var(--crumb);
+    }
+    .alien-glint {
+        fill: var(--ink);
+    }
+    .alien-lid {
+        fill: var(--alien);
+    }
+    .alien-mouth {
+        fill: none;
+        stroke: var(--crumb);
+        stroke-width: 4;
+        stroke-linecap: round;
+    }
+    .alien-tongue {
+        fill: var(--laser);
+        stroke: var(--crumb);
+        stroke-width: 3;
+    }
+    .alien-antenna {
+        transform-origin: 86px 128px;
+        animation: wobble 2.4s ease-in-out infinite;
+    }
+    .alien-antenna--r {
+        transform-origin: 116px 128px;
+        animation-delay: -1.1s;
+    }
+    @keyframes wobble {
+        50% {
+            transform: rotate(6deg);
+        }
+    }
+
+    /* ---------- beam ---------- */
+    .beam {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 4;
+        pointer-events: none;
+        overflow: visible;
+    }
+    .beam line {
+        stroke-linecap: round;
+        visibility: hidden;
+    }
+    .beam-outer {
+        stroke: var(--laser);
+        stroke-width: 9;
+    }
+    .beam-core {
+        stroke: var(--ink);
+        stroke-width: 2.5;
+    }
+    .beam-hit {
+        fill: var(--ink);
+        stroke: var(--laser);
+        stroke-width: 4;
+    }
+    :global(.is-firing) .beam line {
+        visibility: visible;
+    }
+    :global(.spark) {
+        position: absolute;
+        z-index: 5;
+        width: 8px;
+        height: 8px;
+        pointer-events: none;
+        animation: spark 380ms steps(4) forwards;
+    }
+    @keyframes spark {
+        to {
+            transform: translate(var(--dx), var(--dy)) scale(0.2);
+            opacity: 0;
+        }
+    }
+
+    /* ---------- wordmark ---------- */
+    .hero-stage {
+        position: relative;
+        display: grid;
+        grid-template-columns: minmax(0, auto) minmax(250px, 1fr);
+        grid-template-rows: auto 1fr auto;
+        grid-template-areas:
+            "mark done"
+            "mark ."
+            "mark info";
+        align-content: center;
+        gap: var(--space-6) var(--space-10);
+        padding-block: var(--space-4) var(--space-10);
+    }
+    .wordmark {
+        grid-area: mark;
+        position: relative;
+        margin: 0;
+        display: grid;
+        justify-items: start;
+        font-family: var(--font-display);
+        font-weight: 400;
+        font-size: min(37vw, 30vw + 2rem, 42svh, 26rem);
+        line-height: 0.86;
+        text-transform: uppercase;
+        color: var(--ink);
+        user-select: none;
+        -webkit-user-select: none;
+        touch-action: none;
+        cursor: crosshair;
+    }
+    .wm-line {
+        display: block;
+        white-space: nowrap;
+    }
+    .wm-laser {
+        display: grid;
+        margin-bottom: 0.07em;
+    }
+    .wm-piece {
+        grid-area: 1 / 1;
+    }
+    .wm-piece--b {
+        visibility: hidden;
+    }
+    /* the miss shot: LASER is sliced along the beam, the low piece drops */
+    :global(.is-cut) .wm-piece--a {
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 36% 100%, 2% 12%, 0 12%);
+    }
+    :global(.is-cut) .wm-piece--b {
+        visibility: visible;
+        clip-path: polygon(0 12%, 2% 12%, 36% 100%, 0 100%);
+        transform: translate(-0.02em, 0.045em) rotate(-1.2deg);
+        transition: transform 90ms steps(3);
+    }
+    .toast {
+        display: inline-block;
+        width: 0.62em;
+        height: 0.78em;
+        margin-inline: 0.02em;
+        vertical-align: -0.03em;
+        position: relative;
+    }
+    .toast svg {
+        width: 100%;
+        height: 100%;
+        overflow: visible;
+    }
+    .toast-crust {
+        fill: var(--crust-brown);
+    }
+    .toast-bread {
+        fill: var(--butter);
+    }
+    .toast-scorch {
+        fill: none;
+        stroke: var(--crumb);
+        stroke-width: 3.6;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+    }
+    .wm-studios {
+        margin-top: 0.5rem;
+        font-family: var(--font-sans);
+        font-weight: 700;
+        font-size: clamp(18px, 2.6vw, 34px);
+        letter-spacing: 0.42em;
+        color: var(--ink-muted);
+        padding-left: 0.2em;
+    }
+
+    /* ---------- info row ---------- */
+    .hero-info {
+        grid-area: info;
+        display: grid;
+        gap: var(--space-6);
+        align-content: end;
+        justify-self: end;
+        max-width: 520px;
+    }
+    .hero-tag {
+        margin: 0;
+        font: var(--text-heading);
+        font-size: clamp(20px, 2.2vw, 28px);
+        line-height: 1.25;
+    }
+    .hero-tag mark {
+        background: var(--butter);
+        color: var(--crumb);
+        padding: 0 6px;
+    }
+    .hero-ctas {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-4);
+    }
+
+    /* ---------- doneness meter ---------- */
+    .doneness {
+        grid-area: done;
+        align-self: start;
+        display: grid;
+        gap: var(--space-2);
+        justify-items: end;
+        text-align: right;
+    }
+    .doneness-hint {
+        margin: 0 0 var(--space-2);
+        max-width: 30ch;
+        color: var(--zap);
+    }
+    .doneness-title {
+        margin: 0;
+        color: var(--ink-muted);
+    }
+    .doneness-meter {
+        width: min(100%, 340px);
+        text-align: center;
+    }
+    .cooked {
+        visibility: hidden;
+        display: grid;
+        justify-items: end;
+        gap: var(--space-2);
+        margin-top: var(--space-2);
+    }
+    .cooked.is-on {
+        visibility: visible;
+    }
+    .cooked-line {
+        margin: 0;
+        font-family: var(--font-display);
+        font-size: 28px;
+        line-height: 1;
+        color: var(--laser);
+    }
+
+    @media (max-width: 860px) {
+        .hero-stage {
+            grid-template-columns: 1fr;
+            grid-template-rows: none;
+            grid-template-areas:
+                "mark"
+                "info"
+                "done";
+            gap: var(--space-6);
+            align-content: start;
+        }
+        .hero-info {
+            justify-self: start;
+        }
+        .hero-id {
+            margin-left: clamp(96px, 26vw, 140px);
+        }
+        .doneness {
+            justify-items: start;
+            text-align: left;
+        }
+        .cooked {
+            justify-items: start;
+        }
+        .doneness-meter .meter-scale li {
+            font-size: 10px;
+            letter-spacing: 0.04em;
+        }
+    }
+
+    /* ---------- station ID dialog ---------- */
+    .ident {
+        width: min(1100px, 100% - 32px);
+        max-height: calc(100svh - 24px);
+        padding: 0;
+        border: 4px solid var(--crumb);
+        border-radius: var(--radius-lg);
+        background: var(--crumb);
+        box-shadow: 10px 10px 0 var(--laser);
+        color: var(--ink);
+    }
+    .ident::backdrop {
+        background: rgb(23 18 14 / 0.92);
+    }
+    .ident-frame {
+        display: grid;
+        gap: var(--space-4);
+        justify-items: center;
+        padding-bottom: var(--space-4);
+    }
+    .ident video {
+        width: 100%;
+        max-height: calc(100svh - 120px);
+        aspect-ratio: 16 / 9;
+        background: var(--crumb);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .alien {
+            transform: translateY(-12%);
+        }
+        :global(.is-live) .alien {
+            animation: none;
+        }
+        .alien-antenna,
+        .rec {
+            animation: none;
+        }
+    }
 </style>
 
 <script>
-  import { initHero, initMotionToggle } from '../scripts/hero';
-  initMotionToggle();
-  initHero();
+    import { initHero, initMotionToggle } from "../scripts/hero";
+    initMotionToggle();
+    initHero();
 </script>

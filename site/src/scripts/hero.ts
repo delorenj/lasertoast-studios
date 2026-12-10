@@ -2,8 +2,8 @@
 
 type Pt = { x: number; y: number };
 
-const LEVELS = ['Squishy', 'Chewy', 'Crunchy', 'Charcoal'] as const;
-const THRESHOLDS = [0, 160, 560, 1150]; // scorch length, toast-svg units
+const THRESHOLDS = [0, 160, 560, 1150]; // scorch length (toast-svg units) where each step starts
+const PEG = 1700; // scorch length that pegs the gauge at the far end of the last step
 const BREAD = ['var(--butter)', 'var(--toast)', 'var(--toast-dark)', 'var(--charcoal)'];
 
 export function initHero() {
@@ -22,7 +22,8 @@ export function initHero() {
   const toastSvg = $<SVGSVGElement>('[data-toast-svg]');
   const scorch = $<SVGPathElement>('[data-scorch]');
   const bread = $<SVGRectElement>('[data-bread]');
-  const scale = [...hero.querySelectorAll<HTMLLIElement>('.doneness-scale li')];
+  const meter = $<HTMLElement>('[data-meter]');
+  const scale = [...meter.querySelectorAll<HTMLLIElement>('.meter-scale li')];
   const hint = $<HTMLElement>('[data-hint]');
   const cooked = $<HTMLElement>('[data-cooked]');
   const cut = $<HTMLElement>('[data-cut]');
@@ -101,10 +102,26 @@ export function initHero() {
     }, 400);
   };
 
+  // the gauge: each step is a quarter of the track, filled by scorch length within it
+  const gauge = (b: number) => {
+    const ends = [...THRESHOLDS, PEG];
+    let i = 0;
+    while (i < THRESHOLDS.length - 1 && b >= ends[i + 1]) i++;
+    const k = Math.min(1, Math.max(0, (b - ends[i]) / (ends[i + 1] - ends[i])));
+    return (i + k) / THRESHOLDS.length;
+  };
+  const setGauge = (b: number) => {
+    const v = gauge(b);
+    meter.style.setProperty('--meter', v.toFixed(4));
+    meter.setAttribute('aria-valuenow', String(Math.round(v * 100)));
+    meter.classList.toggle('is-pegged', v >= 1);
+  };
+
   const setLevel = (n: number) => {
     if (n === level) return;
     level = n;
     scale.forEach((li, i) => li.classList.toggle('is-on', i === n));
+    meter.setAttribute('aria-valuetext', scale[n]?.textContent?.trim() ?? '');
     bread.style.fill = BREAD[n];
     if (n === 3) {
       cooked.classList.add('is-on');
@@ -131,6 +148,7 @@ export function initHero() {
     let n = 0;
     for (let i = 0; i < THRESHOLDS.length; i++) if (burnt >= THRESHOLDS[i]) n = i;
     setLevel(n);
+    setGauge(burnt);
   };
 
   let raf = 0;
@@ -212,6 +230,7 @@ export function initHero() {
     burnt = 0;
     scorch.setAttribute('d', '');
     setLevel(0);
+    setGauge(0);
     cooked.classList.remove('is-on');
     hint.textContent = 'Fresh slice. Go easy.';
   });

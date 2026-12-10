@@ -76,12 +76,15 @@
       </svg>
       <div class="card-meter-info">
         <p class="hud" style="color: var(--ink-muted)">Doneness</p>
-        <ol class="meter" data-card-meter>
-          <li class="is-on">Squishy</li>
-          <li>Chewy</li>
-          <li>Crunchy</li>
-          <li>Charcoal</li>
-        </ol>
+        <div class="meter" data-card-meter role="meter" aria-label="Doneness" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Squishy" style="--meter: 0">
+          <div class="meter-track" aria-hidden="true"><span class="meter-fill"></span><span class="meter-needle"></span></div>
+          <ol class="meter-scale" aria-hidden="true">
+            <li class="is-on">Squishy</li>
+            <li>Chewy</li>
+            <li>Crunchy</li>
+            <li>Charcoal</li>
+          </ol>
+        </div>
         <p class="hud card-hint" data-card-hint aria-live="polite">Fresh slice. Go easy.</p>
         <div class="card-controls">
           <button class="btn" type="button" data-card-burn>Burn it more</button>
@@ -92,14 +95,14 @@
         </div>
       </div>
     </div>
-    <p class="hud" style="margin: var(--space-6) 0 0; color: var(--ink-muted)">.meter · li.is-on · one lit at a time, hue by step: butter, toast, toast-dark, laser</p>
+    <p class="hud" style="margin: var(--space-6) 0 0; color: var(--ink-muted)">.meter · role=&quot;meter&quot; · --meter 0&ndash;1 drives fill + needle · .is-on names the zone · .is-pegged at the top · zones butter, toast, toast-dark, laser</p>
   </section>
 
   <section class="card-block" aria-labelledby="card-g-use">
     <p class="hud card-section" id="card-g-use">Which one</p>
     <dl class="card-use">
       <dt class="hud">.mixer</dt><dd>The reader chooses. Each key is a button, exactly one is on, and it changes the thing now.</dd>
-      <dt class="hud">.meter</dt><dd>The thing reports. It is a list, not a control. Something else moves it up, and something else resets it.</dd>
+      <dt class="hud">.meter</dt><dd>The thing reports. It is a gauge, not a control. Something else moves it up, and something else resets it.</dd>
     </dl>
   </section>
 
@@ -137,7 +140,8 @@
       badge.textContent = key.getAttribute('data-mix');
     });
 
-    var steps = Array.prototype.slice.call(document.querySelectorAll('[data-card-meter] li'));
+    var meter = document.querySelector('[data-card-meter]');
+    var steps = Array.prototype.slice.call(meter.querySelectorAll('.meter-scale li'));
     var bread = document.querySelector('[data-card-bread]');
     var hint = document.querySelector('[data-card-hint]');
     var cooked = document.querySelector('[data-card-cooked]');
@@ -148,6 +152,10 @@
     function set(n) {
       level = n;
       steps.forEach(function (li, i) { li.classList.toggle('is-on', i === n); });
+      meter.style.setProperty('--meter', String(n / 3));
+      meter.setAttribute('aria-valuenow', String(Math.round((n / 3) * 100)));
+      meter.setAttribute('aria-valuetext', steps[n].textContent);
+      meter.classList.toggle('is-pegged', n === 3);
       bread.style.fill = fills[n];
       hint.textContent = hints[n];
       cooked.classList.toggle('is-on', n === 3);
