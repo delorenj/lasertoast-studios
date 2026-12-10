@@ -497,7 +497,7 @@ html[data-motion='off'] *::after {
 .meter {
   --meter: 0;
   --meter-h: 18px;
-  --meter-edge: var(--crust); /* border, zone dividers, label ticks; set to ink-muted when the meter sits on crust */
+  --meter-edge: color-mix(in srgb, var(--ink-muted) 60%, var(--crumb)); /* border, zone dividers, label ticks: 3.7:1 on crumb, 3.1:1 on crust */
   --meter-well: var(--crumb); /* the empty track */
   display: grid;
   gap: var(--space-2);
