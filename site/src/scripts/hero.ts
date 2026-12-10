@@ -215,28 +215,25 @@ export function initHero() {
     if (level !== 3) hint.textContent = 'Keep going.';
   };
 
-  // mouse: the beam is always on and goes wherever the pointer goes;
-  // it only cooks when it crosses the slice. Links and buttons get a break.
+  // the beam follows the pointer while the button is down; it only cooks
+  // where it crosses the slice
   hero.addEventListener('pointermove', (e) => {
     look(e.clientX, e.clientY);
-    if (e.pointerType === 'mouse') {
-      if (interactive(e.target)) stop();
-      // browsers send a still mousemove when the page shifts under a resting
-      // cursor; only a hand on the mouse takes over from the opening demo
-      else if (firing || e.movementX || e.movementY) start(e.clientX, e.clientY);
-    } else if (firing) aim(e.clientX, e.clientY);
+    if (firing) aim(e.clientX, e.clientY);
   });
-  hero.addEventListener('pointerleave', (e) => e.pointerType === 'mouse' && stop());
 
-  // touch and pen: drag on the wordmark (the rest of the hero scrolls)
+  // mouse: press anywhere in the hero (links and buttons excepted).
+  // touch and pen: press on the wordmark (the rest of the hero scrolls)
   hero.addEventListener('pointerdown', (e) => {
-    if (e.pointerType === 'mouse' || interactive(e.target)) return;
-    if (!wordmark.contains(e.target as Node)) return;
+    if (interactive(e.target) || e.button !== 0) return;
+    if (e.pointerType === 'mouse') e.preventDefault(); // no text selection mid-burn
+    else if (!wordmark.contains(e.target as Node)) return;
     look(e.clientX, e.clientY);
     start(e.clientX, e.clientY);
   });
-  window.addEventListener('pointerup', (e) => e.pointerType !== 'mouse' && stop());
+  window.addEventListener('pointerup', stop);
   window.addEventListener('pointercancel', stop);
+  hero.addEventListener('pointerleave', (e) => e.pointerType === 'mouse' && stop());
 
   // keyboard: a button that only shows when focused. Hold Space and the
   // beam walks the zigzag back and forth over the slice
@@ -339,7 +336,7 @@ export function initHero() {
         const next = () => {
           if (i >= pts.length - 1) {
             fire(false);
-            hint.textContent = coarse ? 'Your turn. Drag across the toast.' : 'Your turn. Point at the toast.';
+            hint.textContent = coarse ? 'Your turn. Drag across the toast.' : 'Your turn. Click and drag across the toast.';
             cancelled = true;
             return;
           }
