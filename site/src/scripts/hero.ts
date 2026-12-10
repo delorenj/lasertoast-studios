@@ -1,4 +1,4 @@
-// The station ident: laser, toast, alien, doneness. Vanilla, no framework.
+// The hero: laser, toast, alien, doneness. Vanilla, no framework.
 
 type Pt = { x: number; y: number };
 
@@ -365,16 +365,4 @@ export function initHero() {
   } else {
     demo.run();
   }
-
-  // ---------- station ID ----------
-  const ident = $<HTMLDialogElement>('[data-ident]');
-  const video = $<HTMLVideoElement>('[data-ident-video]');
-  hero.querySelector<HTMLButtonElement>('[data-play-ident]')?.addEventListener('click', () => {
-    if (!video.poster && video.dataset.poster) video.poster = video.dataset.poster;
-    ident.showModal();
-    video.currentTime = 0;
-    video.play().catch(() => {});
-  });
-  ident.addEventListener('close', () => video.pause());
-  ident.addEventListener('click', (e) => e.target === ident && ident.close());
 }

@@ -1,10 +1,10 @@
 ---
-// Station ident. The wordmark from the logo, set live so the laser can hit it:
+// The hero. The wordmark from the logo, set live so the laser can hit it:
 // an upside-down alien drops in from the top edge, slices LASER with a miss
 // shot, then scribbles the toast. Then it's your turn.
 const crawl = [
     "Now showing: two betas and a maybe. One more in the oven.",
-    "Squishy < Chewy < Crunchy < Charcoal",
+    "Squishy < Chewy < Crunchy < Charred",
     "Liam is still a lamp",
     "Mute the drums",
     "No aim line. No power meter. No mercy.",
@@ -206,24 +206,6 @@ const crawl = [
         </div>
     </div>
 
-    <dialog class="ident" data-ident aria-label="Lasertoast station ID">
-        <div class="ident-frame">
-            <video
-                data-ident-video
-                playsinline
-                preload="none"
-                data-poster="/media/station-id-poster.jpg"
-                controls
-            >
-                <source src="/media/station-id.mp4" type="video/mp4" />
-            </video>
-            <form method="dialog">
-                <button class="btn" type="submit">
-                    Back to the broadcast
-                </button>
-            </form>
-        </div>
-    </dialog>
 </header>
 
 <style>
@@ -593,33 +575,6 @@ const crawl = [
             font-size: 10px;
             letter-spacing: 0.04em;
         }
-    }
-
-    /* ---------- station ID dialog ---------- */
-    .ident {
-        width: min(1100px, 100% - 32px);
-        max-height: calc(100svh - 24px);
-        padding: 0;
-        border: 4px solid var(--crumb);
-        border-radius: var(--radius-lg);
-        background: var(--crumb);
-        box-shadow: 10px 10px 0 var(--laser);
-        color: var(--ink);
-    }
-    .ident::backdrop {
-        background: rgb(23 18 14 / 0.92);
-    }
-    .ident-frame {
-        display: grid;
-        gap: var(--space-4);
-        justify-items: center;
-        padding-bottom: var(--space-4);
-    }
-    .ident video {
-        width: 100%;
-        max-height: calc(100svh - 120px);
-        aspect-ratio: 16 / 9;
-        background: var(--crumb);
     }
 
     @media (prefers-reduced-motion: reduce) {
