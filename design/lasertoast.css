@@ -12,7 +12,7 @@
  * under prefers-reduced-motion or html[data-motion="off"].
  *
  * Sections: base · type · buttons · chips · hud strip · fields · stickers ·
- * facts card · stamp · mixer · meter · listing (TV guide) · crawl · tape · OSD
+ * facts card · stamp · mixer · meter · todo · crawl · tape
  * · boing.
  */
 
@@ -190,7 +190,7 @@ main:focus {
 .btn--ghost:hover {
   box-shadow: 5px 5px 0 var(--laser);
 }
-/* on a colored channel field */
+/* on a colored title field */
 .btn--crumb {
   --btn-bg: var(--crumb);
   --btn-fg: var(--ink);
@@ -228,44 +228,6 @@ main:focus {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   white-space: nowrap;
-}
-
-/* ================= OSD: the old-TV channel readout ================= */
-
-.osd {
-  position: fixed;
-  top: var(--space-4);
-  right: var(--space-4);
-  z-index: 50;
-  display: grid;
-  justify-items: end;
-  gap: 2px;
-  pointer-events: none;
-  opacity: 0;
-  font-family: var(--font-mono);
-  font-weight: 700;
-  text-transform: uppercase;
-  color: var(--slime);
-}
-.osd.is-on {
-  opacity: 1;
-}
-.osd-ch {
-  font-size: clamp(28px, 4vw, 44px);
-  line-height: 1;
-  padding: 4px 10px;
-  background: var(--crumb);
-}
-.osd-name {
-  font-size: 12px;
-  letter-spacing: 0.08em;
-  padding: 3px 8px;
-  background: var(--crumb);
-}
-/* in-flow readout for docs and previews: sits in its parent, always visible */
-.osd--inline {
-  position: absolute;
-  opacity: 1;
 }
 
 /* ================= crawl: the ticker ================= */
@@ -349,8 +311,8 @@ html[data-motion='off'] *::after {
   border-width: 8px;
 }
 
-/* ================= hud strip: the channel readout row ================= */
-/* <p class="hud hud-strip"><span>CH 01</span><span>8:00</span><span>App</span></p> */
+/* ================= hud strip: the title metadata row ================= */
+/* <p class="hud hud-strip"><span>#01</span><span>App</span></p> */
 
 .hud-strip {
   display: flex;
@@ -405,7 +367,7 @@ html[data-motion='off'] *::after {
   --field: var(--toast);
 }
 
-/* ================= facts card: "Previously on …" ================= */
+/* ================= facts card: notes on a title ================= */
 
 .facts {
   padding: var(--space-6);
@@ -487,12 +449,12 @@ html[data-motion='off'] *::after {
   color: var(--crumb);
 }
 
-/* ================= meter: Squishy < Chewy < Crunchy < Charcoal ================= */
+/* ================= meter: Squishy < Chewy < Crunchy < Charred ================= */
 /* A linear gauge. Four equal zones, soft to ruined. It reports; it is not pressed.
    <div class="meter" role="meter" aria-label="Doneness" aria-valuemin="0"
         aria-valuemax="100" aria-valuenow="0" aria-valuetext="Squishy" style="--meter: 0">
      <div class="meter-track" aria-hidden="true"><span class="meter-fill"></span><span class="meter-needle"></span></div>
-     <ol class="meter-scale" aria-hidden="true"><li class="is-on">Squishy</li><li>Chewy</li><li>Crunchy</li><li>Charcoal</li></ol>
+     <ol class="meter-scale" aria-hidden="true"><li class="is-on">Squishy</li><li>Chewy</li><li>Crunchy</li><li>Charred</li></ol>
    </div>
    --meter is 0..1 across the whole gauge; each zone is a quarter. The fill keeps
    the hue of every zone it has passed (hard stops, no blend). .is-on marks the
@@ -590,135 +552,153 @@ html[data-motion='off'] *::after {
   }
 }
 
-/* ================= listing: the TV guide ================= */
-/* <ol class="listing"><li class="row row--laser"><a class="row-link">
-     time · CH · name + logline · chips · arrow </a></li></ol> */
-
-.listing {
+/* ================= todo: the list, its marks and notes ================= */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.todo {
+  list-style: none;
   margin: 0;
   padding: 0;
-  list-style: none;
+}
+.todo-block {
+  margin-block: 0 var(--space-6);
+  color: inherit;
+}
+.todo-block p {
+  margin: 0 0 var(--space-2);
+}
+.todo-block .todo-text {
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+.todo-item {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-block: 6px;
+}
+.todo-mark {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 1em;
+  width: 1em;
+  height: 1em;
+  border: 2px solid currentColor;
+  font-size: 1em;
+  line-height: 1;
+}
+.todo-item--done .todo-mark {
+  background: currentColor;
+  color: inherit;
+  position: relative;
+  font-size: 0;
+  width: 1rem;
+  height: 1rem;
+  flex-basis: 1rem;
+}
+.todo-item--done .todo-mark::after {
+  content: '✓';
+  color: var(--crumb);
+  font-size: 0.85rem;
+  position: absolute;
+}
+.field .todo-item--done .todo-mark::after {
+  color: var(--field);
+}
+.todo-item s,
+.todo-block s,
+.todo-index-main s {
+  text-decoration-thickness: 2px;
+}
+/* A second, slight diagonal distinguishes abandoned notes from completed ones. */
+.todo-item--nope s {
+  background-image: linear-gradient(
+    176deg,
+    transparent calc(50% - 1px),
+    currentColor calc(50% - 1px),
+    currentColor calc(50% + 1px),
+    transparent calc(50% + 1px)
+  );
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+.todo-note {
+  font-size: 0.95rem;
+}
+.todo-list--index {
   border-top: 3px solid var(--ink);
 }
-.listing .row {
+.todo-index-item {
   border-bottom: 3px solid var(--ink);
 }
-.listing .row-link {
+.todo-index-link {
   --hot: var(--butter);
   display: grid;
-  grid-template-columns: minmax(clamp(110px, 10vw, 150px), max-content) 6ch minmax(0, 1fr) auto 40px;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
   align-items: center;
   gap: var(--space-6);
   padding: var(--space-6) var(--space-4);
   text-decoration: none;
   color: var(--ink);
 }
-.listing .row--butter .row-link {
-  --hot: var(--butter);
-}
-.listing .row--laser .row-link {
+.todo-index-item--laser .todo-index-link {
   --hot: var(--laser);
 }
-.listing .row--zap .row-link {
+.todo-index-item--zap .todo-index-link {
   --hot: var(--zap);
 }
-.listing .row--slime .row-link {
+.todo-index-item--slime .todo-index-link {
   --hot: var(--slime);
 }
-.listing .row--toast .row-link {
+.todo-index-item--toast .todo-index-link {
   --hot: var(--toast);
 }
-/* a channel flip is a hard cut, never a fade */
-.listing .row-link:hover,
-.listing .row-link:focus-visible {
+.todo-index-link:hover,
+.todo-index-link:focus-visible {
   background: var(--hot);
   color: var(--crumb);
-  box-shadow: inset 12px 0 0 var(--crumb);
+  box-shadow: inset 12px 0 var(--crumb);
 }
-.listing .row-link:hover :is(.row-log, .row-ch),
-.listing .row-link:focus-visible :is(.row-log, .row-ch) {
-  color: var(--crumb);
-}
-.listing .row-link:hover .stamp,
-.listing .row-link:focus-visible .stamp {
-  background: var(--crumb);
-  border-color: var(--crumb);
-}
-.listing .row-time {
-  font-family: var(--font-display);
-  font-size: clamp(32px, 4vw, 52px);
-  line-height: 1;
-}
-.listing .row-ch {
-  color: var(--ink-muted);
-}
-.listing .row-main {
+.todo-index-main {
   display: grid;
   gap: 6px;
   min-width: 0;
 }
-.listing .row-name {
+.todo-index-name {
   font-family: var(--font-display);
   font-size: clamp(28px, 3.4vw, 44px);
   line-height: 1;
   text-transform: uppercase;
 }
-.listing .row-log {
-  color: var(--ink-muted);
-  max-width: 60ch;
-}
-.listing .row-redact {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  align-items: center;
-  font: var(--text-label);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-.listing .row-meta {
+.todo-index-meta {
   display: flex;
-  gap: var(--space-2);
   flex-wrap: wrap;
-  justify-content: end;
-}
-.listing .row-go {
-  font-size: 28px;
-  text-align: right;
+  gap: var(--space-2);
 }
 @media (max-width: 860px) {
-  .listing .row-link {
-    grid-template-columns: auto 1fr auto;
-    grid-template-areas:
-      'time ch go'
-      'main main main'
-      'meta meta meta';
+  .todo-index-link {
+    grid-template-columns: auto minmax(0, 1fr) auto;
     gap: var(--space-2) var(--space-4);
     padding: var(--space-4) var(--space-2);
   }
-  .listing .row-link:hover,
-  .listing .row-link:focus-visible {
-    box-shadow: inset 6px 0 0 var(--crumb);
+  .todo-index-meta {
+    grid-column: 2;
   }
-  .listing .row-time {
-    grid-area: time;
-  }
-  .listing .row-ch {
-    grid-area: ch;
-  }
-  .listing .row-main {
-    grid-area: main;
-  }
-  .listing .row-meta {
-    grid-area: meta;
-    justify-content: start;
-  }
-  .listing .row-go {
-    grid-area: go;
+  .todo-index-go {
+    grid-column: 3;
+    grid-row: 1;
   }
 }
-
-/* ================= tape: "We interrupt this broadcast" ================= */
+/* ================= tape: a repeated note ================= */
 /* <div class="tape" aria-hidden="true"><div class="crawl-track"><span>…</span>×8</div></div> */
 
 /* the tape tilts past its box: put it in a .tape-frame (or any overflow-clipped parent) */

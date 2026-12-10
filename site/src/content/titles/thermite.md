@@ -1,14 +1,20 @@
 ---
 name: Thermite
-channel: 4
+order: 4
 kind: game
 status: teaser
-statusLabel: Signal pending · No date. Don't ask.
+statusLabel: Early concept · No date. Don't ask.
 field: butter
 tagline: Drop in. Blow up. Get out.
-logline: "Bomb grid meets extraction raid. Loot the hot zone, secure the bag, get out before the fuse does."
+summary: "An early concept: a bomb grid inside an extraction raid."
+todo: "Start Thermite."
+todoScrapped: "Do not start another game."
+notes:
+  - text: "Bomb grid, but make it an extraction raid"
+    state: open
+  - text: "Pick a release date"
+    state: nope
 platforms: []
-timeslot: "11:59"
 facts:
   - Bomberman's grid. Tarkov's stakes. Loot the facility, secure the bag, extract before the timer or your rivals blow you to dust.
   - Death is permanent. Lose your fight, lose your gear.

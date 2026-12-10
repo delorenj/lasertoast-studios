@@ -9,16 +9,16 @@ const year = new Date().getFullYear();
 
 <footer class="signoff">
   <div class="wrap signoff-grid">
-    <p class="hud signoff-kicker">End of broadcast</p>
-    <p class="shout signoff-line">More channels <span>coming.</span></p>
-    <p class="signoff-sub">We&rsquo;re not telling you when. Leave the TV on.</p>
-    <nav class="signoff-nav" aria-label="Channels">
+    <p class="hud signoff-kicker">End of list</p>
+    <p class="shout signoff-line">That's the <span>list.</span></p>
+    <p class="signoff-sub">It'll be longer tomorrow. It always is.</p>
+    <nav class="signoff-nav" aria-label="The list">
       <ul>
         {
           titles.map((t) => (
             <li>
               <a href={`/${t.id}/`}>
-                <span class="hud">CH {String(t.data.channel).padStart(2, '0')}</span> {t.data.displayName ?? t.data.name}
+                <span class="hud">#{String(t.data.order).padStart(2, '0')}</span> {t.data.displayName ?? t.data.name}
               </a>
             </li>
           ))

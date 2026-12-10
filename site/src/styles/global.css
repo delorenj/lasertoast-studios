@@ -1,16 +1,1 @@
-/*
- * Lasertoast Studios — lasertoast.io
- *
- * THESIS: Lasertoast is a late-night TV channel, not a portfolio grid. The
- * page is a broadcast: a station ident you can play with, a TV guide, one
- * channel per title, and a jammed channel for the thing we're not ready to
- * show. Refuses the hero + three-card grid every studio site ships.
- * OWN-WORLD: tokens.css (Claude Design "Party" theme). Crumb ground, flat
- * full-strength fields that own whole bands, Anton at billboard scale, mono
- * HUD readouts, hard offset sticker shadows, no gradients, no blur, no glow.
- * MOTION: TV-native only. Hard cuts, the channel OSD, a marquee crawl, a
- * laser. Everything sits still under prefers-reduced-motion.
- *
- * Everything reusable lives in the design system: design/tokens.css and
- * design/lasertoast.css. This file holds only what is lasertoast.io-specific.
- */
+/* A tight list, full-bleed title bands and hard-cut motion. */

@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Footer from '../../components/Footer.astro';
 import { cards, GROUP_ORDER, publishedFiles } from '../../lib/design-system';
 
-const titles = (await getCollection('titles')).sort((a, b) => a.data.channel - b.data.channel);
+const titles = (await getCollection('titles')).sort((a, b) => a.data.order - b.data.order);
 const all = cards();
 const groups = [...new Set([...GROUP_ORDER, ...all.map((c) => c.group)])]
   .map((g) => ({ name: g, cards: all.filter((c) => c.group === g) }))
@@ -14,7 +14,7 @@ const blurb: Record<string, string> = {
   Foundations: 'Colour, type, shape and motion. Everything else is made of these.',
   Brand: 'The wordmark, the toast, the alien and the voice. Nobody else gets to use them.',
   Controls: 'The things you press, read and poke.',
-  Broadcast: 'The page-level patterns. This is what makes a page a Lasertoast page.',
+  'Page patterns': 'The page-level patterns: the list, the title bands, the notes strip.',
 };
 const bars = ['butter', 'laser', 'slime', 'zap', 'toast', 'toast-dark', 'ink', 'crust'];
 const snippet = `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
@@ -23,12 +23,12 @@ const snippet = `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?
 ---
 
 <Base
-  title="Test card · Lasertoast design system"
+  title="Lasertoast design system"
   description="The Lasertoast design system: tokens, the component layer, the wordmark and every pattern lasertoast.io is built from."
 >
-  <nav class="remote wrap" aria-label="Channel remote">
-    <a class="hud remote-home" href="/">&larr; Back to the broadcast</a>
-    <span class="hud remote-ch">CH 00 · Test card</span>
+  <nav class="remote wrap" aria-label="Back navigation">
+    <a class="hud remote-home" href="/#the-list">&larr; Back to the list</a>
+    <span class="hud remote-ch">Lasertoast design system · v2</span>
   </nav>
 
   <main id="main" tabindex="-1">
@@ -36,7 +36,7 @@ const snippet = `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?
       <img class="tc-mark" src="/system/brand/wordmark.svg" alt="Lasertoast Studios" width="420" height="380" />
       <div class="tc-intro">
         <p class="hud tc-kicker">Lasertoast design system · v2</p>
-        <h1 class="shout tc-title">Test card.</h1>
+        <h1 class="shout tc-title">The parts.</h1>
         <p class="tc-sub">
           Everything lasertoast.io is made of, in one place. If it has our name on it, it uses this.
         </p>
@@ -168,7 +168,7 @@ const snippet = `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?
     font-size: 18px;
   }
 
-  /* the test card's colour bars: tokens as flat blocks, nothing blended */
+  /* the colour bars: tokens as flat blocks, nothing blended */
   .tc-bars {
     display: grid;
     grid-template-columns: repeat(8, minmax(0, 1fr));

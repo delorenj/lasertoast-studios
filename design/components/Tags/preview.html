@@ -47,7 +47,7 @@
       <span class="chip">App</span>
       <span class="chip">Beta</span>
       <span class="chip">Coming soon</span>
-      <span class="chip">Signal pending</span>
+      <span class="chip">Early concept</span>
     </div>
     <div class="field field--zap card-panel" style="margin-top: var(--space-6)">
       <div class="card-row">
@@ -62,10 +62,10 @@
     <p class="hud card-section" id="card-t-hud">.hud · the readout. Color comes from where it sits.</p>
     <div class="card-pairs">
       <div class="card-readouts">
-        <p class="hud" style="margin:0">CH 00 · 12:41</p>
+        <p class="hud" style="margin:0">#00 · 12:41</p>
         <p class="hud" style="margin:0; color: var(--ink-muted)">Doneness</p>
         <p class="hud" style="margin:0; color: var(--zap)">Aim at the toast. Hold to fire.</p>
-        <p class="hud" style="margin:0; color: var(--slime)">On air</p>
+        <p class="hud" style="margin:0; color: var(--slime)">In progress</p>
       </div>
       <div class="card-readouts">
         <p class="hud card-cap" style="margin:0">.hud · ink, default</p>
@@ -79,19 +79,19 @@
   <section class="card-block" aria-labelledby="card-t-strip">
     <p class="hud card-section" id="card-t-strip">.hud-strip · on a field. First cell ink, the rest crumb in the field color.</p>
     <div class="field field--laser card-panel">
-      <p class="hud hud-strip"><span>CH 01</span><span>8:00</span><span>App</span><span>Android closed beta · US + UK</span></p>
+      <p class="hud hud-strip"><span>#01</span><span>App</span><span>Android closed beta · US + UK</span></p>
       <span class="hud card-cap">.field--laser · Gruvato</span>
     </div>
     <div class="field field--slime card-panel">
-      <p class="hud hud-strip"><span>CH 03</span><span>10:00</span><span>Game</span><span>Beta · iOS + Android</span></p>
+      <p class="hud hud-strip"><span>#03</span><span>Game</span><span>Beta · iOS + Android</span></p>
       <span class="hud card-cap">.field--slime · Green In Between</span>
     </div>
     <div class="field field--zap card-panel">
-      <p class="hud hud-strip"><span>CH 02</span><span>9:00</span><span>Game</span><span>Coming soon · iOS + Android</span></p>
+      <p class="hud hud-strip"><span>#02</span><span>Game</span><span>Coming soon · iOS + Android</span></p>
       <span class="hud card-cap">.field--zap · Tower of Lost Things</span>
     </div>
     <div class="field field--butter card-panel">
-      <p class="hud hud-strip"><span>CH 04</span><span>11:59</span><span>Game</span><span>Signal pending · No date. Don&rsquo;t ask.</span></p>
+      <p class="hud hud-strip"><span>#04</span><span>Game</span><span>Early concept · No date. Don&rsquo;t ask.</span></p>
       <span class="hud card-cap">.field--butter · Thermite</span>
     </div>
   </section>
@@ -100,19 +100,19 @@
     <p class="hud card-section" id="card-t-outline">.hud-strip--outline · on crumb, set --field inline</p>
     <div class="card-pairs">
       <div class="card-cell">
-        <p class="hud hud-strip hud-strip--outline" style="--field: var(--laser)"><span>CH 01</span><span>8:00</span><span>App</span></p>
+        <p class="hud hud-strip hud-strip--outline" style="--field: var(--laser)"><span>#01</span><span>App</span></p>
         <span class="hud card-cap">--field: var(--laser)</span>
       </div>
       <div class="card-cell">
-        <p class="hud hud-strip hud-strip--outline" style="--field: var(--slime)"><span>CH 03</span><span>10:00</span><span>Game</span></p>
+        <p class="hud hud-strip hud-strip--outline" style="--field: var(--slime)"><span>#03</span><span>Game</span></p>
         <span class="hud card-cap">--field: var(--slime)</span>
       </div>
       <div class="card-cell">
-        <p class="hud hud-strip hud-strip--outline" style="--field: var(--zap)"><span>CH 02</span><span>9:00</span><span>Game</span></p>
+        <p class="hud hud-strip hud-strip--outline" style="--field: var(--zap)"><span>#02</span><span>Game</span></p>
         <span class="hud card-cap">--field: var(--zap)</span>
       </div>
       <div class="card-cell">
-        <p class="hud hud-strip hud-strip--outline"><span>CH 04</span><span>11:59</span><span>Game</span></p>
+        <p class="hud hud-strip hud-strip--outline"><span>#04</span><span>Game</span></p>
         <span class="hud card-cap">no --field · falls back to butter</span>
       </div>
     </div>
@@ -126,15 +126,15 @@
       <span class="stamp">Not final</span>
     </div>
     <p class="hud" style="margin: var(--space-6) 0 var(--space-2); color: var(--ink-muted)">In a guide row, next to the line it replaces</p>
-    <div class="card-redact hud"><span class="stamp">[ Redacted ]</span> Signal pending</div>
+    <div class="card-redact hud"><span class="stamp">[ Redacted ]</span> Early concept</div>
   </section>
 
   <section class="card-block" aria-labelledby="card-t-use">
     <p class="hud card-section" id="card-t-use">Which one</p>
     <dl class="card-use">
       <dt class="hud">.chip</dt><dd>A fact about a title. Kind, status. Sits in a row of two or three.</dd>
-      <dt class="hud">.hud</dt><dd>A readout or a caption. Clock, channel, hint, figure label.</dd>
-      <dt class="hud">.hud-strip</dt><dd>The header of a channel band. Always channel, time, kind, status in that order.</dd>
+      <dt class="hud">.hud</dt><dd>A readout or a caption. Clock, title, hint, figure label.</dd>
+      <dt class="hud">.hud-strip</dt><dd>The header of a title band. Always order, kind, status in that order.</dd>
       <dt class="hud">.stamp</dt><dd>What you are not allowed to know yet. One per row.</dd>
     </dl>
   </section>

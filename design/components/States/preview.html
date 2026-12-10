@@ -1,4 +1,4 @@
-<!-- @dsCard group="Broadcast" height=2082 -->
+<!-- @dsCard group="Page patterns" height=2082 -->
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
 <style>
   .card { --card-pad: 40px; background: var(--crumb); color: var(--ink); padding: var(--card-pad); display: grid; gap: var(--space-10); overflow: hidden; }
@@ -9,11 +9,11 @@
   .card-use { margin: 0; max-width: 64ch; font-size: 15px; line-height: 22px; }
   .card-frame { border: 3px solid var(--crust); overflow: hidden; background: var(--crumb); }
 
-  /* No signal: after site/src/pages/404.astro */
-  .card-nosignal { display: grid; justify-items: start; gap: var(--space-6); padding: var(--space-10); }
-  .card-nosignal .hud { margin: 0; color: var(--laser); }
-  .card-nosignal h3 { font-size: clamp(56px, 9vw, 120px); color: var(--butter); }
-  .card-nosignal p:not(.hud) { margin: 0; font-size: 20px; }
+  /* Not on the list: after site/src/pages/404.astro */
+  .card-not-found { display: grid; justify-items: start; gap: var(--space-6); padding: var(--space-10); }
+  .card-not-found .hud { margin: 0; color: var(--laser); }
+  .card-not-found h3 { font-size: clamp(56px, 9vw, 120px); color: var(--butter); }
+  .card-not-found p:not(.hud) { margin: 0; font-size: 20px; }
 
   /* Jammed teaser header: after Teaser.astro */
   .card-jam { border-top: 4px solid var(--butter); padding-bottom: var(--space-10); }
@@ -40,69 +40,69 @@
   .card-dd li { font-size: 15px; line-height: 22px; }
   @media (max-width: 560px) {
     .card { --card-pad: 24px; }
-    .card-nosignal, .card-signoff { padding: var(--space-6); }
+    .card-not-found, .card-signoff { padding: var(--space-6); }
     .card-jam-grid { padding-inline: var(--space-6); }
-    .card-nosignal h3 { font-size: 56px; }
+    .card-not-found h3 { font-size: 56px; }
     .card-signoff-line { font-size: 56px; }
     .card-jam-name { font-size: 64px; }
     .card-dd { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
 <div class="card">
-  <p class="hud card-kicker">Lasertoast · Broadcast · States</p>
-  <p class="card-lede">The edges of the broadcast. A channel that does not exist, a channel that is not ready, and the end of the night. Each one is a bit, and each one still tells you where to go next.</p>
+  <p class="hud card-kicker">Lasertoast · Page patterns · States</p>
+  <p class="card-lede">The edges of the list. A title that does not exist, a title that is not ready, and the end of the night. Each one is a bit, and each one still tells you where to go next.</p>
 
   <section class="card-spec">
-    <p class="hud card-cap">No signal · the 404</p>
+    <p class="hud card-cap">Not on the list · the 404</p>
     <div class="card-frame">
-      <div class="card-nosignal">
-        <p class="hud">CH ?? &middot; No signal</p>
+      <div class="card-not-found">
+        <p class="hud">404 &middot; Not on the list</p>
         <h3 class="shout">Uh oh.<br>Sh*t&rsquo;s cooked.</h3>
-        <p>This channel doesn&rsquo;t exist. Or it got lasered.</p>
-        <a class="btn" href="#">Back to the broadcast</a>
+        <p>I had this page somewhere. It's not here now.</p>
+        <a class="btn" href="#">Back to the list</a>
       </div>
     </div>
     <p class="card-use">Crumb ground, a laser readout, one butter shout. The button is the only way out and it says where it goes.</p>
   </section>
 
   <section class="card-spec">
-    <p class="hud card-cap">Jammed channel · .tape + .hud-strip--outline + shout with a laser offset</p>
+    <p class="hud card-cap">Concept band · .tape + .hud-strip--outline + shout with a laser offset</p>
     <div class="card-frame">
       <div class="card-jam">
         <div class="tape" aria-hidden="true">
           <div class="crawl-track">
-            <span>We interrupt this broadcast</span><span>We interrupt this broadcast</span><span>We interrupt this broadcast</span><span>We interrupt this broadcast</span><span>We interrupt this broadcast</span><span>We interrupt this broadcast</span><span>We interrupt this broadcast</span><span>We interrupt this broadcast</span>
+            <span>Do not start another game</span><span>Do not start another game</span><span>Do not start another game</span><span>Do not start another game</span><span>Do not start another game</span><span>Do not start another game</span><span>Do not start another game</span><span>Do not start another game</span>
           </div>
         </div>
         <div class="card-jam-grid">
-          <p class="hud hud-strip hud-strip--outline"><span>CH 04</span><span>11:59</span><span>Signal pending &middot; No date. Don&rsquo;t ask.</span></p>
+          <p class="hud hud-strip hud-strip--outline"><span>#04</span><span>Game</span><span>Early concept &middot; No date. Don&rsquo;t ask.</span></p>
           <h3 class="shout card-jam-name">Thermite</h3>
           <p class="yell card-jam-tag">Drop in. Blow up. Get out.</p>
         </div>
       </div>
     </div>
-    <p class="card-use">A channel with no release date takes the screen back to crumb. The name is butter with a laser shadow at 0.035em. Hard offset, no blur. The strip is outlined, not filled.</p>
+    <p class="card-use">A title with no release date takes the screen back to crumb. The name is butter with a laser shadow at 0.035em. Hard offset, no blur. The strip is outlined, not filled.</p>
   </section>
 
   <section class="card-spec">
-    <p class="hud card-cap">End of broadcast · .field--butter sign-off</p>
+    <p class="hud card-cap">End of list · .field--butter sign-off</p>
     <div class="card-frame">
       <footer class="field field--butter card-signoff">
-        <p class="hud">End of broadcast</p>
-        <p class="shout card-signoff-line">More channels <span>coming.</span></p>
-        <p class="card-signoff-sub">We&rsquo;re not telling you when. Leave the TV on.</p>
-        <nav aria-label="Channels">
+        <p class="hud">End of list</p>
+        <p class="shout card-signoff-line">That's the <span>list.</span></p>
+        <p class="card-signoff-sub">It'll be longer tomorrow. It always is.</p>
+        <nav aria-label="Titles">
           <ul>
-            <li><a href="#"><span class="hud">CH 01</span> Gruvato</a></li>
-            <li><a href="#"><span class="hud">CH 02</span> Tower of Lost Things</a></li>
-            <li><a href="#"><span class="hud">CH 03</span> Green In Between</a></li>
-            <li><a href="#"><span class="hud">CH 04</span> Thermite</a></li>
+            <li><a href="#"><span class="hud">#01</span> Gruvato</a></li>
+            <li><a href="#"><span class="hud">#02</span> Tower of Lost Things</a></li>
+            <li><a href="#"><span class="hud">#03</span> Green In Between</a></li>
+            <li><a href="#"><span class="hud">#04</span> Thermite</a></li>
           </ul>
         </nav>
         <p class="hud">&copy; 2026 Lasertoast Studios &middot; lasertoast.io</p>
       </footer>
     </div>
-    <p class="card-use">The last band on every page: a butter field, a laser block on the last word, a link to every channel. The block tilts 1.5 degrees.</p>
+    <p class="card-use">The last band on every page: a butter field, a laser block on the last word, a link to every title. The block tilts 1.5 degrees.</p>
   </section>
 
   <div class="card-dd">
@@ -110,9 +110,9 @@
       <span class="chip card-do">Do</span>
       <ul>
         <li>Make the error the joke and the button the answer.</li>
-        <li>Jam the channel that has no date.</li>
+        <li>Jam the title that has no date.</li>
         <li>Close every page with the sign-off.</li>
-        <li>Keep every channel one link away.</li>
+        <li>Keep every title one link away.</li>
       </ul>
     </div>
     <div>

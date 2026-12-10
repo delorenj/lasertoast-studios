@@ -30,16 +30,6 @@ export function initHero() {
 
   hero.classList.add('is-live');
 
-  // ---------- clock ----------
-  const clock = hero.querySelector<HTMLElement>('[data-clock]');
-  const tick = () => {
-    if (!clock) return;
-    const d = new Date();
-    clock.textContent = `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
-  };
-  tick();
-  setInterval(tick, 15_000);
-
   // ---------- geometry ----------
   const heroPt = (clientX: number, clientY: number): Pt => {
     const r = hero.getBoundingClientRect();

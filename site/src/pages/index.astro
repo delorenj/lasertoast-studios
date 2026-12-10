@@ -2,13 +2,12 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Hero from '../components/Hero.astro';
-import Guide from '../components/Guide.astro';
-import Channel from '../components/Channel.astro';
-import Teaser from '../components/Teaser.astro';
+import TodoList from '../components/TodoList.astro';
+import TitleBand from '../components/TitleBand.astro';
+import ConceptBand from '../components/ConceptBand.astro';
 import Footer from '../components/Footer.astro';
-import Osd from '../components/Osd.astro';
 
-const titles = (await getCollection('titles')).sort((a, b) => a.data.channel - b.data.channel);
+const titles = (await getCollection('titles')).sort((a, b) => a.data.order - b.data.order);
 const showing = titles.filter((t) => t.data.status !== 'teaser');
 const teasers = titles.filter((t) => t.data.status === 'teaser');
 ---
@@ -16,10 +15,9 @@ const teasers = titles.filter((t) => t.data.status === 'teaser');
 <Base>
   <Hero />
   <main id="main" tabindex="-1">
-    <Guide titles={titles} />
-    {showing.map((entry, i) => <Channel entry={entry} index={i} />)}
-    {teasers.map((entry) => <Teaser entry={entry} />)}
+    <TodoList titles={titles} />
+    {showing.map((entry, i) => <TitleBand entry={entry} index={i} />)}
+    {teasers.map((entry) => <ConceptBand entry={entry} />)}
   </main>
   <Footer titles={titles} />
-  <Osd />
 </Base>

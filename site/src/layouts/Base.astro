@@ -11,7 +11,7 @@ interface Props {
 }
 const {
   title = 'Lasertoast Studios',
-  description = "Apps and games from a party you weren't invited to. Yet.",
+  description = "Apps and games I wanted to exist. Now they do. That's basically it.",
   image = '/og.png',
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -50,6 +50,5 @@ const ogImage = new URL(image, Astro.site);
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <slot />
-    <div id="osd" class="osd" aria-hidden="true"><span class="osd-ch"></span><span class="osd-name"></span></div>
   </body>
 </html>

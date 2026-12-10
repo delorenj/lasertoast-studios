@@ -2,32 +2,32 @@
 import Base from '../layouts/Base.astro';
 ---
 
-<Base title="No signal · Lasertoast Studios">
-  <main class="nosignal wrap" id="main" tabindex="-1">
-    <p class="hud">CH ?? · No signal</p>
+<Base title="Not on the list · Lasertoast Studios">
+  <main class="not-found wrap" id="main" tabindex="-1">
+    <p class="hud">404 · Not on the list</p>
     <h1 class="shout">Uh oh.<br />Sh*t&rsquo;s cooked.</h1>
-    <p>This channel doesn&rsquo;t exist. Or it got lasered.</p>
-    <a class="btn" href="/">Back to the broadcast</a>
+    <p>I had this page somewhere. It's not here now.</p>
+    <a class="btn" href="/#the-list">Back to the list</a>
   </main>
 </Base>
 
 <style>
-  .nosignal {
+  .not-found {
     min-height: 100svh;
     display: grid;
     align-content: center;
     justify-items: start;
     gap: var(--space-6);
   }
-  .nosignal .hud {
+  .not-found .hud {
     color: var(--laser);
     margin: 0;
   }
-  .nosignal h1 {
+  .not-found h1 {
     font-size: clamp(72px, 14vw, 200px);
     color: var(--butter);
   }
-  .nosignal p:not(.hud) {
+  .not-found p:not(.hud) {
     margin: 0;
     font-size: 20px;
   }

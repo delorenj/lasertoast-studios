@@ -2,11 +2,11 @@
 
 *Apps and games from a party you weren't invited to. Yet.*
 
-Lasertoast Studios (lasertoast.io) is the label behind a run of mobile games and apps. The brand is irreverent, absurd and unapologetic. It should feel like walking past a door with something very loud and very weird going on behind it: you don't know what's happening, but you want in. The energy is late-night cartoon block meets 90s music TV: young, fresh, a little unhinged, and completely confident about it.
+Lasertoast Studios (lasertoast.io) is the label behind a run of mobile games and apps. The brand is irreverent, absurd and unapologetic. It should feel like walking past a door with something very loud and very weird going on behind it: you don't know what's happening, but you want in. The voice is deadpan and specific; the visual language stays bold.
 
-This system began as a starter set of tokens. It is now the system that lasertoast.io is built from: tokens, a component layer, an outlined wordmark, and the broadcast patterns. Every Lasertoast web surface uses it. That covers lasertoast.io and the title sites (gruvato.com, toweroflostthings.com, greeninbetween.com, and whatever ships next).
+This system began as a starter set of tokens. It is now the system that lasertoast.io is built from: tokens, a component layer, an outlined wordmark, and the list patterns. Every Lasertoast web surface uses it. That covers lasertoast.io and the title sites (gruvato.com, toweroflostthings.com, greeninbetween.com, and whatever ships next).
 
-**See it live:** https://lasertoast.io/system/ (the "Test card", CH 00).
+**See it live:** https://lasertoast.io/system/.
 
 ## Use it
 
@@ -24,25 +24,24 @@ Inside this repo, import `design/tokens.css` and `design/lasertoast.css` directl
 | --- | --- |
 | `tokens.json` | The source of truth for every token. Edit this. |
 | `tokens.css` | Generated from `tokens.json` by `node design/scripts/build-tokens.mjs`. Never edit it by hand. |
-| `lasertoast.css` | The component layer: base, type, buttons (with disabled), chips, HUD strip, fields (`--flush` inside a panel), stickers, facts card, stamp (`--crumb` on a field), mixer, meter, TV-guide listing, crawl, tape (in a `.tape-frame`), OSD (`--inline` for docs), boing. |
+| `lasertoast.css` | The component layer: base, type, buttons (with disabled), chips, HUD strip, fields (`--flush` inside a panel), stickers, facts card, stamp (`--crumb` on a field), mixer, meter, todo list, crawl, tape (in a `.tape-frame`), boing. |
 | `brand/*.svg` | Wordmark, lockup, toast, alien and app mark, with every glyph outlined. Made by `uv run design/scripts/build-brand.py --fonts DIR`, except `mark.svg`, which is drawn by hand. |
 | `components/<Name>/preview.html` | One card per topic. These are Claude Design `@dsCard` previews, and lasertoast.io/system/ shows them too. |
 | `manifest.json` | The Claude Design manifest. It lists the CSS that the host injects into every card. |
 
 To check cards without Claude Design, run `python3 design/scripts/render-cards.py [Name ...]`. It renders each card at 960px and 390px with the system CSS injected. It flags horizontal overflow, broken images and console errors.
 
-## The idea: a late-night broadcast
+## The idea: a todo list
 
-A Lasertoast page is a TV channel, not a portfolio grid. It refuses the hero and three-card grid that every studio site ships. The patterns:
+A Lasertoast page is a todo list, not a portfolio grid.
 
-- **Station ident:** the wordmark set live so it can be hit. The alien drops in from the top edge, slices LASER with a missed shot, then scribbles the toast. After that, it's your turn.
-- **TV guide** (`.listing`): what's on, by time slot and channel number. Hovering a row hard-cuts it to that channel's colour.
-- **Channel** (`.field--*`): one hue owns a whole band, edge to edge. The name is set billboard-size, with a `.hud-strip` readout above it. Media is stuck on as stickers. "Previously on" facts sit in a crumb card.
-- **Jammed channel** (`.tape`, `.stamp`, `.hud-strip--outline`): "We interrupt this broadcast", for the thing we aren't ready to show. A toy covers the dossier.
-- **OSD** (`.osd`): the old-TV channel readout flashes in the corner as a band takes over the screen.
-- **Crawl** (`.crawl`): the ticker. Deadpan one-liners on a butter band.
-- **Sign-off**: "End of broadcast. More channels coming." on a butter field.
-- **No signal**: the 404. "Uh oh. Sh*t's cooked."
+- **The hero:** the wordmark set live, alien, laser and doneness.
+- **The list:** `.todo` index with a field-colour hard cut on hover.
+- **Title bands:** `.field--*` with the item's notes.
+- **Concept band:** `.tape` says "Do not start another game", with a toy over the notes.
+- **Notes strip:** `.crawl` carries stray thoughts.
+- **Sign-off:** "That's the list."
+- **404:** "Uh oh. Sh*t's cooked."
 
 ## Principles
 
@@ -54,18 +53,17 @@ A Lasertoast page is a TV channel, not a portfolio grid. It refuses the hero and
 
 ## Voice
 
+Commit to the bit and say what ships. Use deadpan, specific copy.
+
 | Do | Don't |
 | --- | --- |
-| "We've been cooking something up. It's bread." | "We've added exciting new features!" |
-| "Level 4. Don't ask about level 3." | "Congratulations on completing Level 3!" |
-| "Uh oh. Sh*t's cooked." | "Oops! Something went wrong. 😢" |
-| "Squishy < Chewy < Crunchy < Charcoal" | "Novice < Easy < Hard < Expert" |
-| "Signal pending. No date. Don't ask." | "Coming soon! Stay tuned!" |
+| I wanted these apps to exist. Now they do. | Discover our exciting portfolio of innovative apps! |
+| Learn to play pool | Master the game like a pro! |
+| ~~Do not start another game.~~ Start Thermite. | Exciting new project coming soon! |
+| Squishy < Chewy < Crunchy < Charred | Novice < Easy < Hard < Expert |
+| Uh oh. Sh*t's cooked. | Oops! Something went wrong. |
 
-- Short sentences. Deadpan. Second person.
-- One weird specific detail beats three generic adjectives.
-- Errors and empty states are a chance for a bit, but the next action must still be obvious.
-- No emoji in UI copy; the brand is its own emoji.
+Crossed-out and done lines must be true. A struck 'Remove the aim line' means it's gone. Never strike a release that hasn't happened.
 
 ## Colour
 
@@ -99,7 +97,7 @@ One theme, **Party**, dark-first. The ground is `crumb`, a burnt-toast near-blac
 
 ## Motion
 
-TV-native only: hard cuts, a crawl, the OSD flash, a laser.
+Hard cuts, a crawl, and a laser.
 
 - `motion-cut` (60ms, one step) for flips and hover fills. A cut, never a fade.
 - `motion-press` (80ms, two steps) for buttons.
@@ -122,7 +120,7 @@ The wordmark now exists. It is LASER over T-[toast]-AST in Anton, with the toast
 - `brand/lockup.svg` and `lockup-crumb.svg`: one line, for headers and app bars.
 - `brand/toast.svg` (scorched) and `toast-plain.svg`: the slice on its own.
 - `brand/mark.svg`: the app and favicon mark, a toast with a laser through it.
-- `brand/alien.svg`: the station alien. It only enters from the top edge, upside down. It is never the logo, and it never talks.
+- `brand/alien.svg`: the alien. It only enters from the top edge, upside down. It is never the logo, and it never talks.
 
 Don't recolour the toast, outline the wordmark, add a soft shadow to it, or stretch it. The Wordmark card has clear space and minimum sizes.
 

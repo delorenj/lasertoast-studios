@@ -2,12 +2,12 @@
 import { getCollection } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import Channel from '../components/Channel.astro';
-import Teaser from '../components/Teaser.astro';
+import TitleBand from '../components/TitleBand.astro';
+import ConceptBand from '../components/ConceptBand.astro';
 import Footer from '../components/Footer.astro';
 
 export async function getStaticPaths() {
-  const titles = (await getCollection('titles')).sort((a, b) => a.data.channel - b.data.channel);
+  const titles = (await getCollection('titles')).sort((a, b) => a.data.order - b.data.order);
   return titles.map((entry, i) => ({
     params: { slug: entry.id },
     props: {
@@ -29,19 +29,19 @@ const { entry, titles, prev, next } = Astro.props;
 const t = entry.data;
 const title = t.displayName ?? t.name;
 const teaser = t.status === 'teaser';
-const description = `${t.tagline} ${t.logline}`;
+const description = `${t.tagline} ${t.summary}`;
 ---
 
 <Base title={`${title} · Lasertoast Studios`} description={description}>
-  <nav class="remote wrap" aria-label="Channel remote">
-    <a class="hud remote-home" href="/#guide">&larr; Lasertoast guide</a>
+  <nav class="remote wrap" aria-label="More from the list">
+    <a class="hud remote-home" href="/#the-list">&larr; Back to the list</a>
     <span class="remote-keys">
-      <a class="btn btn--ghost" href={`/${prev.id}/`} aria-label={`Previous channel: ${prev.data.displayName ?? prev.data.name}`}>CH &minus;</a>
-      <a class="btn btn--ghost" href={`/${next.id}/`} aria-label={`Next channel: ${next.data.displayName ?? next.data.name}`}>CH +</a>
+      <a class="btn btn--ghost" href={`/${prev.id}/`}>Previous: {prev.data.displayName ?? prev.data.name}</a>
+      <a class="btn btn--ghost" href={`/${next.id}/`}>Next: {next.data.displayName ?? next.data.name}</a>
     </span>
   </nav>
   <main id="main" tabindex="-1">
-    {teaser ? <Teaser entry={entry} mode="page" /> : <Channel entry={entry} mode="page" />}
+    {teaser ? <ConceptBand entry={entry} mode="page" /> : <TitleBand entry={entry} mode="page" />}
   </main>
   <Footer titles={titles} />
 </Base>
@@ -62,6 +62,7 @@ const description = `${t.tagline} ${t.logline}`;
   }
   .remote-keys {
     display: flex;
+    flex-wrap: wrap;
     gap: var(--space-2);
   }
   .remote-keys .btn {

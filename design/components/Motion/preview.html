@@ -17,9 +17,9 @@
   .card-meta p { margin: 0; }
   .card-meta .heading { flex: 1 1 100%; }
   .card-demo { display: flex; flex-wrap: wrap; gap: var(--space-6); align-items: center; }
-  .card-demo > .listing { width: 100%; }
-  .card-demo .listing { border: 2px solid var(--crust); }
-  .card-demo .listing .row { border-bottom: 0; }
+  .card-demo > .todo-list--index { width: 100%; }
+  .card-demo .todo-list--index { border: 2px solid var(--crust); }
+  .card-demo .todo-list--index .todo-index-item { border-bottom: 0; }
   .card-field { padding: var(--space-6); display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: center; border-top: 0; }
   .card-poke { width: 112px; }
   .card-poke .boing { width: 112px; }
@@ -42,7 +42,7 @@
 
   <div class="card-rule">
     <div>
-      <p class="yell">TV-native only.</p>
+      <p class="yell">Hard cuts only.</p>
       <p class="body">Hard cuts, never fades. A crawl, a laser, a flip. Everything holds still when you ask it to.</p>
     </div>
     <button type="button" class="btn btn--ghost" data-card-motion aria-pressed="false">Pause motion</button>
@@ -60,25 +60,12 @@
         <h2 class="heading" id="m-cut">Hard cut</h2>
         <p class="hud">--motion-cut</p>
         <p class="hud card-muted">60ms steps(1)</p>
-        <p class="caption card-muted">Channel flips, hover fills, state swaps. Hover the row.</p>
+        <p class="caption card-muted">Title flips, hover fills, state swaps. Hover the row.</p>
       </div>
       <div class="card-demo">
-        <ol class="listing">
-          <li class="row row--zap">
-            <a class="row-link" href="#" onclick="return false">
-              <span class="row-time">9:00</span>
-              <span class="row-ch hud">CH 02</span>
-              <span class="row-main">
-                <span class="row-name">Tower of Lost Things</span>
-                <span class="row-log">A clay boy in a lampshade hat climbs a pile of everyone's lost junk to find his brother. His brother is a lamp.</span>
-              </span>
-              <span class="row-meta"><span class="chip">Game</span><span class="chip">Coming soon</span></span>
-              <span class="row-go" aria-hidden="true">&rarr;</span>
-            </a>
-          </li>
-        </ol>
+        <ol class="todo todo-list--index"><li class="todo-index-item todo-index-item--zap"><a class="todo-index-link" href="#"><span class="todo-mark" aria-hidden="true"></span><span class="todo-index-main"><span class="todo-index-name">Tower of Lost Things</span><span>Help a clay boy find his brother.</span></span><span class="chip">Coming soon</span><span aria-hidden="true">→</span></a></li></ol>
       </div>
-      <p class="hud card-muted card-hint">.listing .row-link:hover · fill snaps on, no transition</p>
+      <p class="hud card-muted card-hint">.todo-index-link:hover · fill snaps on, no transition</p>
     </section>
 
     <section class="card-item" aria-labelledby="m-press">
@@ -123,20 +110,20 @@
       <div class="crawl" role="region" aria-label="Ticker">
         <div class="crawl-track">
           <ul>
-            <li>Now showing: two betas and a maybe. One more in the oven.</li>
-            <li>Squishy &lt; Chewy &lt; Crunchy &lt; Charcoal</li>
+            <li>Apps and games. For me. But also, you.</li>
+            <li>Squishy &lt; Chewy &lt; Crunchy &lt; Charred</li>
             <li>Liam is still a lamp</li>
             <li>Mute the drums</li>
             <li>No aim line. No power meter. No mercy.</li>
-            <li>Channel 4 is not responding</li>
+            <li>Buy bread</li>
           </ul>
           <ul aria-hidden="true">
-            <li>Now showing: two betas and a maybe. One more in the oven.</li>
-            <li>Squishy &lt; Chewy &lt; Crunchy &lt; Charcoal</li>
+            <li>Apps and games. For me. But also, you.</li>
+            <li>Squishy &lt; Chewy &lt; Crunchy &lt; Charred</li>
             <li>Liam is still a lamp</li>
             <li>Mute the drums</li>
             <li>No aim line. No power meter. No mercy.</li>
-            <li>Channel 4 is not responding</li>
+            <li>Buy bread</li>
           </ul>
         </div>
       </div>
@@ -156,7 +143,7 @@
     <div class="card-dont">
       <h3 class="hud">Don't</h3>
       <ul class="caption">
-        <li>Fade. Nothing on a TV fades in politely.</li>
+        <li>Fade. Nothing fades in politely.</li>
         <li>Bounce on load. Nobody poked it.</li>
         <li>Speed the crawl up. It is not an emergency.</li>
       </ul>

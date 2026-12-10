@@ -4,7 +4,7 @@
 # ///
 """Build the Lasertoast brand SVGs in design/brand/ with every glyph outlined.
 
-The wordmark is set the way the lasertoast.io station ident sets it: LASER over
+The wordmark is set the way the lasertoast.io hero sets it: LASER over
 T-[toast]-AST in Anton, line-height 0.86em, the toast slice standing in for the
 O, and STUDIOS tracked out in Space Grotesk Bold underneath. Outlining the type
 means the files render the same everywhere: store art, Godot, a README, an

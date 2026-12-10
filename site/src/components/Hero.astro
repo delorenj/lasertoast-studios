@@ -3,14 +3,14 @@
 // an upside-down alien drops in from the top edge, slices LASER with a miss
 // shot, then scribbles the toast. Then it's your turn.
 const crawl = [
-    "Now showing: two betas and a maybe. One more in the oven.",
+    "Apps and games. For me. But also, you.",
     "Squishy < Chewy < Crunchy < Charred",
     "Liam is still a lamp",
     "Mute the drums",
     "No aim line. No power meter. No mercy.",
+    "Buy bread",
     "Do not put a fork in the toaster",
-    "Channel 4 is not responding",
-    "Apps and games. For me. But also, you.",
+    "Reply to that email (which one)",
 ];
 ---
 
@@ -19,11 +19,6 @@ const crawl = [
         <a class="hero-id hud" href="/">
             Lasertoast Studios
         </a>
-        <span class="hero-right">
-            <span class="hero-clock hud" aria-hidden="true">
-                CH 00 · <span data-clock>--:--</span>
-            </span>
-        </span>
     </div>
 
     <svg class="alien" data-alien viewBox="0 0 200 190" aria-hidden="true">
@@ -143,7 +138,7 @@ const crawl = [
                 it.{" "}
             </p>
             <div class="hero-ctas">
-                <a class="btn" href="#guide">
+                <a class="btn" href="#the-list">
                     Check 'em out or whatever{" "}
                     <span class="arrow" aria-hidden="true">
                         &darr;
@@ -232,11 +227,6 @@ const crawl = [
     .hero-id {
         margin-left: clamp(96px, 12vw, 190px);
     }
-    .hero-right {
-        display: inline-flex;
-        align-items: center;
-        gap: var(--space-4);
-    }
     .hero-id {
         color: var(--ink);
         text-decoration: none;
@@ -244,12 +234,6 @@ const crawl = [
     .hero-bar .hud {
         white-space: nowrap;
     }
-    @media (max-width: 640px) {
-        .hero-clock {
-            display: none;
-        }
-    }
-
     /* ---------- alien ---------- */
     .alien {
         position: absolute;

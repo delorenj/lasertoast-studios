@@ -1,14 +1,21 @@
 ---
 name: Tower of Lost Things
-channel: 2
+order: 2
 kind: game
 status: soon
 statusLabel: Coming soon · iOS + Android
 field: zap
 tagline: Things are looking up.
-logline: A clay boy in a lampshade hat climbs a pile of everyone's lost junk to find his brother. His brother is a lamp.
+summary: "A clay boy climbs a tower of lost things to find his brother, who is a lamp."
+todo: "Help a clay boy find his brother."
+notes:
+  - text: "Build a tower out of everyone's lost stuff"
+    state: done
+  - text: "Find Liam"
+    state: open
+  - text: "Liam is a lamp. Check the lamps"
+    state: open
 platforms: [iOS, iPadOS, Android]
-timeslot: "9:00"
 icon: ../../assets/titles/tower-of-lost-things/icon.png
 hero: ../../assets/titles/tower-of-lost-things/tower.webp
 heroAlt: A wobbly clay tower of lost things, a boot, a teapot, a rubber duck and a lamp, under paper clouds.

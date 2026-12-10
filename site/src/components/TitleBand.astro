@@ -1,11 +1,12 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import TodoNotes from './TodoNotes.astro';
 import { render } from 'astro:content';
 import { Image, Picture } from 'astro:assets';
 
 interface Props {
   entry: CollectionEntry<'titles'>;
-  /** band = a channel on the home broadcast; page = the title's own channel page */
+  /** Home band or title page. */
   mode?: 'band' | 'page';
   index?: number;
 }
@@ -13,7 +14,7 @@ const { entry, mode = 'band', index = 0 } = Astro.props;
 const t = entry.data;
 const title = t.displayName ?? t.name;
 const { Content } = await render(entry);
-const ch = `CH ${String(t.channel).padStart(2, '0')}`;
+const num = `#${String(t.order).padStart(2, '0')}`;
 const kind = { game: 'Game', app: 'App', web: 'Web' }[t.kind];
 const portrait = t.hero ? t.hero.height > t.hero.width : false;
 const flip = index % 2 === 1;
@@ -25,16 +26,13 @@ const lastWord = words.pop();
 ---
 
 <section
-  class:list={['channel', 'field', `field--${t.field}`, { 'channel--flip': flip, 'channel--page': mode === 'page' }]}
+  class:list={['title-band', 'field', `field--${t.field}`, { 'title-band--flip': flip, 'title-band--page': mode === 'page' }]}
   id={entry.id}
-  data-channel
-  data-ch={ch}
-  data-name={title}
   aria-labelledby={`${entry.id}-name`}
 >
   <div class="wrap ch-grid">
     <p class="hud hud-strip ch-hud">
-      <span>{ch}</span><span>{t.timeslot}</span><span>{kind}</span><span>{t.statusLabel}</span>
+      <span>{num}</span><span>{kind}</span><span>{t.statusLabel}</span>
     </p>
 
     <HeadingTag class="shout ch-name" id={`${entry.id}-name`}>
@@ -47,12 +45,13 @@ const lastWord = words.pop();
     </HeadingTag>
 
     <div class="ch-copy">
+      <TodoNotes data={t} />
       <p class="yell ch-tag" data-tagline>
         <span class="ch-tag-rest">{words.join(' ')}</span>{' '}<span class="ch-tag-last">{lastWord}</span>
       </p>
       {
         t.gimmick === 'mixer' && (
-          <div class="mixer" role="group" aria-label="Try the three channels">
+          <div class="mixer" role="group" aria-label="Try the three mixes">
             <button type="button" class="mixer-key is-on" data-mix="full" aria-pressed="true">Full mix</button>
             <button type="button" class="mixer-key" data-mix="nodrums" aria-pressed="false">No drums</button>
             <button type="button" class="mixer-key" data-mix="drums" aria-pressed="false">Drums only</button>
@@ -80,7 +79,7 @@ const lastWord = words.pop();
       {
         mode === 'band' && (
           <a class="ch-more hud" href={`/${entry.id}/`}>
-            Full listing for {title} <span aria-hidden="true">&rarr;</span>
+            More about {title} <span aria-hidden="true">&rarr;</span>
           </a>
         )
       }
@@ -136,8 +135,8 @@ const lastWord = words.pop();
 
     {
       t.facts.length > 0 && (
-        <aside class="facts ch-facts" aria-label={`Previously on ${title}`}>
-          <p class="hud facts-head">Previously on {title}</p>
+        <aside class="facts ch-facts" aria-label={`Notes on ${title}`}>
+          <p class="hud facts-head">Notes on {title}</p>
           <ul>
             {t.facts.map((f) => (
               <li>{f}</li>
@@ -166,7 +165,7 @@ const lastWord = words.pop();
 </section>
 
 <style>
-  .channel {
+  .title-band {
     position: relative;
     padding-block: clamp(56px, 8vw, 120px);
     /* clip, not hidden: hidden makes a scroll container and kills the sticky art */
@@ -186,7 +185,7 @@ const lastWord = words.pop();
     gap: var(--space-6) var(--space-10);
     align-items: start;
   }
-  .channel--flip .ch-grid {
+  .title-band--flip .ch-grid {
     grid-template-areas:
       'hud   hud   hud   hud   hud   hud  hud  hud  hud  hud  hud  hud'
       'media media media media media name name name name name name name'
@@ -255,7 +254,7 @@ const lastWord = words.pop();
     text-underline-offset: 5px;
   }
 
-  /* gruvato's three channels, borrowed from the app */
+  /* gruvato's three mixes, borrowed from the app */
   /* a muted part goes hollow: the stroke keeps crumb-on-field contrast */
   :global([data-mixed='nodrums']) .ch-tag-last,
   :global([data-mixed='drums']) .ch-tag-rest {
@@ -281,7 +280,7 @@ const lastWord = words.pop();
     justify-items: center;
     transform: rotate(-1.5deg);
   }
-  .channel--flip .ch-hero {
+  .title-band--flip .ch-hero {
     transform: rotate(1.5deg);
   }
   .ch-hero :global(img) {
@@ -394,7 +393,7 @@ const lastWord = words.pop();
 
   @media (max-width: 860px) {
     .ch-grid,
-    .channel--flip .ch-grid {
+    .title-band--flip .ch-grid {
       grid-template-columns: minmax(0, 1fr);
       grid-template-rows: none;
       grid-template-areas: 'hud' 'name' 'media' 'copy' 'facts' 'shots';
@@ -417,7 +416,7 @@ const lastWord = words.pop();
 <script>
   // mixer: Full mix / No drums / Drums only
   document.querySelectorAll<HTMLElement>('.mixer').forEach((mixer) => {
-    const band = mixer.closest<HTMLElement>('[data-channel]')!;
+    const band = mixer.closest<HTMLElement>('.title-band')!;
     mixer.addEventListener('click', (e) => {
       const key = (e.target as Element).closest<HTMLButtonElement>('[data-mix]');
       if (!key) return;

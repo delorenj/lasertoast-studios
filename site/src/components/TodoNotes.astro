@@ -1,0 +1,41 @@
+---
+// A title's list item as written: the crossed-out resolution (if any), the
+// task, and its notes. Marks are drawn in CSS; struck lines say why in text.
+import type { CollectionEntry } from 'astro:content';
+interface Props {
+  data: CollectionEntry<'titles'>['data'];
+}
+const { data } = Astro.props;
+const said = { done: '(done)', nope: '(crossed out)' } as const;
+---
+
+<div class="todo-block">
+  {
+    data.todoScrapped && (
+      <p>
+        <s>{data.todoScrapped}</s> <span class="sr-only">(crossed out)</span>
+      </p>
+    )
+  }
+  <p class="todo-text">{data.todo}</p>
+  {
+    data.notes.length > 0 && (
+      <ul class="todo">
+        {data.notes.map((note) => (
+          <li class:list={['todo-item', `todo-item--${note.state}`]}>
+            <span class="todo-mark" aria-hidden="true" />
+            <span class="todo-note">
+              {note.state === 'open' ? (
+                note.text
+              ) : (
+                <>
+                  <s>{note.text}</s> <span class="sr-only">{said[note.state]}</span>
+                </>
+              )}
+            </span>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</div>

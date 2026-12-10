@@ -5,12 +5,12 @@ import { join, resolve } from 'node:path';
 
 export const DESIGN = resolve(process.cwd(), '../design');
 
-export const GROUP_ORDER = ['Foundations', 'Brand', 'Controls', 'Broadcast'];
+export const GROUP_ORDER = ['Foundations', 'Brand', 'Controls', 'Page patterns'];
 const CARD_ORDER = [
   'Colors', 'Type', 'Shape', 'Motion',
   'Wordmark', 'Toast', 'Alien', 'Voice', 'Cover',
   'Buttons', 'Tags', 'Toggles', 'Stickers',
-  'Fields', 'Guide', 'Ticker', 'States',
+  'Fields', 'List', 'Ticker', 'States',
 ];
 
 export type Card = { name: string; group: string; height: number; path: string };

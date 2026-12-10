@@ -1,15 +1,24 @@
 ---
 name: GreenInBetween
 displayName: Green In Between
-channel: 3
+order: 3
 kind: game
 status: beta
 statusLabel: Beta · iOS + Android
 field: slime
 tagline: It's just you and the cue.
-logline: Pool with no aim line, no power meter and no timing bar. You will miss. A lot.
+summary: "Pool with no aim line, no power meter and no timing bar."
+todo: "Make a pool game without the helpful bits."
+notes:
+  - text: "Remove the aim line"
+    state: done
+  - text: "Remove the power meter"
+    state: done
+  - text: "Remove the timing bar"
+    state: done
+  - text: "Learn to play pool"
+    state: open
 platforms: [iOS, Android]
-timeslot: "10:00"
 icon: ../../assets/titles/green-in-between/icon.png
 hero: ../../assets/titles/green-in-between/stance.jpg
 heroAlt: A real frame from the game, standing at the table before getting down on the shot.

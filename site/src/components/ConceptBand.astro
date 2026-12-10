@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import TodoNotes from './TodoNotes.astro';
 import { render } from 'astro:content';
 
 interface Props {
@@ -9,28 +10,27 @@ interface Props {
 const { entry, mode = 'band' } = Astro.props;
 const t = entry.data;
 const { Content } = await render(entry);
-const ch = `CH ${String(t.channel).padStart(2, '0')}`;
+const num = `#${String(t.order).padStart(2, '0')}`;
+const kind = { game: 'Game', app: 'App', web: 'Web' }[t.kind];
 const HeadingTag = mode === 'page' ? 'h1' : 'h2';
 ---
 
 <section
   class="jam"
   id={entry.id}
-  data-channel
-  data-ch={ch}
-  data-name="Signal pending"
   aria-labelledby={`${entry.id}-name`}
 >
   <div class="tape jam-tape" aria-hidden="true">
     <div class="crawl-track">
-      {Array.from({ length: 8 }, () => <span>We interrupt this broadcast</span>)}
+      {Array.from({ length: 8 }, () => <span>Do not start another game</span>)}
     </div>
   </div>
 
   <div class="wrap jam-grid">
-    <p class="hud hud-strip hud-strip--outline jam-hud"><span>{ch}</span><span>{t.timeslot}</span><span>{t.statusLabel}</span></p>
+    <p class="hud hud-strip hud-strip--outline jam-hud"><span>{num}</span><span>{kind}</span><span>{t.statusLabel}</span></p>
 
     <HeadingTag class="shout jam-name" id={`${entry.id}-name`} data-text={t.name}>{t.name}</HeadingTag>
+    <TodoNotes data={t} />
     <p class="yell jam-tag">{t.tagline}</p>
 
     <p class="hud jam-howto" data-howto>Website toy, not the game. Click a crate. Three-second fuse. Range two.</p>
@@ -49,7 +49,7 @@ const HeadingTag = mode === 'page' ? 'h1' : 'h2';
 
     <div class="jam-hud-row">
       <p class="hud jam-score" data-score></p>
-      <button type="button" class="btn" data-nuke>Skip the fuse. Reveal the dossier.</button>
+      <button type="button" class="btn" data-nuke>Skip the fuse. Reveal the notes.</button>
     </div>
   </div>
 </section>
@@ -294,7 +294,7 @@ const HeadingTag = mode === 'page' ? 'h1' : 'h2';
       total = crates.length;
       cleared = 0;
       nuke.disabled = false;
-      nuke.textContent = 'Skip the fuse. Reveal the dossier.';
+      nuke.textContent = 'Skip the fuse. Reveal the notes.';
       howto.textContent = 'Website toy, not the game. Click a crate. Three-second fuse. Range two.';
       // deterministic loot spots: a few crates hold something
       lootLeft = new Set([7, 19, 33, 46, 58].map((n) => (n * 7) % total));

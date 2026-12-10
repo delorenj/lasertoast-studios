@@ -1,0 +1,114 @@
+<!-- @dsCard group="Page patterns" height=1595 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap">
+<style>
+  .card { background: var(--crumb); color: var(--ink); padding: 40px; display: grid; gap: var(--space-10); overflow: hidden; }
+  .card-kicker { margin: 0; color: var(--ink-muted); }
+  .card-lede { margin: 0; max-width: 62ch; }
+  .card-cap { margin: 0; color: var(--ink-muted); }
+  .card-spec { display: grid; gap: var(--space-4); }
+  .card-use { margin: 0; max-width: 64ch; font-size: 15px; line-height: 22px; }
+  .card-head { display: grid; gap: var(--space-4); }
+  .card-listkicker { margin: 0; color: var(--zap); }
+  .card-title { font-size: 96px; color: var(--butter); }
+  .card-sub { margin: 0; max-width: 520px; color: var(--ink-muted); font-size: 18px; line-height: 1.5; }
+  .card-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-4); }
+  .card-fields .field { padding: var(--space-6); border-top: 0; border-radius: var(--radius-lg); }
+  .card-dd { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
+  .card-dd > div { background: var(--crust); border-radius: var(--radius-lg); padding: var(--space-6); display: grid; gap: var(--space-4); align-content: start; }
+  .card-dd .chip { justify-self: start; border-color: transparent; color: var(--crumb); }
+  .card-do { background: var(--slime); }
+  .card-dont { background: var(--laser); }
+  .card-dd ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--space-2); }
+  .card-dd li { font-size: 15px; line-height: 22px; }
+  @media (max-width: 560px) {
+    .card { padding: 24px; }
+    .card-title { font-size: 72px; }
+    .card-fields, .card-dd { grid-template-columns: minmax(0, 1fr); }
+  }
+</style>
+<div class="card">
+  <p class="hud card-kicker">Lasertoast · Page patterns · List</p>
+  <p class="card-lede">A Lasertoast page is a todo list. Every title is an item: the task as written, its real status, and the notes it picked up along the way. Hover a row. Tab to one.</p>
+
+  <section class="card-spec" aria-labelledby="card-list-title">
+    <p class="hud card-cap">.todo.todo-list--index · .todo-index-item--&lt;field&gt; · live</p>
+    <div class="card-head">
+      <p class="hud card-listkicker">Things I wanted to exist</p>
+      <h2 class="shout card-title" id="card-list-title">To do</h2>
+      <p class="card-sub">In no particular order. Well, this order.</p>
+    </div>
+    <ol class="todo todo-list--index">
+      <li class="todo-index-item todo-index-item--laser"><a class="todo-index-link" href="#card-list-title">
+        <span class="todo-mark" aria-hidden="true"></span>
+        <span class="todo-index-main"><span class="todo-index-name">Gruvato</span><span>Make a way to drum along to songs without the drummer.</span></span>
+        <span class="todo-index-meta"><span class="chip">App</span><span class="chip">Android closed beta</span></span>
+        <span class="todo-index-go" aria-hidden="true">&rarr;</span>
+      </a></li>
+      <li class="todo-index-item todo-index-item--zap"><a class="todo-index-link" href="#card-list-title">
+        <span class="todo-mark" aria-hidden="true"></span>
+        <span class="todo-index-main"><span class="todo-index-name">Tower of Lost Things</span><span>Help a clay boy find his brother.</span></span>
+        <span class="todo-index-meta"><span class="chip">Game</span><span class="chip">Coming soon</span></span>
+        <span class="todo-index-go" aria-hidden="true">&rarr;</span>
+      </a></li>
+      <li class="todo-index-item todo-index-item--slime"><a class="todo-index-link" href="#card-list-title">
+        <span class="todo-mark" aria-hidden="true"></span>
+        <span class="todo-index-main"><span class="todo-index-name">Green In Between</span><span>Make a pool game without the helpful bits.</span></span>
+        <span class="todo-index-meta"><span class="chip">Game</span><span class="chip">Beta</span></span>
+        <span class="todo-index-go" aria-hidden="true">&rarr;</span>
+      </a></li>
+      <li class="todo-index-item todo-index-item--butter"><a class="todo-index-link" href="#card-list-title">
+        <span class="todo-mark" aria-hidden="true"></span>
+        <span class="todo-index-main"><span class="todo-index-name">Thermite</span><span><s>Do not start another game.</s> <span class="sr-only">(crossed out)</span> Start Thermite.</span></span>
+        <span class="todo-index-meta"><span class="chip">Game</span><span class="chip">Early concept</span></span>
+        <span class="todo-index-go" aria-hidden="true">&rarr;</span>
+      </a></li>
+    </ol>
+    <p class="card-use">One row per title: an empty mark, the name, the task, kind and status chips, an arrow. The mark stays empty because no title is ever finished. Hover hard-cuts the row to the title's field colour.</p>
+  </section>
+
+  <section class="card-spec">
+    <p class="hud card-cap">.todo-block · .todo-item--done · --open · --nope · on fields</p>
+    <div class="card-fields">
+      <div class="field field--slime">
+        <div class="todo-block">
+          <p class="todo-text">Make a pool game without the helpful bits.</p>
+          <ul class="todo">
+            <li class="todo-item todo-item--done"><span class="todo-mark" aria-hidden="true"></span><span class="todo-note"><s>Remove the aim line</s> <span class="sr-only">(done)</span></span></li>
+            <li class="todo-item todo-item--done"><span class="todo-mark" aria-hidden="true"></span><span class="todo-note"><s>Remove the power meter</s> <span class="sr-only">(done)</span></span></li>
+            <li class="todo-item todo-item--open"><span class="todo-mark" aria-hidden="true"></span><span class="todo-note">Learn to play pool</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="field field--butter">
+        <div class="todo-block">
+          <p><s>Do not start another game.</s> <span class="sr-only">(crossed out)</span></p>
+          <p class="todo-text">Start Thermite.</p>
+          <ul class="todo">
+            <li class="todo-item todo-item--open"><span class="todo-mark" aria-hidden="true"></span><span class="todo-note">Bomb grid, but make it an extraction raid</span></li>
+            <li class="todo-item todo-item--nope"><span class="todo-mark" aria-hidden="true"></span><span class="todo-note"><s>Pick a release date</s> <span class="sr-only">(crossed out)</span></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p class="card-use">The item as it sits under a title's name. Done notes are struck with a filled mark. Crossed-out notes get a second, slanted strike and an empty mark. Struck lines carry hidden text that says which, because a strikethrough alone is not read aloud.</p>
+  </section>
+
+  <div class="card-dd">
+    <div>
+      <span class="chip card-do">Do</span>
+      <ul>
+        <li>Strike a note only when it is true. "Remove the aim line" is struck because the aim line is gone.</li>
+        <li>Write the task the way you'd write it for yourself.</li>
+        <li>Keep the status chip literal: Beta, Coming soon, Early concept.</li>
+      </ul>
+    </div>
+    <div>
+      <span class="chip card-dont">Don&rsquo;t</span>
+      <ul>
+        <li>Tick a title's mark. Nothing on this list is done.</li>
+        <li>Strike a release, a platform or a date that hasn't happened.</li>
+        <li>Use a real checkbox. Nothing here is a control.</li>
+      </ul>
+    </div>
+  </div>
+</div>

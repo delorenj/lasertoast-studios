@@ -1,0 +1,74 @@
+---
+import type { CollectionEntry } from 'astro:content';
+interface Props {
+  titles: CollectionEntry<'titles'>[];
+}
+const { titles } = Astro.props;
+const kindLabel = { game: 'Game', app: 'App', web: 'Web' } as const;
+---
+
+<section class="guide" id="the-list" aria-labelledby="list-title">
+  <span id="guide"></span>
+  <div class="wrap">
+    <div class="guide-head">
+      <p class="hud guide-kicker">Things I wanted to exist</p>
+      <h2 class="shout guide-title" id="list-title">To do</h2>
+      <p class="guide-sub">In no particular order. Well, this order.</p>
+    </div>
+
+    <ol class="todo todo-list--index">
+      {
+        titles.map((t) => (
+          <li class={`todo-index-item todo-index-item--${t.data.field}`}>
+            <a class="todo-index-link" href={`#${t.id}`}>
+              <span class="todo-mark" aria-hidden="true" />
+              <span class="todo-index-main">
+                <span class="todo-index-name">{t.data.displayName ?? t.data.name}</span>
+                <span>
+                  {t.data.todoScrapped && (
+                    <>
+                      <s>{t.data.todoScrapped}</s> <span class="sr-only">(crossed out)</span>{' '}
+                    </>
+                  )}
+                  {t.data.todo}
+                </span>
+              </span>
+              <span class="todo-index-meta">
+                <span class="chip">{kindLabel[t.data.kind]}</span>
+                <span class="chip">{t.data.statusLabel.split(' · ')[0]}</span>
+              </span>
+              <span class="todo-index-go" aria-hidden="true">
+                &rarr;
+              </span>
+            </a>
+          </li>
+        ))
+      }
+    </ol>
+  </div>
+</section>
+<style>
+  .guide {
+    padding-block: clamp(64px, 10vw, 140px);
+  }
+  .guide-head {
+    display: grid;
+    gap: var(--space-4);
+    margin-bottom: var(--space-10);
+  }
+  .guide-kicker {
+    margin: 0;
+    color: var(--zap);
+  }
+  .guide-title {
+    font-size: clamp(72px, 13vw, 200px);
+    color: var(--butter);
+  }
+  .guide-sub {
+    margin: 0;
+    max-width: 520px;
+    color: var(--ink-muted);
+    font-size: 18px;
+    line-height: 1.5;
+  }
+</style>
